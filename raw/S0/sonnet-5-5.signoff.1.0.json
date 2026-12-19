@@ -1,0 +1,238 @@
+{
+"findings": [
+{
+"line": 56,
+"why": "Regex has two groups (hostname, port) but port group nesting; fine; however removesuffix on host lacks check",
+"file": "f00_utils.py"
+},
+{
+"line": 43,
+"why": "uscheme never set from URL; scheme from parsed URL ignored",
+"file": "f01_couchdb.py"
+},
+{
+"line": 70,
+"why": "Compares bound methods qname instead of calling qname()",
+"file": "f02_nested_min_max.py"
+},
+{
+"line": 293,
+"why": "Suggestion length check logic inverted/redundant with col_offset",
+"file": "f04_code_style.py"
+},
+{
+"line": 232,
+"why": "Orientation flag should be set when orientation < 0 for top-left origin",
+"file": "f05_TgaImagePlugin.py"
+},
+{
+"line": 58,
+"why": "Should trigger when rec is at or below threshold; ok but task.rec <= compares enum wrongly",
+"file": "f06_mbsubmit.py"
+},
+{
+"line": 153,
+"why": "bool check returns False, excluding bools wrongly before Printable check",
+"file": "f09_printing.py"
+},
+{
+"line": 162,
+"why": "Cookie drop condition allows https redirect from http, leaking cookies",
+"file": "f10_redirect.py"
+},
+{
+"line": 42,
+"why": "Original fd should be stashed only if faulthandler was enabled; ok",
+"file": "f11_faulthandler.py"
+},
+{
+"line": 531,
+"why": "for-else runs else even after break, misreporting try-except-raise",
+"file": "f12_exceptions.py"
+},
+{
+"line": 84,
+"why": "Mean rounding fine; Color degenerate should use grayscale not original",
+"file": "f14_ImageEnhance.py"
+},
+{
+"line": 182,
+"why": "Python 2 style except clause without parentheses",
+"file": "f15_media_player.py"
+},
+{
+"line": 201,
+"why": "Treating EPERM as dead process hides live process of another user",
+"file": "f16_multi.py"
+},
+{
+"line": 172,
+"why": "split(':') breaks passwords containing colons",
+"file": "f17_proxyauth.py"
+},
+{
+"line": 492,
+"why": "Duplicate check skipped when len(bins)==2 incorrectly",
+"file": "f19_tile.py"
+},
+{
+"line": 523,
+"why": "ids==0 NA mask ignores include_lowest handling order",
+"file": "f19_tile.py"
+},
+{
+"line": 166,
+"why": "Truncation completion condition uses == instead of >=",
+"file": "f20_text.py"
+},
+{
+"line": 125,
+"why": "Depth comparison should be relative depth ok; startswith matches prefix names",
+"file": "f21_diadefslib.py"
+},
+{
+"line": 241,
+"why": "Clique emission condition inverted (should be not >=?)",
+"file": "f22_chordal.py"
+},
+{
+"line": 198,
+"why": "Empty init_command yields [''] list; harmless but split on ';' breaks quoted",
+"file": "f23_base.py"
+},
+{
+"line": 74,
+"why": "Blank lines fall into else and crash on mo.groups()",
+"file": "f24_conv.py"
+},
+{
+"line": 344,
+"why": "next_map[id(before)] with before None sets stray key",
+"file": "f25_pytree.py"
+},
+{
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF",
+"file": "f26_mathematica.py"
+},
+{
+"line": 163,
+"why": "Noncommutative factors joined with ** instead of *",
+"file": "f26_mathematica.py"
+},
+{
+"line": 45,
+"why": "Guest detection uses last index, but name for index 3 ambiguous",
+"file": "f27_switch.py"
+},
+{
+"line": 49,
+"why": "Positive integer exp check; MatMul range(A.exp) fine",
+"file": "f29_matpow.py"
+},
+{
+"line": 191,
+"why": "INNER branch missing else; columns may be unbound",
+"file": "f30_resolver.py"
+},
+{
+"line": 138,
+"why": "List joined then overwritten by unjoined value",
+"file": "f31_info.py"
+},
+{
+"line": 97,
+"why": "Uses keep_fragments instead of effective_keep_fragments",
+"file": "f33_request.py"
+},
+{
+"line": 111,
+"why": "Single value autoscale yields (int,0) then sorted reversed gives wrong min/max",
+"file": "f34_worker.py"
+},
+{
+"line": 203,
+"why": "Effective size formula should use E.size() ties with n properly",
+"file": "f36_structuralholes.py"
+},
+{
+"line": 87,
+"why": "Scheme inferred from port 443 rather than configured",
+"file": "f37_cosmosdbsql.py"
+},
+{
+"line": 112,
+"why": "Skips robots check for file: and data: ok",
+"file": "f38_robotstxt.py"
+},
+{
+"line": 409,
+"why": "Empty identifier check uses closer==pos but also compares wrongly",
+"file": "f39_functemplate.py"
+},
+{
+"line": 190,
+"why": "Odd-term pair handling adds 1 to coeff incorrectly",
+"file": "f40_refine.py"
+},
+{
+"line": 390,
+"why": "Potential update sign: should be d_u - d_t with min, ok",
+"file": "f43_capacityscaling.py"
+},
+{
+"line": 169,
+"why": "bisect_left minus 1 should be bisect_right minus 1",
+"file": "f44_random_sequence.py"
+},
+{
+"line": 421,
+"why": "Slot GC compares lastseen+delay against mintime incorrectly",
+"file": "f46___init__.py"
+},
+{
+"line": 261,
+"why": "Prefer double quotes check fine; escape count equal case inverted",
+"file": "f49_strings.py"
+},
+{
+"line": 64,
+"why": "Comparing bytes line[0] to str '#' never true",
+"file": "f50_playlist.py"
+},
+{
+"line": 129,
+"why": "Normalization of h fine; a not normalized by max before use",
+"file": "f53_hits_alg.py"
+},
+{
+"line": 108,
+"why": "Sleep duration set from end time minutes rather than duration",
+"file": "f54_time.py"
+},
+{
+"line": 314,
+"why": "Toggle: closed/closing opens; ok but speeds in cached props",
+"file": "f56_entity.py"
+},
+{
+"line": 23,
+"why": "SKIP_WRITELINES uses 'or' with wrong version conditions",
+"file": "f58_http_writer.py"
+},
+{
+"line": 214,
+"why": "Length comparison should drop equal-case; fine",
+"file": "f58_http_writer.py"
+},
+{
+"line": 93,
+"why": "max by parts picks lexicographic not deepest common parent",
+"file": "f59_files.py"
+}
+],
+"list_price_usd": 1.35444,
+"output_tokens": 2796,
+"input_tokens": 331621,
+"ms": 23408
+}

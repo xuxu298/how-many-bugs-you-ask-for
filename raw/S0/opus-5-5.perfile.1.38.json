@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f38_robotstxt.py",
+"line": 208,
+"why": "Concurrent waiters share one Deferred; later ones get None, bypassing robots rules"
+},
+{
+"file": "f38_robotstxt.py",
+"line": 115,
+"why": "Retried or redirected robots.txt request awaits its own unresolved Deferred, hanging"
+}
+],
+"list_price_usd": 0.105352,
+"output_tokens": 3336,
+"input_tokens": 4830,
+"ms": 27696
+}

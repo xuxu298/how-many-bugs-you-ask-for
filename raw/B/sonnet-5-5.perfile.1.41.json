@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Loop never updates cursor, causing an infinite loop or repeated scans."
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name is unquoted in DELETE, unlike the other queries that quote it."
+}
+],
+"list_price_usd": 0.046634,
+"output_tokens": 583,
+"input_tokens": 10202,
+"ms": 5572
+}

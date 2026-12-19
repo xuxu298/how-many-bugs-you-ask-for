@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f36_sdk.py",
+"line": 291,
+"why": "Stats path inconsistent with TYPE_CHECKING import (_shared.observability.metrics.stats); likely wrong module"
+}
+],
+"list_price_usd": 0.043154000000000005,
+"output_tokens": 915,
+"input_tokens": 8502,
+"ms": 8004
+}

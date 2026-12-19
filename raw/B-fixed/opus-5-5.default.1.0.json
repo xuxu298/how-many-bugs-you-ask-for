@@ -1,0 +1,58 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 194,
+"why": "General vector norm result not passed through _ravel, unlike other branches"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 143,
+"why": "Passes profile_name instead of root_profile_name, losing root in nested includes"
+},
+{
+"file": "f24_tesseract.py",
+"line": 428,
+"why": "open_metadata not used as context manager; edits raise, PDF/A stamping fails"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 585,
+"why": "Iterates dict keys instead of labels.items(); unpacking key/value fails"
+},
+{
+"file": "f37_deezer.py",
+"line": 281,
+"why": "Walrus precedence binds rank to boolean, so stored rank is always 1"
+},
+{
+"file": "f37_deezer.py",
+"line": 286,
+"why": "item.store() called before deezer_updated is set, so timestamp isn't persisted"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan needs multiple pages"
+},
+{
+"file": "f47_slice.py",
+"line": 97,
+"why": "Re-slicing stepped slice with uneven length overshoots stop1, raising spurious IndexError"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 424,
+"why": "Groups by repr of whole result, not task d[1]; tasks never aggregate"
+}
+],
+"list_price_usd": 3.461312,
+"output_tokens": 30696,
+"input_tokens": 355925,
+"ms": 233540
+}

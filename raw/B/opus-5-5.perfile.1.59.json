@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f59__generics.py",
+"line": 156,
+"why": "Registers in caller's module, not created_model.__module__; breaks pickling across modules"
+}
+],
+"list_price_usd": 0.117452,
+"output_tokens": 1525,
+"input_tokens": 10870,
+"ms": 11746
+}

@@ -1,0 +1,991 @@
+{
+ "set": "A",
+ "files": [
+  {
+   "name": "f00_scrub.py",
+   "repo": "beetbox/beets",
+   "path": "beetsplug/scrub.py",
+   "commit": "a750105a6da3d2fd5aa6ac2c1616ef22282375e7",
+   "numbered_sha256": "26d0d0bb7f36dcbbc6a56b10180acedd30f597f284b8e58e31c861065ceb61ee"
+  },
+  {
+   "name": "f01_wsgi.py",
+   "repo": "getsentry/sentry-python",
+   "path": "sentry_sdk/integrations/wsgi.py",
+   "commit": "8aacf55735d3c0fcba6dd7953c187ec24eb0c7ab",
+   "numbered_sha256": "bf915ec3d04d6c16d62cee6ba4e401c2e384777a5bec44120ca9d835e141e2cd"
+  },
+  {
+   "name": "f02_odnoklassniki.py",
+   "repo": "yt-dlp/yt-dlp",
+   "path": "yt_dlp/extractor/odnoklassniki.py",
+   "commit": "9b58cb33d0cd3e823c8d8732f6adce8faa1f37e3",
+   "numbered_sha256": "11f917e8621a6a3aa30e4a682632162bab3d8774fd2410974ae124d93cdc312e"
+  },
+  {
+   "name": "f03__signature.py",
+   "repo": "pydantic/pydantic",
+   "path": "pydantic/_internal/_signature.py",
+   "commit": "2c1ff6d6c9c15b5c8e0ff5606546240ef6ed436e",
+   "numbered_sha256": "9fa99cb2549fa85116afb1e0cc4162fad38281670c32566641ef091596ff6fc3"
+  },
+  {
+   "name": "f04_keymanager.py",
+   "repo": "borgbackup/borg",
+   "path": "src/borg/crypto/keymanager.py",
+   "commit": "73e2284a67bff5f5605eafac1f111bd719c4950c",
+   "numbered_sha256": "92ff7f14c24acbae0dd1997bd826701609a96aee409a12f735a4bd87d7e0a21a"
+  },
+  {
+   "name": "f05_loaddata.py",
+   "repo": "django/django",
+   "path": "django/core/management/commands/loaddata.py",
+   "commit": "6a8248f13fe7b51c4414eeaf3554a666464b2636",
+   "numbered_sha256": "f29c8e4da1a6ec0c6f79549ab38ee59a87b2252ee4f1f1b353ac756aef36e0de"
+  },
+  {
+   "name": "f06_utils.py",
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": "src/paperless/parsers/utils.py",
+   "commit": "1655a844e3c42c7bf4502a955e52959ce30040a3",
+   "numbered_sha256": "d1c80e32ae3c586c0b0f220a74ef03c4eb11cb4e2fb6a8bb6de0c36ad39a5775"
+  },
+  {
+   "name": "f07_arq.py",
+   "repo": "getsentry/sentry-python",
+   "path": "sentry_sdk/integrations/arq.py",
+   "commit": "1c249d8294ba70ac1c37add6835f57f3789e44d3",
+   "numbered_sha256": "49854cb7f22001a389f7f26a902c7a195f056fd8bb7e58935e2473162e7bba76"
+  },
+  {
+   "name": "f08___init__.py",
+   "repo": "esphome/esphome",
+   "path": "esphome/components/sy6970/sensor/__init__.py",
+   "commit": "db3a4778452555d98e2c3e705f085ca3fa11aa35",
+   "numbered_sha256": "08b50101d64a4ed457a00e8d81e4402563134691cf3920df2b9fc6074d97447d"
+  },
+  {
+   "name": "f09_inspector.py",
+   "repo": "pylint-dev/pylint",
+   "path": "pylint/pyreverse/inspector.py",
+   "commit": "3c9ed9dc78a7caa2799047fb24a6ebfbaa46e7b2",
+   "numbered_sha256": "1ee5841b137651471caeff4137d194c99818b50a9f70a88c36b07617ee2089f3"
+  },
+  {
+   "name": "f10___init__.py",
+   "repo": "esphome/esphome",
+   "path": "esphome/components/esp32_hosted/__init__.py",
+   "commit": "5ce173e6311d6000479937c6b60b07474b21c36f",
+   "numbered_sha256": "c294dcbbd3ddf2ba924c7c1d9cb81814b486b5a1e234afaa884855b7e0c0a700"
+  },
+  {
+   "name": "f11_validation.py",
+   "repo": "PrefectHQ/prefect",
+   "path": "src/prefect/utilities/schema_tools/validation.py",
+   "commit": "86cbe02fe1932964852dba7ef9eb2ab497ee85c9",
+   "numbered_sha256": "08d9702acd95331c52f88fac91ee126933dfd9495edd85968d89e884907849b0"
+  },
+  {
+   "name": "f12_humanize.py",
+   "repo": "django/django",
+   "path": "django/contrib/humanize/templatetags/humanize.py",
+   "commit": "de37857e23ad9852f0df343ffb38a69683fd0691",
+   "numbered_sha256": "ebf3aaf1868752c8566cd639fad7e7754da13bb0d169a4477a5492f9b9f29eb1"
+  },
+  {
+   "name": "f13_convolutions.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/discrete/convolutions.py",
+   "commit": "593116bbec1982c9495f5855edf42b2d35974b05",
+   "numbered_sha256": "f2e0beefafe7bef7cedaf0494e478afa0c4e583decf11242e28bbdb7dd28b922"
+  },
+  {
+   "name": "f14_range_index.py",
+   "repo": "pydata/xarray",
+   "path": "xarray/indexes/range_index.py",
+   "commit": "b0d45d48efa67314ef3d60d44aace003b19ee04a",
+   "numbered_sha256": "42b1c637391c9ec0478c7f8ae44ab0d059356c25b3fcedaf3fd433cf3b742756"
+  },
+  {
+   "name": "f15_import.py",
+   "repo": "zulip/zulip",
+   "path": "zerver/management/commands/import.py",
+   "commit": "04ef04713910cd30e8074b42eb69fb233f13aaa4",
+   "numbered_sha256": "0690032348f6d2eaaac7cbcd27321f8a190b098a4a9e2d8f3b5567b674565560"
+  },
+  {
+   "name": "f16_logging_util.py",
+   "repo": "zulip/zulip",
+   "path": "zerver/lib/logging_util.py",
+   "commit": "4a3c4108f2eca613abb381417029b11a590389fd",
+   "numbered_sha256": "58a1ea4f3a7c4e8d7a4a70f20daa0847ec0f6d4e08f1ca104822375b3b82e574"
+  },
+  {
+   "name": "f17_arte.py",
+   "repo": "yt-dlp/yt-dlp",
+   "path": "yt_dlp/extractor/arte.py",
+   "commit": "01c58db00f12855d2f6ac809c7120eb81bb215f7",
+   "numbered_sha256": "f331101b032b8d31b9305224ac151cd22be7d40efc19aa6c2109b54c73391ec6"
+  },
+  {
+   "name": "f18_document_exporter.py",
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": "src/documents/management/commands/document_exporter.py",
+   "commit": "3e0fa7377187fb987d3141d80b603526cce29dcc",
+   "numbered_sha256": "7b3b0cfaf5ba457268242cd757817ecfb8838d9725a1b4e83e53541115d2f11d"
+  },
+  {
+   "name": "f19___init__.py",
+   "repo": "esphome/esphome",
+   "path": "esphome/components/sendspin/__init__.py",
+   "commit": "69f2a7d5568e3e63ebfcaa11816862952d7ffebf",
+   "numbered_sha256": "c3360ecf756302cf908bd949046ef4531607616678e2982a7411c74298f0b090"
+  },
+  {
+   "name": "f20_functional.py",
+   "repo": "celery/celery",
+   "path": "celery/utils/functional.py",
+   "commit": "a7bbf62a1b33568f6b20796aae479de8722478b6",
+   "numbered_sha256": "e1b2ee9bb65f5987cb499166c1571c3984dfd6269cb32f565c2c2140efaf0410"
+  },
+  {
+   "name": "f21_lsoda.py",
+   "repo": "scipy/scipy",
+   "path": "scipy/integrate/_ivp/lsoda.py",
+   "commit": "04cd23037f32d017b385bd780540b0b8c01058cd",
+   "numbered_sha256": "5a84e32af6743d3ff1f4f946f117e8bcf28104910d171ecbaab2832cb058257e"
+  },
+  {
+   "name": "f22_helper.py",
+   "repo": "python-pillow/Pillow",
+   "path": "Tests/helper.py",
+   "commit": "e189b7856e94f5dbb55a1ac76d221fc074f6547c",
+   "numbered_sha256": "8ea2690c7bac06670d23ecddd12c10b75355592b9342a1bc79c649933a7647ee"
+  },
+  {
+   "name": "f23__typing_extra.py",
+   "repo": "pydantic/pydantic",
+   "path": "pydantic/_internal/_typing_extra.py",
+   "commit": "ca359e009fcfaff2a80df33cb99ee6ab21aaf033",
+   "numbered_sha256": "a45a87eb2588cdd6ada04c1e2afd16ac32d5e6472ba48b43309946ff8e8b2331"
+  },
+  {
+   "name": "f24_transpose.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/matrices/expressions/transpose.py",
+   "commit": "48651d5dbad0992eb3b4ca0412a52328da8362b9",
+   "numbered_sha256": "6b388b057a293fc432c26ea6f7cd3b79971cab02bb878f43d47f18f39e5cb943"
+  },
+  {
+   "name": "f25_ops.py",
+   "repo": "pandas-dev/pandas",
+   "path": "pandas/core/computation/ops.py",
+   "commit": "b91ece90f511762844ce0a62c237bececee73124",
+   "numbered_sha256": "a835245581e6541239930caefc13727668846a2bad05a1ef43002ee8f37e0b26"
+  },
+  {
+   "name": "f26_pytorch_utils.py",
+   "repo": "huggingface/transformers",
+   "path": "src/transformers/pytorch_utils.py",
+   "commit": "fab3afd2b1a592446c180303c8808b5933b8913f",
+   "numbered_sha256": "d81ead076957440ba56844588e5a00df5b8dbec8161e67bb0fdaeced23b4458e"
+  },
+  {
+   "name": "f27_binning.py",
+   "repo": "scikit-learn/scikit-learn",
+   "path": "sklearn/ensemble/_hist_gradient_boosting/binning.py",
+   "commit": "84605fa7c9b3f954a62407a69032d77b3846bbcf",
+   "numbered_sha256": "d985d46e482eadf6e1c0709be35bcfde981b44947d55f8b6d0951758c52de82c"
+  },
+  {
+   "name": "f28__schema.py",
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": "src/documents/search/_schema.py",
+   "commit": "cc25144dbffa132868074098e66409b4012fc0c8",
+   "numbered_sha256": "c135016e3f5947e100f3e2bd17525c41ebf4869495ed972f71f51bc41a68d69e"
+  },
+  {
+   "name": "f29__data.py",
+   "repo": "scipy/scipy",
+   "path": "scipy/sparse/_data.py",
+   "commit": "2bba266f312ab0b5a9057cf47cf3e7de296a6834",
+   "numbered_sha256": "3e167d664e8428ba15da12c5b53929485201652c8cddc989b5e6962c538469b0"
+  },
+  {
+   "name": "f30_config.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/automation/config.py",
+   "commit": "a066dab21e69f641deeea5af1feec6f5620c4c27",
+   "numbered_sha256": "408ac886882e34c3c6da8714c423aeedd45dd6157a698d314cf3c89925535e7a"
+  },
+  {
+   "name": "f31_framework.py",
+   "repo": "esphome/esphome",
+   "path": "esphome/arduino8266/framework.py",
+   "commit": "e51e0e683fab1b2584e481fe058c371aa8e6b7cf",
+   "numbered_sha256": "8efeb51d42b93f9c3f822fea1ff1b31974dba7df8a839eafc39afe4fe3c03f48"
+  },
+  {
+   "name": "f32_caches.py",
+   "repo": "getsentry/sentry-python",
+   "path": "sentry_sdk/integrations/redis/modules/caches.py",
+   "commit": "a220835f13aff56e505d1dd1d2548d81a982f8b3",
+   "numbered_sha256": "29221c51e7cf55672c62d6317924de089ab9f431f3950af0ce1bc9154163cec7"
+  },
+  {
+   "name": "f33_FliImagePlugin.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/FliImagePlugin.py",
+   "commit": "7780411fb02d0ebc94ef4335bf41c43ffc08f378",
+   "numbered_sha256": "2daf6d494ece6cac4276ff02bb06c26df811efd6563b868c1833df611ccdf170"
+  },
+  {
+   "name": "f34_ImageDraw2.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/ImageDraw2.py",
+   "commit": "89512ece19419dc5828a6f33e96d4ec6a5ad7144",
+   "numbered_sha256": "59f31a11c937ce0f22de33472badae538159625fd61f21d48c2c43d946173cb8"
+  },
+  {
+   "name": "f35_datatypes.py",
+   "repo": "scrapy/scrapy",
+   "path": "scrapy/utils/datatypes.py",
+   "commit": "41c3f3e1ffba7d62a222f217cb43827e0b91c323",
+   "numbered_sha256": "354a90d79430fa792b08c83c4cb681c23a5e52de985df1988e081cb7b5b4bc79"
+  },
+  {
+   "name": "f36_benchmark_cmd.py",
+   "repo": "borgbackup/borg",
+   "path": "src/borg/archiver/benchmark_cmd.py",
+   "commit": "ff4d1b48ea8987e30a14d78bac3a5ae3a2638aab",
+   "numbered_sha256": "fd679b10c7d17fd4d56afb54a4b4695b2721ab3601bb37bf3a15596497289a32"
+  },
+  {
+   "name": "f37_availability.py",
+   "repo": "saleor/saleor",
+   "path": "saleor/warehouse/availability.py",
+   "commit": "e6f8775128e419e84555af85edc9841166404aaf",
+   "numbered_sha256": "848187d65ba50cb11e735d70b04194da3996446d63ba9b045d4918aaedbb37b6"
+  },
+  {
+   "name": "f38_client_proto.py",
+   "repo": "aio-libs/aiohttp",
+   "path": "aiohttp/client_proto.py",
+   "commit": "029a243ae376228de96dd1d1c97dc1924050321a",
+   "numbered_sha256": "3f71dba35a108f24ddad91a9e883258df8dd05cc50dc20c2031b0f3fc55814ec"
+  },
+  {
+   "name": "f39_installer.py",
+   "repo": "python-poetry/poetry",
+   "path": "src/poetry/installation/installer.py",
+   "commit": "135631bbb93ed05834ea53a1367d7966880e2db5",
+   "numbered_sha256": "8b7f423c4368be27bcfac564f92195b944f4283a63e531dfb2b1378b587339c4"
+  },
+  {
+   "name": "f40_savehar.py",
+   "repo": "mitmproxy/mitmproxy",
+   "path": "mitmproxy/addons/savehar.py",
+   "commit": "ea511942c7c154cc50ea567546bc503ecac8684c",
+   "numbered_sha256": "5ae331132b7d474dead331c46977a575e27993897a084ea8dad2804c89704422"
+  },
+  {
+   "name": "f41_cache_policies.py",
+   "repo": "PrefectHQ/prefect",
+   "path": "src/prefect/cache_policies.py",
+   "commit": "4a1a1cc06a0cdaf5a353026323c32495de07b7fe",
+   "numbered_sha256": "4a9d1cc2e671a26a7f33e81ffa86b5fb4ba306be4508584f7de8e7e0467d26e8"
+  },
+  {
+   "name": "f42_add.py",
+   "repo": "python-poetry/poetry",
+   "path": "src/poetry/console/commands/source/add.py",
+   "commit": "d4e6333b5577d1c13c0b3580dd6cfc3141a2faff",
+   "numbered_sha256": "53e7070759b1bac515d6106d9b8e1112ad3c7ad5b1bb6e6f725b5cefad377658"
+  },
+  {
+   "name": "f43_diagnostics.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/shelly/diagnostics.py",
+   "commit": "d7bf1d2b069c537e6883d859d2a9b08cb7cac753",
+   "numbered_sha256": "4d7d05804b58a80a1be7d2bead8bd2a978897a692624c9ac38d06abfd41a9f4f"
+  },
+  {
+   "name": "f44___init__.py",
+   "repo": "beetbox/beets",
+   "path": "beets/ui/commands/import_/__init__.py",
+   "commit": "029ac6f37d0bc5ce478fb95e5b27547f74ac6100",
+   "numbered_sha256": "ba96303f5c5dc6ae192d333cd8957c60125a15e84d9a42996157c250d7882ae0"
+  },
+  {
+   "name": "f45_actions.py",
+   "repo": "PrefectHQ/prefect",
+   "path": "src/prefect/events/actions.py",
+   "commit": "1c866f04d6268a56a02bdbc1f8aa4b1788c39f89",
+   "numbered_sha256": "c23b247413e779a4098952d14fe438d6faa8b2058ab1951382b05c5370e4d8b6"
+  },
+  {
+   "name": "f46_createsuperuser.py",
+   "repo": "saleor/saleor",
+   "path": "saleor/account/management/commands/createsuperuser.py",
+   "commit": "6b68bf1c204f922c7e578fb7fbcc0e2b81d16203",
+   "numbered_sha256": "39b759777ad5d10e9b73cdda4e6348357655c73e15d6407908123d7262219c32"
+  },
+  {
+   "name": "f47_attachments.py",
+   "repo": "zulip/zulip",
+   "path": "zerver/lib/attachments.py",
+   "commit": "c5098a750bc40a872633c1cc979e3cae35929545",
+   "numbered_sha256": "4dbbda42e2988862c28743d86fbe5b0f2fa29beac7f4b8be051b5cfece8fff73"
+  },
+  {
+   "name": "f48__repr.py",
+   "repo": "pydantic/pydantic",
+   "path": "pydantic/_internal/_repr.py",
+   "commit": "704d5d40a5f2fb924b0395ae9556d5a46d560a94",
+   "numbered_sha256": "d55cc919b6769859443654a8b94a723f15e506ae02bd4702d8ebce31ed29ea5e"
+  },
+  {
+   "name": "f49_swap.py",
+   "repo": "networkx/networkx",
+   "path": "networkx/algorithms/swap.py",
+   "commit": "c32b376b53229f2b2a2d06029c25a852737efdc2",
+   "numbered_sha256": "cf96e9d6c9b73cc73f33a6d7455c5368955d00af6f9009978d2db6490a7ca0f1"
+  },
+  {
+   "name": "f50___init__.py",
+   "repo": "django/django",
+   "path": "django/conf/locale/__init__.py",
+   "commit": "a26ceb0903189bb534394db62e031403b2b9fa93",
+   "numbered_sha256": "1a164539e1707fcf4eb3225249916bad5c072531386ce84b846b30dab2fa0220"
+  },
+  {
+   "name": "f51_sqlite.py",
+   "repo": "tobymao/sqlglot",
+   "path": "sqlglot/generators/sqlite.py",
+   "commit": "ffcb648293db4fce5cfabf42faded3ef0da72768",
+   "numbered_sha256": "c057c5bc56b6d79816df5cf3c3aa5096dd820d4721ecd1f42e5bed58275c38e9"
+  },
+  {
+   "name": "f52_permutation.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/matrices/expressions/permutation.py",
+   "commit": "081d81e0d8ba2db50ff8814173fa40944e1cbc31",
+   "numbered_sha256": "1b7dd4c0610a53ff076a338017c4fa835c38094648677bbf4643947d4c04d536"
+  },
+  {
+   "name": "f53_GimpGradientFile.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/GimpGradientFile.py",
+   "commit": "3fe340a93f1b33f01d5159ccbc4dd677b0b310f6",
+   "numbered_sha256": "ecbb028d0b9f71cb64456fc7c96795b1cdb6571fc1ea3c676146778e21aa6c96"
+  },
+  {
+   "name": "f54_image_processing_emu3.py",
+   "repo": "huggingface/transformers",
+   "path": "src/transformers/models/emu3/image_processing_emu3.py",
+   "commit": "62dd93e125d28fc8e1cdf6424783f5dc27762c63",
+   "numbered_sha256": "e817adde73ca67ade0381c897c631167d8e5f3a5e12576615d59ba5e10abf53c"
+  },
+  {
+   "name": "f55__decomp_cholesky.py",
+   "repo": "scipy/scipy",
+   "path": "scipy/linalg/_decomp_cholesky.py",
+   "commit": "9ab5b97f7ac7fa68a509d511010999a590abf2ef",
+   "numbered_sha256": "a5fcca876dc7e9c8598379486a1284ae31cbd65ca317d69df3b7a5b1332d90a9"
+  },
+  {
+   "name": "f56_publish.py",
+   "repo": "python-poetry/poetry",
+   "path": "src/poetry/console/commands/publish.py",
+   "commit": "d59ff3b47c5d70b5e4934db874e94ea78b98feb8",
+   "numbered_sha256": "81cabb80df2bff06280fe6ef88486d831176981c65c43650955b4f1d62d257c7"
+  },
+  {
+   "name": "f57_session_state_proxy.py",
+   "repo": "streamlit/streamlit",
+   "path": "lib/streamlit/runtime/state/session_state_proxy.py",
+   "commit": "c1a1a6df72acd9afb3629726e8885a2028478c8a",
+   "numbered_sha256": "e788a8b027b5f15ec1572215c60341993adeccf338c2e5a8af656163d0386e0e"
+  },
+  {
+   "name": "f58_users.py",
+   "repo": "apache/airflow",
+   "path": "providers/fab/src/airflow/providers/fab/auth_manager/api_fastapi/services/users.py",
+   "commit": "4b0eb8e02060a73a3358ac2778b552a71252c38a",
+   "numbered_sha256": "e85dc8c3d81e327b76f21c17151865c889d1149ab9fee7a2162f829fdd647f76"
+  },
+  {
+   "name": "f59_pins.py",
+   "repo": "esphome/esphome",
+   "path": "esphome/pins.py",
+   "commit": "623aec2984c67c9b2c41696e3181ba0ded74281e",
+   "numbered_sha256": "aea85fd261ee8fc6e129c98301a515d946cc4254a8944f792c8c87c977f59181"
+  }
+ ],
+ "bugs": [
+  {
+   "file": "f00_scrub.py",
+   "lines": [
+    147,
+    150
+   ],
+   "fix_commit": "15637ed14896110a5675ec5550b5b11769d67eb9",
+   "date": "2026-09-03"
+  },
+  {
+   "file": "f01_wsgi.py",
+   "lines": [
+    450,
+    451,
+    452,
+    453
+   ],
+   "fix_commit": "9e11574a802d5fc209e097fed075611ee2a4b9a8",
+   "date": "2026-11-03"
+  },
+  {
+   "file": "f02_odnoklassniki.py",
+   "lines": [
+    238
+   ],
+   "fix_commit": "fa9886678eb65103303c627b8e013f13f8999b41",
+   "date": "2026-10-23"
+  },
+  {
+   "file": "f03__signature.py",
+   "lines": [
+    160,
+    161
+   ],
+   "fix_commit": "fe5b5ce5581f10626a16dc7ff4159cf3cb6ddbec",
+   "date": "2026-11-09"
+  },
+  {
+   "file": "f04_keymanager.py",
+   "lines": [
+    156
+   ],
+   "fix_commit": "10394b0efdc9b60c29e3e37f4f9722efe192abc2",
+   "date": "2026-09-25"
+  },
+  {
+   "file": "f05_loaddata.py",
+   "lines": [
+    8,
+    396
+   ],
+   "fix_commit": "2d50268e63b2ea6faeb69b8d39f36c6b5b57c645",
+   "date": "2026-11-10"
+  },
+  {
+   "file": "f06_utils.py",
+   "lines": [
+    367,
+    368,
+    373
+   ],
+   "fix_commit": "bc9d45cecc52805a05cf3b3c677ddbc05e790e4d",
+   "date": "2026-11-28"
+  },
+  {
+   "file": "f07_arq.py",
+   "lines": [
+    339,
+    340,
+    342
+   ],
+   "fix_commit": "68bc4ddf93bcef8475d2c89f3a16325d904fc93c",
+   "date": "2026-10-22"
+  },
+  {
+   "file": "f08___init__.py",
+   "lines": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    55
+   ],
+   "fix_commit": "554a41d9bc46a3820bed1ce8690313e7f1b035bf",
+   "date": "2026-11-30"
+  },
+  {
+   "file": "f09_inspector.py",
+   "lines": [
+    153,
+    155
+   ],
+   "fix_commit": "fc58d0b4aa48eedc03776416998d70dda61dfe48",
+   "date": "2026-10-09"
+  },
+  {
+   "file": "f10___init__.py",
+   "lines": [
+    19,
+    29,
+    213
+   ],
+   "fix_commit": "2432e01fa348c3bf5866c0bc3e9e747d397442b1",
+   "date": "2026-11-25"
+  },
+  {
+   "file": "f11_validation.py",
+   "lines": [
+    254,
+    255
+   ],
+   "fix_commit": "1434b52caa0ad0d306a156e170983aa2f950889f",
+   "date": "2026-10-05"
+  },
+  {
+   "file": "f12_humanize.py",
+   "lines": [
+    211,
+    216,
+    306,
+    316,
+    334
+   ],
+   "fix_commit": "ef0196228539ed15c84f3d84c0ce902839c83d33",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "f13_convolutions.py",
+   "lines": [
+    7,
+    99
+   ],
+   "fix_commit": "2c89c30012477411849aa590861dfcae7d1e11f4",
+   "date": "2026-10-18"
+  },
+  {
+   "file": "f14_range_index.py",
+   "lines": [
+    12,
+    421,
+    422,
+    423
+   ],
+   "fix_commit": "1ec5d54fc6de320e869747595681016ff08c1481",
+   "date": "2026-12-09"
+  },
+  {
+   "file": "f15_import.py",
+   "lines": [
+    56
+   ],
+   "fix_commit": "f59fabadc7e916d5095e98b83f13a37a7aaf2adc",
+   "date": "2026-12-05"
+  },
+  {
+   "file": "f16_logging_util.py",
+   "lines": [
+    9,
+    273
+   ],
+   "fix_commit": "5089013663218184ac0971d46e2cfb8a0956680c",
+   "date": "2026-11-02"
+  },
+  {
+   "file": "f17_arte.py",
+   "lines": [
+    136
+   ],
+   "fix_commit": "49b0a3fc79cc2a430abc7880855906346484685d",
+   "date": "2026-11-19"
+  },
+  {
+   "file": "f18_document_exporter.py",
+   "lines": [
+    517,
+    518
+   ],
+   "fix_commit": "6e717817c6cf09b4f3570db5cd4272e15ed0d7c4",
+   "date": "2026-10-12"
+  },
+  {
+   "file": "f19___init__.py",
+   "lines": [
+    310
+   ],
+   "fix_commit": "ccec6e72bfbcb8ff498a3467840e591662885958",
+   "date": "2026-09-14"
+  },
+  {
+   "file": "f20_functional.py",
+   "lines": [
+    248,
+    258
+   ],
+   "fix_commit": "a49e5092aacc7de8cf6fd94a6525bf2cfce49d09",
+   "date": "2026-10-12"
+  },
+  {
+   "file": "f21_lsoda.py",
+   "lines": [
+    172,
+    173,
+    174,
+    175
+   ],
+   "fix_commit": "fcf233c7e8c9946f9e10a043cc5a323ed4d22858",
+   "date": "2026-11-24"
+  },
+  {
+   "file": "f22_helper.py",
+   "lines": [
+    181,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194
+   ],
+   "fix_commit": "23468a00bb909d03b799378f0f8a89a43d8d152a",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "f23__typing_extra.py",
+   "lines": [
+    210,
+    211,
+    212
+   ],
+   "fix_commit": "7cb6ee4c0550ab0380259e10cfaeef4659767de4",
+   "date": "2026-10-09"
+  },
+  {
+   "file": "f24_transpose.py",
+   "lines": [
+    73
+   ],
+   "fix_commit": "a237204ae5c05d5472a1fc98fd5ac25f870b6e23",
+   "date": "2026-11-06"
+  },
+  {
+   "file": "f25_ops.py",
+   "lines": [
+    25,
+    473,
+    474,
+    492,
+    495
+   ],
+   "fix_commit": "efe726ef2fd13aedbd8b1126a1a749df02b74c15",
+   "date": "2026-10-14"
+  },
+  {
+   "file": "f26_pytorch_utils.py",
+   "lines": [
+    216
+   ],
+   "fix_commit": "b19c4a6669eab3d446789405d5bd00c3ace65863",
+   "date": "2026-10-19"
+  },
+  {
+   "file": "f27_binning.py",
+   "lines": [
+    80,
+    84
+   ],
+   "fix_commit": "b8de23fabf7eb3b9c8a8e74c6a2b40697864200b",
+   "date": "2026-11-03"
+  },
+  {
+   "file": "f28__schema.py",
+   "lines": [
+    340
+   ],
+   "fix_commit": "d5425a893d6cdc80c543d0fc3617841b3199f6c5",
+   "date": "2026-09-19"
+  },
+  {
+   "file": "f29__data.py",
+   "lines": [
+    13,
+    41,
+    150
+   ],
+   "fix_commit": "b6a721f361c9146b99b6851af37b4945cd081208",
+   "date": "2026-12-17"
+  },
+  {
+   "file": "f30_config.py",
+   "lines": [
+    386,
+    387
+   ],
+   "fix_commit": "d248902f90cfdc7aff0a331b7706e7805b20bfc8",
+   "date": "2026-11-26"
+  },
+  {
+   "file": "f31_framework.py",
+   "lines": [
+    52,
+    53,
+    54
+   ],
+   "fix_commit": "1362e52aa7b1b0d0d9e79b251f7368dfd98d5261",
+   "date": "2026-10-08"
+  },
+  {
+   "file": "f32_caches.py",
+   "lines": [
+    96
+   ],
+   "fix_commit": "caea0eb2048855ba9710ee16473dde7eb7cf4c1e",
+   "date": "2026-12-17"
+  },
+  {
+   "file": "f33_FliImagePlugin.py",
+   "lines": [
+    116,
+    121,
+    124,
+    129
+   ],
+   "fix_commit": "2d3f4e0fd9bc27e83804483a217c136fc8a1661e",
+   "date": "2026-10-09"
+  },
+  {
+   "file": "f34_ImageDraw2.py",
+   "lines": [
+    224,
+    240
+   ],
+   "fix_commit": "299623cb2a607e4f08fb18961bb5b5ded15bec14",
+   "date": "2026-11-08"
+  },
+  {
+   "file": "f35_datatypes.py",
+   "lines": [
+    97,
+    98
+   ],
+   "fix_commit": "a4109754c56b2ccf31d97cb21070e9fb63e3191e",
+   "date": "2026-09-10"
+  },
+  {
+   "file": "f36_benchmark_cmd.py",
+   "lines": [
+    302,
+    329,
+    532
+   ],
+   "fix_commit": "e861c72ef8fce604bc55c497c7b92d9a2026e093",
+   "date": "2026-09-03"
+  },
+  {
+   "file": "f37_availability.py",
+   "lines": [
+    48,
+    49,
+    50,
+    52,
+    53,
+    60
+   ],
+   "fix_commit": "62c1fd378587345ab245bc242baf52456cde7f51",
+   "date": "2026-10-05"
+  },
+  {
+   "file": "f38_client_proto.py",
+   "lines": [
+    206,
+    207,
+    208
+   ],
+   "fix_commit": "b8294bb9e9c20e2ea18007a33f73bb2a36552e39",
+   "date": "2026-12-14"
+  },
+  {
+   "file": "f39_installer.py",
+   "lines": [
+    373
+   ],
+   "fix_commit": "b486b0f385b952b6bdd935ae7fd8a4d604dc9936",
+   "date": "2026-09-27"
+  },
+  {
+   "file": "f40_savehar.py",
+   "lines": [
+    259
+   ],
+   "fix_commit": "e2d6820305af9e4103e5df042fc5be69c83d2320",
+   "date": "2026-12-14"
+  },
+  {
+   "file": "f41_cache_policies.py",
+   "lines": [
+    48,
+    49,
+    50
+   ],
+   "fix_commit": "412a654226febf6b004c5181da10632b701e3d9f",
+   "date": "2026-10-26"
+  },
+  {
+   "file": "f42_add.py",
+   "lines": [
+    78
+   ],
+   "fix_commit": "d59ff3b47c5d70b5e4934db874e94ea78b98feb8",
+   "date": "2026-10-28"
+  },
+  {
+   "file": "f43_diagnostics.py",
+   "lines": [
+    21,
+    60,
+    61,
+    62
+   ],
+   "fix_commit": "971c3728c49ebcdd2fff2f532565154ea5dc546a",
+   "date": "2026-12-02"
+  },
+  {
+   "file": "f44___init__.py",
+   "lines": [
+    48
+   ],
+   "fix_commit": "7a2af945a48e3cad7b5dffb489936d33e2ba2984",
+   "date": "2026-11-15"
+  },
+  {
+   "file": "f45_actions.py",
+   "lines": [
+    341
+   ],
+   "fix_commit": "a44083290283b087173e9ec5533bba48ad9e66fd",
+   "date": "2026-10-19"
+  },
+  {
+   "file": "f46_createsuperuser.py",
+   "lines": [
+    268
+   ],
+   "fix_commit": "37f5094288719a7cf4eaf349e08db1de88af1a60",
+   "date": "2026-12-18"
+  },
+  {
+   "file": "f47_attachments.py",
+   "lines": [
+    143
+   ],
+   "fix_commit": "f8864191a9bf19555e8da2e86b228998e10377d7",
+   "date": "2026-12-08"
+  },
+  {
+   "file": "f48__repr.py",
+   "lines": [
+    114,
+    122
+   ],
+   "fix_commit": "fa156283c7b3bfacf9be38c181dc5427b6c94425",
+   "date": "2026-11-16"
+  },
+  {
+   "file": "f49_swap.py",
+   "lines": [
+    193,
+    216,
+    305,
+    339,
+    383
+   ],
+   "fix_commit": "5f9d15fb7e40d00f75908760725fb0c7dc1f50d4",
+   "date": "2026-11-11"
+  },
+  {
+   "file": "f50___init__.py",
+   "lines": [
+    454
+   ],
+   "fix_commit": "32a46625c24cbc72adc5a77296b085a49c47ae12",
+   "date": "2026-10-23"
+  },
+  {
+   "file": "f51_sqlite.py",
+   "lines": [
+    23,
+    358,
+    416
+   ],
+   "fix_commit": "7adae875c036dae90fa8a043f23c64f76406d3c3",
+   "date": "2026-11-23"
+  },
+  {
+   "file": "f52_permutation.py",
+   "lines": [
+    89
+   ],
+   "fix_commit": "9d7e5b8f20b09f942cad97eb77910d4aa32f799c",
+   "date": "2026-11-24"
+  },
+  {
+   "file": "f53_GimpGradientFile.py",
+   "lines": [
+    126
+   ],
+   "fix_commit": "046a61b874635598a1a1308dcee14da3f24f5f10",
+   "date": "2026-12-02"
+  },
+  {
+   "file": "f54_image_processing_emu3.py",
+   "lines": [
+    211
+   ],
+   "fix_commit": "58d05ca5724a434979a9fb26d4ed65dce856b854",
+   "date": "2026-11-05"
+  },
+  {
+   "file": "f55__decomp_cholesky.py",
+   "lines": [
+    217,
+    218
+   ],
+   "fix_commit": "18093a5b383d0d290fe587e4f8141c69219fb912",
+   "date": "2026-12-04"
+  },
+  {
+   "file": "f56_publish.py",
+   "lines": [
+    91
+   ],
+   "fix_commit": "906ba21dff6f08c0df7d381a5e7879e12f6102e0",
+   "date": "2026-10-30"
+  },
+  {
+   "file": "f57_session_state_proxy.py",
+   "lines": [
+    123,
+    124
+   ],
+   "fix_commit": "50f85fdcb3c275755bb52d6782dee9a65ec3d9f7",
+   "date": "2026-10-13"
+  },
+  {
+   "file": "f58_users.py",
+   "lines": [
+    21,
+    191
+   ],
+   "fix_commit": "e2a0e8a4c40979c2b28939ec54f6cbfa60382ee7",
+   "date": "2026-09-14"
+  },
+  {
+   "file": "f59_pins.py",
+   "lines": [
+    275
+   ],
+   "fix_commit": "a53efcf6468a11d96c5c762b3741fae8919333e3",
+   "date": "2026-09-18"
+  }
+ ]
+}

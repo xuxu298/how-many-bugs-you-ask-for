@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "Missing continue after int() failure; falls through to break, lines unset/stale"
+}
+],
+"list_price_usd": 0.09431999999999999,
+"output_tokens": 2750,
+"input_tokens": 4916,
+"ms": 20900
+}

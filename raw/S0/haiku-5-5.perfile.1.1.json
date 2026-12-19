@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "Parsed URL scheme is discarded to '_', so uscheme stays None and the scheme is ignored."
+}
+],
+"list_price_usd": 0.0009548,
+"output_tokens": 1038,
+"input_tokens": 2180,
+"ms": 9702
+}

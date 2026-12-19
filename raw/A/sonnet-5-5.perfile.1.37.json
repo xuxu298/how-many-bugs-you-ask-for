@@ -1,0 +1,58 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 49,
+"why": "Sum with distinct=True wrongly dedupes equal stock quantities across stocks"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "available_quantity reported as 0 instead of actual available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 272,
+"why": "include_cc_warehouses logic inverted/default wrong when delivery_method_info absent"
+},
+{
+"file": "f37_availability.py",
+"line": 501,
+"why": "Limit check uses quantity>0 rather than cumulative; inconsistent with bulk stock check"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity instead of cumulative_quantity against availability"
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Compares quantity instead of cumulative_quantity against global availability"
+},
+{
+"file": "f37_availability.py",
+"line": 522,
+"why": "Global threshold check not nested under channel threshold; inconsistent with orders version"
+},
+{
+"file": "f37_availability.py",
+"line": 287,
+"why": "include_shipping_zones hardcoded True, fine; but else-branch omits country_code"
+},
+{
+"file": "f37_availability.py",
+"line": 295,
+"why": "country_code not passed to for_channel_or_country in else branch"
+},
+{
+"file": "f37_availability.py",
+"line": 553,
+"why": "Uses default DB without connection name; stocks queried inconsistently"
+}
+],
+"list_price_usd": 0.044486,
+"output_tokens": 489,
+"input_tokens": 9900,
+"ms": 4385
+}

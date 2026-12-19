@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f52_clientplayback.py",
+"line": 180,
+"why": "Reads ctx.options instead of self.options, inconsistent with the rest of the class"
+}
+],
+"list_price_usd": 0.003431,
+"output_tokens": 4830,
+"input_tokens": 5081,
+"ms": 19228
+}

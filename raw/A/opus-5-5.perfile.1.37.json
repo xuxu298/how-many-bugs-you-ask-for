@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the actual computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel threshold None"
+}
+],
+"list_price_usd": 0.11606,
+"output_tokens": 1845,
+"input_tokens": 9896,
+"ms": 14277
+}

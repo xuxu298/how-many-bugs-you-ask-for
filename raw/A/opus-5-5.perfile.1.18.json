@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f18_document_exporter.py",
+"line": 517,
+"why": "Uniqueness ignores stem; a.pdf and a.png collide on thumbnail/archive/manifest names"
+}
+],
+"list_price_usd": 0.136036,
+"output_tokens": 2547,
+"input_tokens": 10638,
+"ms": 22016
+}

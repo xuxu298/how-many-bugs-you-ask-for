@@ -1,0 +1,994 @@
+{
+ "set": "B",
+ "files": [
+  {
+   "name": "f00_estimator.py",
+   "repo": "scikit-learn/scikit-learn",
+   "path": "sklearn/utils/_repr_html/estimator.py",
+   "commit": "f9b84ece17a125aae51e6680aa8f4284d1c99c2e",
+   "numbered_sha256": "77bbad5afc660e75da495191fef973b94bf587332077e5ed7468c742cc8440b5"
+  },
+  {
+   "name": "f01_weighted.py",
+   "repo": "pydata/xarray",
+   "path": "xarray/computation/weighted.py",
+   "commit": "b369e48c535eae5f0a0fc21b8e64669f7ab97b64",
+   "numbered_sha256": "203f83160ec652e9a2d23ae7870afcc826fbafb41b9f7a41cf4ad8de8cfcd28c"
+  },
+  {
+   "name": "f02_geojson.py",
+   "repo": "django/django",
+   "path": "django/contrib/gis/gdal/geojson.py",
+   "commit": "29b7829d6a6ff553feabc99688504a61aa00de3f",
+   "numbered_sha256": "e15d709e158822fcb6a9b75a86c21231b6bdd18fef3ad7757ef27811044cc80a"
+  },
+  {
+   "name": "f03__norm.py",
+   "repo": "scipy/scipy",
+   "path": "scipy/sparse/linalg/_norm.py",
+   "commit": "3a3c6385bfd49382f55ad92278df732382866f63",
+   "numbered_sha256": "5766aff8d3893aaa741f81b8e8715c1ce817c5e8c153cdfd3aeeb2082ed7e219"
+  },
+  {
+   "name": "f04_climate.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/switchbot_cloud/climate.py",
+   "commit": "54657b786735c9121d51294ff26594e981105b6f",
+   "numbered_sha256": "7934c23d33a949157814f18f14fc86c0c4b470abeb215b182abfbf2e9658c379"
+  },
+  {
+   "name": "f05__policy.py",
+   "repo": "langchain-ai/langchain",
+   "path": "libs/core/langchain_core/_security/_policy.py",
+   "commit": "1f587e3f4e0b34d67ea83896f74f855ee6ec103f",
+   "numbered_sha256": "a074e6c276fa965bbb624df3e76a66251da31eb16fde8f80202eefb97e016a95"
+  },
+  {
+   "name": "f06_datetime.py",
+   "repo": "apache/airflow",
+   "path": "task-sdk/src/airflow/sdk/serde/serializers/datetime.py",
+   "commit": "b9e46d64ee5231db886e0419bcb6ebe32a4d022f",
+   "numbered_sha256": "91970aea0c54dc836acf9363058d673a382fae0390e7f24150cdcf4534fc044b"
+  },
+  {
+   "name": "f07___init__.py",
+   "repo": "esphome/esphome",
+   "path": "esphome/components/usb_uart/__init__.py",
+   "commit": "61d98534f64ec63ecea0c6bf919b13aba3f16c70",
+   "numbered_sha256": "3160f2777d96cd15e12a946b292a3d712b5b1fa70a0d52a690ae8e7d5db7d03e"
+  },
+  {
+   "name": "f08_otlp.py",
+   "repo": "getsentry/sentry-python",
+   "path": "sentry_sdk/integrations/otlp.py",
+   "commit": "4e6ab73df1a24812669941ca99b94f5b6b87f318",
+   "numbered_sha256": "2ae54e0ef6a7b983a8994b0ed05246610c4d7131e3d87f05caf4b3bcec0df7c6"
+  },
+  {
+   "name": "f09_watermarking.py",
+   "repo": "huggingface/transformers",
+   "path": "src/transformers/generation/watermarking.py",
+   "commit": "4fed66c283a91ed8e07241a35ec8a578ad491c48",
+   "numbered_sha256": "618c3a518c34837de1b876dc8cadd20848fd98630e762bf646c9ea8889115103"
+  },
+  {
+   "name": "f10_climate.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/sensibo/climate.py",
+   "commit": "bba4fa8f3a24e057ff7d1b687b85108a6dd7bba6",
+   "numbered_sha256": "a0935eb2c9ffa0b5a47b4419be850869e392fced1edfe4d805c9db02ced6adde"
+  },
+  {
+   "name": "f11_reboot.py",
+   "repo": "ansible/ansible",
+   "path": "lib/ansible/plugins/action/reboot.py",
+   "commit": "e06664752f3adfdbd5d636993340d5d5f662207d",
+   "numbered_sha256": "badd70dec4ba7468773cd685f7c74b5ea355138a940df1f4bd71738ef736bcc9"
+  },
+  {
+   "name": "f12___init__.py",
+   "repo": "scikit-learn/scikit-learn",
+   "path": "sklearn/model_selection/__init__.py",
+   "commit": "9ac73fe26b92e21aca14a9551e683bf23fc7c49e",
+   "numbered_sha256": "e03ce6fe585e0d09eeaf0d780802a091fd2c8182d0c6026522bf80aa681512ab"
+  },
+  {
+   "name": "f13__base.py",
+   "repo": "scikit-learn/scikit-learn",
+   "path": "sklearn/feature_selection/_base.py",
+   "commit": "ff9a412cc29c4df25470d51b01a23cb1684693b1",
+   "numbered_sha256": "c58dd83b23aa09276e264fdf706178ce0409d85530f88ea259d18e5a20b46c50"
+  },
+  {
+   "name": "f14_bulk_operations.py",
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": "src/documents/bulk_operations.py",
+   "commit": "0596579d4bb1c8147ee091c6b4105d1ffb2afd87",
+   "numbered_sha256": "b2c4ceb0e2371b89c72a742872c052854cc3458e49e0f536044b24fa3c4de368"
+  },
+  {
+   "name": "f15__known_annotated_metadata.py",
+   "repo": "pydantic/pydantic",
+   "path": "pydantic/_internal/_known_annotated_metadata.py",
+   "commit": "6208022f515f48a35642838caf48d62d1d82e398",
+   "numbered_sha256": "59f1db35307afee8445c11aa4be394912d8356dd446b6e22f29fb34fcbc9b78f"
+  },
+  {
+   "name": "f16_fsdp.py",
+   "repo": "huggingface/transformers",
+   "path": "src/transformers/distributed/fsdp.py",
+   "commit": "bf4231547fdf2e8a6efcd56ffa478e2659056eb3",
+   "numbered_sha256": "ec176c6af8f15e323f39539fbd4cb8df78af0eb762e118122c0670d9d7695dab"
+  },
+  {
+   "name": "f17_scrubber.py",
+   "repo": "getsentry/sentry-python",
+   "path": "sentry_sdk/scrubber.py",
+   "commit": "80760ede5c56ac7c16b5d117d0b9092b648d29a1",
+   "numbered_sha256": "86fab24c8958f1dfe12710003ba3b4a9aa43fc4bdbbd97eecce38b33b62f1bc5"
+  },
+  {
+   "name": "f18_setup.py",
+   "repo": "getsentry/sentry-python",
+   "path": "setup.py",
+   "commit": "60116acb4a6491138a0b7993949fbe051f2adf82",
+   "numbered_sha256": "ee76d805e174e7a53ba4edf8c7146765c9f65fdf1c8d06d24e1c3ef0b6e4a386"
+  },
+  {
+   "name": "f19_profile_loader.py",
+   "repo": "conan-io/conan",
+   "path": "conan/internal/api/profile/profile_loader.py",
+   "commit": "7b26c3282feccfbb5c7bff91ea4bea9180ec6c21",
+   "numbered_sha256": "d1be0a5e9c207bd4ec28978067e6a3794b5f3b0391b3d8826d091e8ce6c2e3e9"
+  },
+  {
+   "name": "f20_db_command.py",
+   "repo": "apache/airflow",
+   "path": "airflow-core/src/airflow/cli/commands/db_command.py",
+   "commit": "f0e82be31634fd784abce417f4b89f31ae1af4ae",
+   "numbered_sha256": "a092bcb8f28655e5f08c7b75dc7000496227b9807f21fa191540337227ce9797"
+  },
+  {
+   "name": "f21__ni_support.py",
+   "repo": "scipy/scipy",
+   "path": "scipy/ndimage/_ni_support.py",
+   "commit": "7eb5bd728c158c40aaec4dbece59ba65fc7545d2",
+   "numbered_sha256": "7b959e97965e7e84c0dbd88add067489db7462d6457c8478ad3665411f755ef7"
+  },
+  {
+   "name": "f22__decomp_cossin.py",
+   "repo": "scipy/scipy",
+   "path": "scipy/linalg/_decomp_cossin.py",
+   "commit": "b3b0ea0568e2e6f57bdb7c815af6719355754f54",
+   "numbered_sha256": "c515324ea93ab71e4a097390588ff92238d64b6b7cdb61e051b4f96b77422d55"
+  },
+  {
+   "name": "f23_special_methods_checker.py",
+   "repo": "pylint-dev/pylint",
+   "path": "pylint/checkers/classes/special_methods_checker.py",
+   "commit": "ad2fb9bcfba0b1e5f004b0806f4d315fae30deac",
+   "numbered_sha256": "77f07e2a024d61ea54acc339e6c443f82b645bbf609375edf6719a9bc1c688e3"
+  },
+  {
+   "name": "f24_tesseract.py",
+   "repo": "paperless-ngx/paperless-ngx",
+   "path": "src/paperless/parsers/tesseract.py",
+   "commit": "8705bd510abe22b09e30a586062f8a65f2f3721b",
+   "numbered_sha256": "8c61bad75b3ad989ab28447060faf3bc52abc93f9dc037bf501606b2da643273"
+  },
+  {
+   "name": "f25_text_to_audio.py",
+   "repo": "huggingface/transformers",
+   "path": "src/transformers/pipelines/text_to_audio.py",
+   "commit": "3384908511545a9c146de65f01f3d29b90b2add6",
+   "numbered_sha256": "7f8281699958b2f484c543af4bc30017c967fe3d0a4d6129066d00d935f2abdd"
+  },
+  {
+   "name": "f26_version_range.py",
+   "repo": "conan-io/conan",
+   "path": "conan/internal/model/version_range.py",
+   "commit": "d1c2245442eef0c1b7175849f1d4caf9f78a44c6",
+   "numbered_sha256": "1740d5fcce11c5ace61a7b1596fb4df030b253ec3092ed203d9c6e546bf4fd04"
+  },
+  {
+   "name": "f27_cloud_logging_task_handler.py",
+   "repo": "apache/airflow",
+   "path": "providers/google/src/airflow/providers/google/cloud/log/cloud_logging_task_handler.py",
+   "commit": "556327235325fe6f0ae204ac6ddf50a5186ad34b",
+   "numbered_sha256": "3e29eeddb4903315eb5bdb5da44d946a68a9812495a45f738ecc8c6b418ceff7"
+  },
+  {
+   "name": "f28_stats.py",
+   "repo": "apache/airflow",
+   "path": "shared/observability/src/airflow_shared/observability/metrics/stats.py",
+   "commit": "42bbe8d5916319af6c279a5ec99c449fdf569226",
+   "numbered_sha256": "06a5b69b96e4801783badf0a9321a8b597cea4af4ab644154a5b4992752de3b8"
+  },
+  {
+   "name": "f29___init__.py",
+   "repo": "streamlit/streamlit",
+   "path": "lib/streamlit/components/v2/__init__.py",
+   "commit": "6af266f06fd1d33ff7e3c4b957ac878a7e5245b3",
+   "numbered_sha256": "72675c6a6752c1f1875e9fbdd3a3d19a2e921eecc07a75a2058b5cc7738662dd"
+  },
+  {
+   "name": "f30_cyclonedx.py",
+   "repo": "conan-io/conan",
+   "path": "conan/tools/sbom/cyclonedx.py",
+   "commit": "0a25d924ff36ad13010575c659f0682c6eb74cd5",
+   "numbered_sha256": "3aa7bbc0e14aa78f352a9d0648b2979b915b64d2993dfc3b39ba01473b57b6b8"
+  },
+  {
+   "name": "f31_target_configuration.py",
+   "repo": "conan-io/conan",
+   "path": "conan/tools/cmake/cmakeconfigdeps/target_configuration.py",
+   "commit": "af50b0f6bbae52b2a118d62db8eb6102ec2bab52",
+   "numbered_sha256": "3bd22fa91b8741ca4e6d2958fe6d517ecab8d520623033941ea67592e9ac005a"
+  },
+  {
+   "name": "f32__urllib.py",
+   "repo": "yt-dlp/yt-dlp",
+   "path": "yt_dlp/networking/_urllib.py",
+   "commit": "f9eee6ba6252ea7924d2afcc27da4fd99c4dae3f",
+   "numbered_sha256": "8b31407ec34023361615b5069b5b117a87d1967fe8a8b14cb6990920686b9fde"
+  },
+  {
+   "name": "f33_schedules.py",
+   "repo": "PrefectHQ/prefect",
+   "path": "src/prefect/client/schemas/schedules.py",
+   "commit": "a63ca438c16393dfda92d5477bea302c8c57cd10",
+   "numbered_sha256": "64de2464ecdd13a8299538dc3cad4a367f6e194a86213a6403f37f6e05af44e3"
+  },
+  {
+   "name": "f34_time.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/smartthings/time.py",
+   "commit": "e3d9ac91b2e97e9731b12f87da6420527c9eec89",
+   "numbered_sha256": "c9aa69b5e694b0f5e77095865a7239d853374cfb4745298faaa84eb8f5a8337a"
+  },
+  {
+   "name": "f35_block.py",
+   "repo": "PrefectHQ/prefect",
+   "path": "src/prefect/cli/block.py",
+   "commit": "aea22cb39b069392b5eefd267f9f3a6f864e72be",
+   "numbered_sha256": "f0a05eda6dcd8107dc7930136d07d44d5da4f3c628281d917a0556313c41bcc6"
+  },
+  {
+   "name": "f36_sdk.py",
+   "repo": "apache/airflow",
+   "path": "providers/common/compat/src/airflow/providers/common/compat/sdk.py",
+   "commit": "35d64d2f11a5895b1045671e38bc4536bf439959",
+   "numbered_sha256": "565bd72baa6ff6333dbb588e4738f6fef77f8f6f097ab0129a9eba4d38861a27"
+  },
+  {
+   "name": "f37_deezer.py",
+   "repo": "beetbox/beets",
+   "path": "beetsplug/deezer.py",
+   "commit": "cef180ea80de0327bffd11e905fb8b2aea30adad",
+   "numbered_sha256": "314916c08a43e7abe2e099e8a6a929ad3b1e68a9edcab3a0c33eb1378dd03251"
+  },
+  {
+   "name": "f38_cache.py",
+   "repo": "django/django",
+   "path": "django/utils/cache.py",
+   "commit": "adeef108afa7c6c50959cf2c94a4d4efbf1fae91",
+   "numbered_sha256": "cc6c7d4512f605d1b13672b2eb7d3b1747e032ebfa75092d9648df7b8a86bd5e"
+  },
+  {
+   "name": "f39_cache.py",
+   "repo": "iterative/dvc",
+   "path": "dvc/stage/cache.py",
+   "commit": "1c06f9860af61d3947adafac99d8206f713dbfdd",
+   "numbered_sha256": "c0f3c0e2cace043ae211193c5cbe1164ff00116024e17b66794ad6b863f95c6c"
+  },
+  {
+   "name": "f40_workspace.py",
+   "repo": "conan-io/conan",
+   "path": "conan/api/subapi/workspace.py",
+   "commit": "08d3ad29e71bf29048251e437c1471ea0a4ef274",
+   "numbered_sha256": "55e6e79d52a84534fe4b6d8e8b4c7144699b5dd922c3446ea08e35eb5e01aa0f"
+  },
+  {
+   "name": "f41_entity.py",
+   "repo": "langchain-ai/langchain",
+   "path": "libs/langchain/langchain_classic/memory/entity.py",
+   "commit": "89baaec5fe97d32408c1b3d962e7c125073d4d55",
+   "numbered_sha256": "fd31b5438b3b4da02cbb004b9499c35b4ee66934a12dbcefabd58ea14faf2629"
+  },
+  {
+   "name": "f42_video_processing_minicpmv4_6.py",
+   "repo": "huggingface/transformers",
+   "path": "src/transformers/models/minicpmv4_6/video_processing_minicpmv4_6.py",
+   "commit": "6f2e80bdad560947903bb4bde8043ae95387069a",
+   "numbered_sha256": "4b21e0eab2b335db1899710dd998bbee8b67b133c23cf3a4e27b797524b3ccbc"
+  },
+  {
+   "name": "f43_data_import.py",
+   "repo": "zulip/zulip",
+   "path": "zerver/actions/data_import.py",
+   "commit": "0693f5b8727373dadf07ae2681fcbf9f7151ec2b",
+   "numbered_sha256": "1b8ccbd744cf41dc49e8ed29891f3c400c163c62b401d8e3b4b30136866a284b"
+  },
+  {
+   "name": "f44_characteristics.py",
+   "repo": "sqlalchemy/sqlalchemy",
+   "path": "lib/sqlalchemy/engine/characteristics.py",
+   "commit": "ae11d43079207e159f3ba00f3c0e5188e2ccfe45",
+   "numbered_sha256": "0c33ed62c6ee6bcf41826f69f8023d9660c4e2a7885a786cd6a0c61efc28ca3c"
+  },
+  {
+   "name": "f45_mongodb.py",
+   "repo": "celery/celery",
+   "path": "celery/backends/mongodb.py",
+   "commit": "0c87f964747ffb1807e9c9231772a24278339089",
+   "numbered_sha256": "9d43b24565cb975d2681fea27884876daa701a85239464946cfbffbebe4af029"
+  },
+  {
+   "name": "f46_publisher.py",
+   "repo": "python-poetry/poetry",
+   "path": "src/poetry/publishing/publisher.py",
+   "commit": "86093b2cb42389125430918eba79303155190c7f",
+   "numbered_sha256": "804185c9c08e41eb611d8639912e8984048d17879ea3eba710051f29db5ec0f9"
+  },
+  {
+   "name": "f47_slice.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/matrices/expressions/slice.py",
+   "commit": "ae4eae1f272c9d732d9c2ad1fc4d9bf684b465b8",
+   "numbered_sha256": "649c82bfed2a598c326431afe4df46ee51f941e6df22dbbebc8c3ad710bd6bad"
+  },
+  {
+   "name": "f48_FpxImagePlugin.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/FpxImagePlugin.py",
+   "commit": "aa6b22eb1854f8f8eac70e39d83281ab95107e87",
+   "numbered_sha256": "fe8f9d609a8fe57b0b0df675e7cd3b672aa89f5d234db69a4b79bebacdb6d652"
+  },
+  {
+   "name": "f49_profile_visualize.py",
+   "repo": "dask/dask",
+   "path": "dask/diagnostics/profile_visualize.py",
+   "commit": "c0df579d86f69510ba42ec9740cb7badd4fa7440",
+   "numbered_sha256": "44b5811eeea1a9d8513359538d198620aec871d9fd09b0660c3c15204a69a6af"
+  },
+  {
+   "name": "f50_special.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/matrices/expressions/special.py",
+   "commit": "81a4fafbf9c60c6ef434a495aaa34a03c65118fc",
+   "numbered_sha256": "aedb9d2bc70514f6727b69295b96af82865008378fa3a93e6f613332f2cc7da0"
+  },
+  {
+   "name": "f51_ImagePalette.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/ImagePalette.py",
+   "commit": "4a5ac32ae86fc096f3df3ea45ca7154aff5ea42c",
+   "numbered_sha256": "dc5d2f677a3bcb249fe2da89833dc6f54f552b3d0e8be7244948f72e5852e103"
+  },
+  {
+   "name": "f52_email_mirror.py",
+   "repo": "zulip/zulip",
+   "path": "zerver/lib/email_mirror.py",
+   "commit": "81d9d89d1344b00cd941f29fce60e26e8c4bcb51",
+   "numbered_sha256": "c292a8a1fc5c7b1c652e66537cdcd481a76fb5f85d6b9a2b4bffee0af5173476"
+  },
+  {
+   "name": "f53__base.py",
+   "repo": "scikit-learn/scikit-learn",
+   "path": "sklearn/mixture/_base.py",
+   "commit": "6e8a62e1f3be35c81bd6554f01755daa8c88a8da",
+   "numbered_sha256": "329e59cb3db4f1f390b327657d61d2cd72af853ab3db61568a8f4e8c08a7ec48"
+  },
+  {
+   "name": "f54_search.py",
+   "repo": "saleor/saleor",
+   "path": "saleor/core/search.py",
+   "commit": "7c0cb0c21e21a6e03eba8204ed1cbce126093a47",
+   "numbered_sha256": "a064515eaf34d5330d6fe77a11ea04b28c0a6e3f1691667b7fecab18fdb25626"
+  },
+  {
+   "name": "f55_scipy_.py",
+   "repo": "pydata/xarray",
+   "path": "xarray/backends/scipy_.py",
+   "commit": "ede38e513f648eaf38fc5acf5ad03fba05c35d8d",
+   "numbered_sha256": "f9d8f9a97294e5a2b73ae2c9e9b19bfcc6edd5c71989fbf7e523726545f8c205"
+  },
+  {
+   "name": "f56_main.py",
+   "repo": "psf/black",
+   "path": "action/main.py",
+   "commit": "55996d1fb8342725c8a19b6023cd9439c3c1d6f7",
+   "numbered_sha256": "a51301bea30ad8af1e382b2f44413e83eb7b8e47c8ae46b33811a8c27a048208"
+  },
+  {
+   "name": "f57_fenced_code.py",
+   "repo": "zulip/zulip",
+   "path": "zerver/lib/markdown/fenced_code.py",
+   "commit": "609de78c49ec639a2539f5e8439e911d6b6f1946",
+   "numbered_sha256": "837744c174176798b5928b30162fd9e6b937bb51351ad484e7a2577da9dea1ae"
+  },
+  {
+   "name": "f58_gift_card_bulk_create.py",
+   "repo": "saleor/saleor",
+   "path": "saleor/graphql/giftcard/bulk_mutations/gift_card_bulk_create.py",
+   "commit": "941b565c6b8dd2483842d357b019fd42db2a609f",
+   "numbered_sha256": "d78344da695545d4e51b8ddd348efc7d366e119667930528231f74a4906fa619"
+  },
+  {
+   "name": "f59__generics.py",
+   "repo": "pydantic/pydantic",
+   "path": "pydantic/_internal/_generics.py",
+   "commit": "22c4317a5d51d71344275259b4e536c4a90fe53b",
+   "numbered_sha256": "06ddb2e09471ec7b54e08844d494e3d0b7a3b9570be10c37146fb8df5ff5b85c"
+  }
+ ],
+ "bugs": [
+  {
+   "file": "f00_estimator.py",
+   "lines": [
+    565,
+    566
+   ],
+   "fix_commit": "700e8a88eced2fe906a3b26afed72ce99f0dba42",
+   "date": "2026-10-13"
+  },
+  {
+   "file": "f01_weighted.py",
+   "lines": [
+    264,
+    268
+   ],
+   "fix_commit": "2480e0412125890565bb1de74761ddf7ee11956a",
+   "date": "2026-11-22"
+  },
+  {
+   "file": "f02_geojson.py",
+   "lines": [
+    45
+   ],
+   "fix_commit": "d3954c981368eb4439be63f2f165d400f33bcd70",
+   "date": "2026-11-16"
+  },
+  {
+   "file": "f03__norm.py",
+   "lines": [
+    156,
+    175
+   ],
+   "fix_commit": "9345fe2eea062b91c2572f27568674196f6d5d89",
+   "date": "2026-12-02"
+  },
+  {
+   "file": "f04_climate.py",
+   "lines": [
+    140,
+    141,
+    145
+   ],
+   "fix_commit": "19dfed9a6828e985140d342732302df4f0b3a69b",
+   "date": "2026-10-12"
+  },
+  {
+   "file": "f05__policy.py",
+   "lines": [
+    90,
+    128,
+    137,
+    205
+   ],
+   "fix_commit": "2813f7a2fd3a52a64491acd7195b141e409d4709",
+   "date": "2026-10-08"
+  },
+  {
+   "file": "f06_datetime.py",
+   "lines": [
+    107
+   ],
+   "fix_commit": "5aee0fb4ad56d1dd4ce1361f2a06f41138a1e6e0",
+   "date": "2026-09-23"
+  },
+  {
+   "file": "f07___init__.py",
+   "lines": [
+    4,
+    42
+   ],
+   "fix_commit": "4155b82f84dd6d6035355658dd627cb5b1221c0a",
+   "date": "2026-10-12"
+  },
+  {
+   "file": "f08_otlp.py",
+   "lines": [
+    241,
+    242,
+    253
+   ],
+   "fix_commit": "51c91902dd483b4acc95a27f85f53f8af9eadcc5",
+   "date": "2026-11-10"
+  },
+  {
+   "file": "f09_watermarking.py",
+   "lines": [
+    191
+   ],
+   "fix_commit": "6089332919f97e9676afefa2d2b16ede139590d0",
+   "date": "2026-10-30"
+  },
+  {
+   "file": "f10_climate.py",
+   "lines": [
+    422,
+    423
+   ],
+   "fix_commit": "a3e58edf159da3409cb42776f414ea71bbb9d698",
+   "date": "2026-10-19"
+  },
+  {
+   "file": "f11_reboot.py",
+   "lines": [
+    55
+   ],
+   "fix_commit": "739e29c5cc4db39b3d39789887f807917b9b38e1",
+   "date": "2026-12-03"
+  },
+  {
+   "file": "f12___init__.py",
+   "lines": [
+    52,
+    65,
+    66
+   ],
+   "fix_commit": "c95f032d2960b69ed20c1b15f7be5a8aa10595f8",
+   "date": "2026-10-06"
+  },
+  {
+   "file": "f13__base.py",
+   "lines": [
+    21,
+    110,
+    116,
+    119
+   ],
+   "fix_commit": "5f2263132d0cef0bf8ea147162c9326c1470eec1",
+   "date": "2026-09-21"
+  },
+  {
+   "file": "f14_bulk_operations.py",
+   "lines": [
+    2,
+    114,
+    122,
+    149
+   ],
+   "fix_commit": "237521ec4b8e4387d06b1e63cf2e6a548233c939",
+   "date": "2026-11-17"
+  },
+  {
+   "file": "f15__known_annotated_metadata.py",
+   "lines": [
+    51,
+    52,
+    53
+   ],
+   "fix_commit": "b9361e8e715e9dadd67b9e75d541136f827ac378",
+   "date": "2026-09-07"
+  },
+  {
+   "file": "f16_fsdp.py",
+   "lines": [
+    221,
+    222,
+    223
+   ],
+   "fix_commit": "d88946453f945ecdc7bc5cf4427084a5d6c215fe",
+   "date": "2026-10-19"
+  },
+  {
+   "file": "f17_scrubber.py",
+   "lines": [
+    34,
+    87,
+    89,
+    117
+   ],
+   "fix_commit": "12c302b829d008e615e484bff7c24b56eec93f5e",
+   "date": "2026-11-18"
+  },
+  {
+   "file": "f18_setup.py",
+   "lines": [
+    70
+   ],
+   "fix_commit": "25d265b17b40e168951981652d4c40bbbebe5049",
+   "date": "2026-10-22"
+  },
+  {
+   "file": "f19_profile_loader.py",
+   "lines": [
+    2,
+    349
+   ],
+   "fix_commit": "484161ac5a92e2f70510abc037c2a72c7218026e",
+   "date": "2026-11-17"
+  },
+  {
+   "file": "f20_db_command.py",
+   "lines": [
+    351
+   ],
+   "fix_commit": "cc842490b31525c9f908da3902f6676c6b444689",
+   "date": "2026-09-23"
+  },
+  {
+   "file": "f21__ni_support.py",
+   "lines": [
+    131,
+    137
+   ],
+   "fix_commit": "54cfd56673d563d56dc87861e5d275348eac162f",
+   "date": "2026-12-12"
+  },
+  {
+   "file": "f22__decomp_cossin.py",
+   "lines": [
+    116
+   ],
+   "fix_commit": "8500dc55fc35f45c7c4c31a82ba8dcf2ee5386b0",
+   "date": "2026-11-06"
+  },
+  {
+   "file": "f23_special_methods_checker.py",
+   "lines": [
+    21,
+    185,
+    186,
+    187,
+    188,
+    189
+   ],
+   "fix_commit": "57832a982bd2f3ae477ec4d59cd3d9c93df785b6",
+   "date": "2026-10-08"
+  },
+  {
+   "file": "f24_tesseract.py",
+   "lines": [
+    397
+   ],
+   "fix_commit": "12314fcaa8d9137b0d4f36c1e620c9092882ed25",
+   "date": "2026-09-21"
+  },
+  {
+   "file": "f25_text_to_audio.py",
+   "lines": [
+    18,
+    197
+   ],
+   "fix_commit": "9eb65c3231fa04dc746c73dfcf5777be9c31d9d4",
+   "date": "2026-09-14"
+  },
+  {
+   "file": "f26_version_range.py",
+   "lines": [
+    153
+   ],
+   "fix_commit": "0a9e4b70bef8ef814db5272193a9b9be1fad8d99",
+   "date": "2026-11-17"
+  },
+  {
+   "file": "f27_cloud_logging_task_handler.py",
+   "lines": [
+    174
+   ],
+   "fix_commit": "f6c19bd12931f39a437384ebd4389bb69e33f58f",
+   "date": "2026-10-24"
+  },
+  {
+   "file": "f28_stats.py",
+   "lines": [
+    51
+   ],
+   "fix_commit": "baa949fd4b030ebdfe9c9aa1c27543ac8e64a76a",
+   "date": "2026-09-07"
+  },
+  {
+   "file": "f29___init__.py",
+   "lines": [
+    503,
+    505,
+    508,
+    509,
+    518
+   ],
+   "fix_commit": "7c8a13d7d04656b015b7daad175ce936a105ec73",
+   "date": "2026-10-06"
+  },
+  {
+   "file": "f30_cyclonedx.py",
+   "lines": [
+    225
+   ],
+   "fix_commit": "0222f7cf1147096af8be70dea411680d2b277bb1",
+   "date": "2026-10-13"
+  },
+  {
+   "file": "f31_target_configuration.py",
+   "lines": [
+    209
+   ],
+   "fix_commit": "8b153bcadde787d5826204fe560846e89a7d8375",
+   "date": "2026-12-16"
+  },
+  {
+   "file": "f32__urllib.py",
+   "lines": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "fix_commit": "c2901ed367e359e9b70309a10f99c0ba449edcf4",
+   "date": "2026-09-27"
+  },
+  {
+   "file": "f33_schedules.py",
+   "lines": [
+    31
+   ],
+   "fix_commit": "2e8aa4ae56d3974efa1bdf8272fe3464e2267a58",
+   "date": "2026-10-15"
+  },
+  {
+   "file": "f34_time.py",
+   "lines": [
+    105,
+    110
+   ],
+   "fix_commit": "1272dd19499b76bfd9f2af081de26e4b0dbb4309",
+   "date": "2026-11-16"
+  },
+  {
+   "file": "f35_block.py",
+   "lines": [
+    81,
+    523
+   ],
+   "fix_commit": "a4d6fc03fc7b38846814d7e9cfc3dc54c4710444",
+   "date": "2026-11-04"
+  },
+  {
+   "file": "f36_sdk.py",
+   "lines": [
+    156,
+    157
+   ],
+   "fix_commit": "05011bdc714b2508b420c2f6575e62dad2fd6f36",
+   "date": "2026-09-14"
+  },
+  {
+   "file": "f37_deezer.py",
+   "lines": [
+    14,
+    115
+   ],
+   "fix_commit": "59736ebfac151cac4678ff2f8aaeea657cc95829",
+   "date": "2026-09-05"
+  },
+  {
+   "file": "f38_cache.py",
+   "lines": [
+    450
+   ],
+   "fix_commit": "80c997fc23b08897d8611b5439c1877485a4676f",
+   "date": "2026-10-14"
+  },
+  {
+   "file": "f39_cache.py",
+   "lines": [
+    11,
+    33
+   ],
+   "fix_commit": "b59add99ee667f2b352cc1be337619f965fe3fea",
+   "date": "2026-11-06"
+  },
+  {
+   "file": "f40_workspace.py",
+   "lines": [
+    140
+   ],
+   "fix_commit": "8865bb52ab4d612c56e8ff5b6bfcfebb4ba5f813",
+   "date": "2026-11-26"
+  },
+  {
+   "file": "f41_entity.py",
+   "lines": [
+    392
+   ],
+   "fix_commit": "872910ae4392f498e5317d8a85d8507a3d711388",
+   "date": "2026-09-06"
+  },
+  {
+   "file": "f42_video_processing_minicpmv4_6.py",
+   "lines": [
+    478
+   ],
+   "fix_commit": "bc0e71ffef22474fc14fcaa4b399d824eebc0e50",
+   "date": "2026-10-20"
+  },
+  {
+   "file": "f43_data_import.py",
+   "lines": [
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+   ],
+   "fix_commit": "b9419cb4af855257f424cd66942cfaa171390668",
+   "date": "2026-12-08"
+  },
+  {
+   "file": "f44_characteristics.py",
+   "lines": [
+    145
+   ],
+   "fix_commit": "975ffa7d77ee3bbf5afd470bc93a1bc1d7f88df4",
+   "date": "2026-10-05"
+  },
+  {
+   "file": "f45_mongodb.py",
+   "lines": [
+    9,
+    285,
+    287,
+    290
+   ],
+   "fix_commit": "b6f54519b01f348792c28b4d461bb26f61f7963e",
+   "date": "2026-10-13"
+  },
+  {
+   "file": "f46_publisher.py",
+   "lines": [
+    6,
+    59,
+    60
+   ],
+   "fix_commit": "d5991b1bc1e5e6a1b23c8bb09745079c45652c52",
+   "date": "2026-11-15"
+  },
+  {
+   "file": "f47_slice.py",
+   "lines": [
+    5,
+    74,
+    76
+   ],
+   "fix_commit": "ae570415fd0f9f12132009cd3f611edf89a190f6",
+   "date": "2026-11-08"
+  },
+  {
+   "file": "f48_FpxImagePlugin.py",
+   "lines": [
+    87,
+    88,
+    89
+   ],
+   "fix_commit": "f9308890470cb6982c85e97bda905fbc48748d5d",
+   "date": "2026-12-11"
+  },
+  {
+   "file": "f49_profile_visualize.py",
+   "lines": [
+    244,
+    245,
+    246
+   ],
+   "fix_commit": "62beea4a7024b1ff384ddd8901c14463de45288d",
+   "date": "2026-12-01"
+  },
+  {
+   "file": "f50_special.py",
+   "lines": [
+    396,
+    397,
+    398,
+    399,
+    404,
+    405,
+    406,
+    407
+   ],
+   "fix_commit": "ee5150f9439497b74116a340af923b1441411126",
+   "date": "2026-11-09"
+  },
+  {
+   "file": "f51_ImagePalette.py",
+   "lines": [
+    155
+   ],
+   "fix_commit": "4bf9522fd6c6955c85d01fc72dbfe4a35cd0f52d",
+   "date": "2026-11-09"
+  },
+  {
+   "file": "f52_email_mirror.py",
+   "lines": [
+    376,
+    377,
+    382
+   ],
+   "fix_commit": "2b9b29a9ab12fe9bef83bb9feb1ef5e2ff58c013",
+   "date": "2026-12-15"
+  },
+  {
+   "file": "f53__base.py",
+   "lines": [
+    369,
+    370,
+    409,
+    427,
+    428
+   ],
+   "fix_commit": "92040160de3c6ce20b53c6456dc5f42a771b5f14",
+   "date": "2026-12-06"
+  },
+  {
+   "file": "f54_search.py",
+   "lines": [
+    20,
+    22
+   ],
+   "fix_commit": "a500e153ff548eb7e197acbbce59a3aa42a86621",
+   "date": "2026-12-09"
+  },
+  {
+   "file": "f55_scipy_.py",
+   "lines": [
+    94
+   ],
+   "fix_commit": "5bf7aa271cc4660aa5768af9d2178042cfc03cd4",
+   "date": "2026-09-29"
+  },
+  {
+   "file": "f56_main.py",
+   "lines": [
+    143
+   ],
+   "fix_commit": "cca20965615b1aac338563ae6b6382abc51c6c4a",
+   "date": "2026-10-24"
+  },
+  {
+   "file": "f57_fenced_code.py",
+   "lines": [
+    158,
+    161
+   ],
+   "fix_commit": "e7ed1401a19a61a2d85f5c7f1fbf2dd97de595c9",
+   "date": "2026-11-19"
+  },
+  {
+   "file": "f58_gift_card_bulk_create.py",
+   "lines": [
+    173
+   ],
+   "fix_commit": "4cb1609a90eade14b6275a407bc7a00c35698090",
+   "date": "2026-09-17"
+  },
+  {
+   "file": "f59__generics.py",
+   "lines": [
+    122,
+    152,
+    156
+   ],
+   "fix_commit": "e1ca33220585e8f745000eff4b067e04fe7d83e9",
+   "date": "2026-10-14"
+  }
+ ]
+}

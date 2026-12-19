@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-order vector norm skips _ravel; spmatrix input returns 2-D np.matrix, not 1-D array"
+},
+{
+"file": "f03__norm.py",
+"line": 124,
+"why": "Only DIA converted to CSR; BSR/DOK count_nonzero(axis) raises NotImplementedError for ord=0"
+},
+{
+"file": "f03__norm.py",
+"line": 148,
+"why": "ARPACK solver doesn't support all dtypes (float16, longdouble); lobpcg needed"
+}
+],
+"list_price_usd": 0.092236,
+"output_tokens": 3065,
+"input_tokens": 3868,
+"ms": 25305
+}

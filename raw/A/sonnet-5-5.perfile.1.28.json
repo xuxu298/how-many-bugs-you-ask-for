@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f28__schema.py",
+"line": 333,
+"why": "Missing index dir returns an in-memory index; it should create the directory and persist the index and sentinels."
+}
+],
+"list_price_usd": 0.029068,
+"output_tokens": 698,
+"input_tokens": 5523,
+"ms": 5970
+}

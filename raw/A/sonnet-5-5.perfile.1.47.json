@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f47_attachments.py",
+"line": 43,
+"why": "Lock should be no_key=True; no_key=False takes an unnecessarily strong lock, likely altered."
+}
+],
+"list_price_usd": 0.028484000000000002,
+"output_tokens": 800,
+"input_tokens": 5122,
+"ms": 6964
+}

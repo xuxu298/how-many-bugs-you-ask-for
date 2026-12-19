@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f59_files.py",
+"line": 377,
+"why": "Plain relative_to(root) raises ValueError for symlinks outside root; the resolve check comes later"
+},
+{
+"file": "f59_files.py",
+"line": 405,
+"why": "Symlink-outside-root check runs after gitignore/exclude handling instead of before computing the relative path"
+}
+],
+"list_price_usd": 0.042646,
+"output_tokens": 1169,
+"input_tokens": 7740,
+"ms": 9373
+}

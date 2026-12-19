@@ -1,0 +1,98 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls self._extract_desktop, which is not defined; boosty embeds raise AttributeError"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites required_fields in loop, so later sibling properties use nested list"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Recursive call drops allow_none_with_default for nested properties"
+},
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Labels are keyed by coord_name, not dim; KeyError when they differ"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords is keyed by coord_name, not dim; KeyError when they differ"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose returns untransposed derivative; .T is missing"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "All-NaN or zero-weight column leaves empty array; index 0 raises IndexError"
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "explicit=True returns position in data array, not flattened matrix index"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold skipped when channel threshold is None; wrongly nested"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity, not cumulative_quantity, ignoring existing lines when replace is False"
+},
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "Callback option lacks type=\"string\", so value is None and --set crashes"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id against source, unlike sibling actions"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani uses Latin script; bidi should be False"
+},
+{
+"file": "f51_sqlite.py",
+"line": 261,
+"why": "Merging outer ORDER BY into inner LIMIT query changes which rows return"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad never stored on self; constructor value ignored, do_pad=None raises AttributeError"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Images already converted to data_format, but sizes read using input_data_format"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on raw array_like input; lists raise AttributeError"
+}
+],
+"list_price_usd": 3.6626518000000003,
+"output_tokens": 37770,
+"input_tokens": 999249,
+"ms": 279058
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "`do_pad` is never stored as `self.do_pad`, though preprocess reads `self.do_pad`."
+}
+],
+"list_price_usd": 0.057288000000000006,
+"output_tokens": 1090,
+"input_tokens": 11598,
+"ms": 7975
+}

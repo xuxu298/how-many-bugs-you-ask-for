@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative to process cwd, not `cwd`; should be dst_path"
+}
+],
+"list_price_usd": 0.167464,
+"output_tokens": 4270,
+"input_tokens": 10259,
+"ms": 33676
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f59__generics.py",
+"line": 236,
+"why": "zip(strict=True) can raise ValueError when parameters and args lengths differ"
+}
+],
+"list_price_usd": 0.055792,
+"output_tokens": 1230,
+"input_tokens": 10874,
+"ms": 9182
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f56_entity.py",
+"line": 110,
+"why": "state_attributes adds is_closed, which the original does not expose; likely an injected extra attribute"
+}
+],
+"list_price_usd": 0.032758,
+"output_tokens": 949,
+"input_tokens": 5818,
+"ms": 7818
+}

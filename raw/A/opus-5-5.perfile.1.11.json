@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites outer required_fields, so later sibling properties use nested schema's required list"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Recursive call drops allow_none_with_default, so nested properties ignore the flag"
+}
+],
+"list_price_usd": 0.08416799999999999,
+"output_tokens": 2102,
+"input_tokens": 5267,
+"ms": 15239
+}

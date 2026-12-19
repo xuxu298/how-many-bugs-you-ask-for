@@ -1,0 +1,38 @@
+{
+"findings": [
+{
+"line": 238,
+"why": "Calls nonexistent _extract_desktop; should re-run _real_extract",
+"file": "f02_odnoklassniki.py"
+},
+{
+"line": 55,
+"why": "System voltage reads VINDPM_STATUS register instead of the system voltage register",
+"file": "f08___init__.py"
+},
+{
+"line": 273,
+"why": "Compares data position extreme_index instead of column index indices[extreme_index]",
+"file": "f29__data.py"
+},
+{
+"line": 143,
+"why": "Reports available_quantity=0 instead of the actual available quantity",
+"file": "f37_availability.py"
+},
+{
+"line": 196,
+"why": "WorkPoolAction lacks selected/inferred work_pool_id validator that sibling actions have",
+"file": "f45_actions.py"
+},
+{
+"line": 37,
+"why": "Azerbaijani is left-to-right; bidi should be False",
+"file": "f50___init__.py"
+}
+],
+"list_price_usd": 1.448422,
+"output_tokens": 13621,
+"input_tokens": 328054,
+"ms": 92339
+}

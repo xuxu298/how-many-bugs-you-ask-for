@@ -1,0 +1,48 @@
+{
+"findings": [
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "validator partial passes dict positionally instead of as keyword argument (**)"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 231,
+"why": "Checks undefined name chain_schema_constraints; should be chain_schema_constraints defined as chain_schema_constraints variable"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 86,
+"why": "STRICT pairing missing 'dict'/'generator'-related types like 'tuple' fine but omits others; likely 'typed-dict','model','dataclass' incomplete"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 42,
+"why": "SEQUENCE_CONSTRAINTS omits STRICT, inconsistent with other constraints"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 80,
+"why": "'frozendict' is not a valid core schema type for dict constraints"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 218,
+"why": "Wrapper recursion should also apply to other constraints, not only strict"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 244,
+"why": "Only checks first error; condition should check error type substring correctly"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 338,
+"why": "Chain steps ordering/ construction may drop schema modifications"
+}
+],
+"list_price_usd": 0.039403999999999995,
+"output_tokens": 492,
+"input_tokens": 8622,
+"ms": 4978
+}

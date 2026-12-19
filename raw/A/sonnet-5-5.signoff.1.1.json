@@ -1,0 +1,28 @@
+{
+"findings": [
+{
+"line": 238,
+"why": "Calls nonexistent self._extract_desktop instead of self._real_extract.",
+"file": "f02_odnoklassniki.py"
+},
+{
+"line": 55,
+"why": "System voltage decoded from VINDPM status register, not the system voltage register.",
+"file": "f08___init__.py"
+},
+{
+"line": 273,
+"why": "Compares data position extreme_index with min instead of column index indices[extreme_index].",
+"file": "f29__data.py"
+},
+{
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity.",
+"file": "f37_availability.py"
+}
+],
+"list_price_usd": 0.18016920000000003,
+"output_tokens": 14736,
+"input_tokens": 328054,
+"ms": 94854
+}

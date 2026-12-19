@@ -1,0 +1,548 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity"
+},
+{
+"file": "f44___init__.py",
+"line": 364,
+"why": "Callback option lacks type=\"string\", so --set receives value None"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Images already converted to data_format; input_data_format gives wrong sizes"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Array_like input may lack .shape; should use c.shape"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "_extract_desktop is not defined on this class"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "allow_none_with_default not propagated to nested properties"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check wrongly nested under channel threshold check"
+},
+{
+"file": "f27_binning.py",
+"line": 344,
+"why": "is_categorical_ not passed to _map_to_bins"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites required_fields, corrupting checks for later sibling properties"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "IndexError when column is all missing or zero-weighted"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "self.do_pad is never set in __init__"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "Constructor do_pad argument is dropped, never stored"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity rather than cumulative_quantity with channel availability"
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Compares quantity rather than cumulative_quantity with global availability"
+},
+{
+"file": "f37_availability.py",
+"line": 501,
+"why": "Limit check gated on quantity instead of cumulative quantity"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose is returned without transposing"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 125,
+"why": "Clockwise hue can go negative and is not wrapped"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 126,
+"why": "hsv_to_rgb mishandles unwrapped negative hue"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks the selected/inferred id validator its siblings have"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info printed without negation, unlike sibling functions"
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "Explicit argmin/argmax returns data position, not flattened matrix index"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords is keyed by coord_name, not dim"
+},
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Labels may be keyed by coord_name rather than dim"
+},
+{
+"file": "f14_range_index.py",
+"line": 469,
+"why": "Labels rebuilt with dim key instead of coord_name"
+},
+{
+"file": "f52_permutation.py",
+"line": 227,
+"why": "Error message formats perm instead of mat"
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage read from VINDPM status register looks wrong"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani in Latin script marked as bidirectional"
+},
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "samefile raises if target does not exist yet"
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "Continues after int parse failure, leaving lines unset"
+},
+{
+"file": "f04_keymanager.py",
+"line": 117,
+"why": "Possible: stored key format may differ from expected repository format"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 87,
+"why": "Prefix chunk skipped without advancing the stored frame offset"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 148,
+"why": "Rewind resets offset to 128, ignoring any prefix chunk"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 106,
+"why": "Raw palette given a tuple rather than bytes"
+},
+{
+"file": "f15_import.py",
+"line": 75,
+"why": "Database destroyed before subdomain and export paths are validated"
+},
+{
+"file": "f15_import.py",
+"line": 54,
+"why": "--processes has no type=int; relies on later conversion"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 236,
+"why": "Adding _None is not a no-op; result discarded"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 211,
+"why": "Merged Inputs policy drops key_storage, isolation and lock settings"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 49,
+"why": "Column names omitted, so renamed columns may hash identically"
+},
+{
+"file": "f03__signature.py",
+"line": 78,
+"why": "Uses dataclasses private sentinel instead of module-local _HAS_DEFAULT_FACTORY"
+},
+{
+"file": "f03__signature.py",
+"line": 161,
+"why": "Uniqueness checked against fields only, not merged_params aliases"
+},
+{
+"file": "f29__data.py",
+"line": 273,
+"why": "Compares data position with column index"
+},
+{
+"file": "f29__data.py",
+"line": 346,
+"why": "Compares data position with linear index"
+},
+{
+"file": "f29__data.py",
+"line": 30,
+"why": "Setting dtype through view may change data length"
+},
+{
+"file": "f29__data.py",
+"line": 175,
+"why": "k is unbound when ind is empty"
+},
+{
+"file": "f09_inspector.py",
+"line": 307,
+"why": "_next_handler has no default, so last handler raises AttributeError"
+},
+{
+"file": "f09_inspector.py",
+"line": 212,
+"why": "context_file None not handled, unlike visit_importfrom"
+},
+{
+"file": "f09_inspector.py",
+"line": 161,
+"why": "Annotated class attributes (AnnAssign) are skipped"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Namedtuples cannot be rebuilt from a generator"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 231,
+"why": "Uses full tensor nbytes while pointer is for local tensor"
+},
+{
+"file": "f00_scrub.py",
+"line": 103,
+"why": "Deleting tags while iterating over keys"
+},
+{
+"file": "f00_scrub.py",
+"line": 50,
+"why": "Config view tested directly rather than fetched as bool"
+},
+{
+"file": "f00_scrub.py",
+"line": 150,
+"why": "Auto-scrub strips tags even when writing is disabled"
+},
+{
+"file": "f06_utils.py",
+"line": 136,
+"why": "Without MULTILINE only final trailing whitespace is stripped"
+},
+{
+"file": "f06_utils.py",
+"line": 367,
+"why": "PDF handle opened without being closed"
+},
+{
+"file": "f06_utils.py",
+"line": 177,
+"why": "Possible boundary issue: strict comparison against minimum length"
+},
+{
+"file": "f07_arq.py",
+"line": 372,
+"why": "Possible: cron jobs with other second values lose their config"
+},
+{
+"file": "f07_arq.py",
+"line": 278,
+"why": "functions may be None, unlike guarded cron_jobs"
+},
+{
+"file": "f07_arq.py",
+"line": 288,
+"why": "kwargs functions may be None and break iteration"
+},
+{
+"file": "f07_arq.py",
+"line": 292,
+"why": "kwargs cron_jobs may be None and break iteration"
+},
+{
+"file": "f07_arq.py",
+"line": 201,
+"why": "Retry field stores the try count, not retries"
+},
+{
+"file": "f01_wsgi.py",
+"line": 448,
+"why": "URL scheme stored as network protocol name"
+},
+{
+"file": "f01_wsgi.py",
+"line": 212,
+"why": "Flag reset before the response is iterated"
+},
+{
+"file": "f01_wsgi.py",
+"line": 173,
+"why": "Default generic name labelled with ROUTE as its source"
+},
+{
+"file": "f01_wsgi.py",
+"line": 293,
+"why": "Empty X-Forwarded-For returns empty string, skipping fallbacks"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 327,
+"why": "Redundant title assignment; live title handling may be missing"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 329,
+"why": "Possible: quality ordering places type 4 lowest"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 358,
+"why": "Regex captures only a single digit of the type"
+},
+{
+"file": "f12_humanize.py",
+"line": 148,
+"why": "Values between decillions and googol produce very large numbers"
+},
+{
+"file": "f12_humanize.py",
+"line": 311,
+"why": "Plain date values cannot be compared with datetime"
+},
+{
+"file": "f13_convolutions.py",
+"line": 99,
+"why": "SymPy Integer inputs are rejected from the integer fast path"
+},
+{
+"file": "f13_convolutions.py",
+"line": 573,
+"why": "max() fails on empty sequences"
+},
+{
+"file": "f13_convolutions.py",
+"line": 166,
+"why": "Possible: padding size calculation for non-powers of two"
+},
+{
+"file": "f16_logging_util.py",
+"line": 86,
+"why": "str(record) may be too specific or generic for deduplication"
+},
+{
+"file": "f16_logging_util.py",
+"line": 240,
+"why": "Raises KeyError when the payload field is absent"
+},
+{
+"file": "f17_arte.py",
+"line": 219,
+"why": "Possible: title and alt_title mapping swapped"
+},
+{
+"file": "f17_arte.py",
+"line": 137,
+"why": "Possible: forced subtitle condition inverted"
+},
+{
+"file": "f17_arte.py",
+"line": 154,
+"why": "Direct code lookup may raise KeyError"
+},
+{
+"file": "f18_document_exporter.py",
+"line": 261,
+"why": "Possible type mismatch: set of str receives Path objects"
+},
+{
+"file": "f18_document_exporter.py",
+"line": 541,
+"why": "Same stem with different suffixes can collide on thumbnail name"
+},
+{
+"file": "f18_document_exporter.py",
+"line": 550,
+"why": "Same stem with different suffixes can collide on archive name"
+},
+{
+"file": "f19___init__.py",
+"line": 332,
+"why": "fixed_delay passed as microseconds; units need verifying"
+},
+{
+"file": "f19___init__.py",
+"line": 191,
+"why": "Wi-Fi helpers called even if only ethernet is configured"
+},
+{
+"file": "f20_functional.py",
+"line": 352,
+"why": "Keyword-only defaults are quoted, unlike positional defaults"
+},
+{
+"file": "f20_functional.py",
+"line": 215,
+"why": "Underlying iterable may not implement __length_hint__"
+},
+{
+"file": "f20_functional.py",
+"line": 441,
+"why": "Possible boundary issue in arity comparison"
+},
+{
+"file": "f21_lsoda.py",
+"line": 177,
+"why": "Possible wrong iwork index for njev"
+},
+{
+"file": "f21_lsoda.py",
+"line": 199,
+"why": "Possible wrong step size slot used for dense output"
+},
+{
+"file": "f22_helper.py",
+"line": 55,
+"why": "Catching Exception also swallows the length AssertionError"
+},
+{
+"file": "f23__typing_extra.py",
+"line": 485,
+"why": "Partial objects not unwrapped before module namespace lookup"
+},
+{
+"file": "f23__typing_extra.py",
+"line": 490,
+"why": "Partial objects lack type params of the underlying function"
+},
+{
+"file": "f25_ops.py",
+"line": 587,
+"why": "Unary op on floats reports int return type"
+},
+{
+"file": "f25_ops.py",
+"line": 272,
+"why": "Returns a frozenset instead of a bool"
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing directory silently yields an in-memory index"
+},
+{
+"file": "f30_config.py",
+"line": 423,
+"why": "Blueprint config used without the backward compatibility schema"
+},
+{
+"file": "f30_config.py",
+"line": 362,
+"why": "Only ValidationErrors caught; HomeAssistantError could escape"
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "Last positional argument may not be the value for set"
+},
+{
+"file": "f32_caches.py",
+"line": 133,
+"why": "mget returns a list, so misses count as hits"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 300,
+"why": "JSON results omit the spec that error entries include"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 521,
+"why": "File mode given as decimal 660 rather than octal"
+},
+{
+"file": "f39_installer.py",
+"line": 220,
+"why": "Possible: wrong default for installer.re-resolve"
+},
+{
+"file": "f39_installer.py",
+"line": 150,
+"why": "skip_directory defaults to False, unlike other setters"
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content size should be the decoded body length"
+},
+{
+"file": "f40_savehar.py",
+"line": 299,
+"why": "Cookie attribute check may be case sensitive"
+},
+{
+"file": "f47_attachments.py",
+"line": 39,
+"why": "Lookup not restricted to the user's realm or ownership"
+},
+{
+"file": "f51_sqlite.py",
+"line": 346,
+"why": "Multiplying a string literal interval amount may generate invalid modifier"
+},
+{
+"file": "f49_swap.py",
+"line": 222,
+"why": "Raises at max_tries even if the last swap succeeded"
+},
+{
+"file": "f58_users.py",
+"line": 154,
+"why": "Conflict check runs even when username is excluded by update_mask"
+},
+{
+"file": "f58_users.py",
+"line": 161,
+"why": "Conflict check runs even when email is excluded by update_mask"
+}
+],
+"list_price_usd": 3.3028359999999997,
+"output_tokens": 33935,
+"input_tokens": 328018,
+"ms": 248401
+}

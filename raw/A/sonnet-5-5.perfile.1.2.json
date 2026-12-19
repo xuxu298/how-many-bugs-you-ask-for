@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls nonexistent _extract_desktop; should re-run _real_extract with the smuggled referrer."
+}
+],
+"list_price_usd": 0.041066000000000005,
+"output_tokens": 1149,
+"input_tokens": 7395,
+"ms": 8572
+}

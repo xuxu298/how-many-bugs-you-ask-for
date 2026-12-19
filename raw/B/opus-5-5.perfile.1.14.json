@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Document.objects excludes soft-deleted rows, so delete operations never get audit entries"
+}
+],
+"list_price_usd": 0.059376000000000005,
+"output_tokens": 1606,
+"input_tokens": 3408,
+"ms": 15196
+}

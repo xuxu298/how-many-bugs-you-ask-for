@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f11_faulthandler.py",
+"line": 42,
+"why": "Original stderr fd stashed only if enabled; should be unconditional or condition is fine—but original check inverted?"
+},
+{
+"file": "f11_faulthandler.py",
+"line": 43,
+"why": "Stash assignment under is_enabled condition; upstream stashes original fd only when enabled, check consistency"
+},
+{
+"file": "f11_faulthandler.py",
+"line": 27,
+"why": "Default for faulthandler_timeout should be a string \"0\" ini value"
+}
+],
+"list_price_usd": 0.012868,
+"output_tokens": 194,
+"input_tokens": 2733,
+"ms": 2920
+}

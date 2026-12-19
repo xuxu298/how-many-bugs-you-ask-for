@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Manual preset sets target to measured current temperature instead of keeping target"
+},
+{
+"file": "f04_climate.py",
+"line": 342,
+"why": "Coordinator refresh overwrites user's target temperature with measured current temperature"
+}
+],
+"list_price_usd": 0.1013,
+"output_tokens": 2255,
+"input_tokens": 7026,
+"ms": 17040
+}

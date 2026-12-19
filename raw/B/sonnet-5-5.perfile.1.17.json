@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f17_scrubber.py",
+"line": 145,
+"why": "ip_address is popped instead of substituted with the sensitive-data annotation like other scrubbed keys"
+}
+],
+"list_price_usd": 0.022544,
+"output_tokens": 856,
+"input_tokens": 3497,
+"ms": 7058
+}

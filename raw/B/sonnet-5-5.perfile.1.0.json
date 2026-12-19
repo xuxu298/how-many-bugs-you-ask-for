@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f00_estimator.py",
+"line": 214,
+"why": "Extra `not params` condition suppresses name_details display when parameters exist"
+}
+],
+"list_price_usd": 0.047026,
+"output_tokens": 955,
+"input_tokens": 9370,
+"ms": 7527
+}

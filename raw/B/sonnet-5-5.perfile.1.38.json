@@ -1,0 +1,48 @@
+{
+"findings": [
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') strips characters, not prefix; mangles etags ending in W or /"
+},
+{
+"file": "f38_cache.py",
+"line": 262,
+"why": "strip('W/') strips characters, not prefix; mangles etags"
+},
+{
+"file": "f38_cache.py",
+"line": 244,
+"why": "Should return True when last_modified is missing? Original: last_modified and last_modified <= since; plausible but check"
+},
+{
+"file": "f38_cache.py",
+"line": 77,
+"why": "cc['max-age'] may be True/invalid; also min logic ok but int parse unguarded"
+},
+{
+"file": "f38_cache.py",
+"line": 96,
+"why": "Set containing True should take precedence; fine, but no-cache value None handling absent"
+},
+{
+"file": "f38_cache.py",
+"line": 169,
+"why": "Condition fine only for response; status check should return response for non-2xx"
+},
+{
+"file": "f38_cache.py",
+"line": 53,
+"why": "Value not stripped unlike directive name"
+},
+{
+"file": "f38_cache.py",
+"line": 55,
+"why": "Directive without value not stripped before lowercasing"
+}
+],
+"list_price_usd": 0.034798,
+"output_tokens": 381,
+"input_tokens": 7748,
+"ms": 4103
+}

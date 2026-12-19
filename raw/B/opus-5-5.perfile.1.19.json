@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root profile name"
+}
+],
+"list_price_usd": 0.11188,
+"output_tokens": 2208,
+"input_tokens": 8466,
+"ms": 16451
+}

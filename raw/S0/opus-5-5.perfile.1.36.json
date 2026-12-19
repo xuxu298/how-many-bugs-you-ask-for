@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f36_structuralholes.py",
+"line": 208,
+"why": "Directed nodes with only in-edges get nan; G[v] ignores predecessors, unlike scipy path"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 308,
+"why": "Directed sinks wrongly treated as isolated; G[v] ignores predecessors, unlike scipy path"
+}
+],
+"list_price_usd": 0.09712,
+"output_tokens": 2218,
+"input_tokens": 6596,
+"ms": 17269
+}

@@ -1,0 +1,58 @@
+{
+"findings": [
+{
+"file": "f36_benchmark_cmd.py",
+"line": 98,
+"why": "Condition inverted/incorrect: zeros buffer logic; likely fine but `zeros` undefined? uses size<=len(zeros)"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 470,
+"why": "reversed(comp_sizes) puts small first, contradicting chunk-sized first comment"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 476,
+"why": "max(3, ...) repeat count; comp_total//nbytes with min 3 breaks equal-total claim"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 521,
+"why": "mode=660 should be octal 0o660"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 236,
+"why": "Operator precedence: state & 0xF == 0 evaluates as state & (0xF==0)"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 232,
+"why": "xorshift first step should be state ^= state << 13 masked correctly; ok but state may exceed mask"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 139,
+"why": "Division by dt; io computed fine but total_size/dt may be float-converted; minor"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 282,
+"why": "Range stop and slicing fine; but len(data)<=nbytes returns whole data not matching size"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 300,
+"why": "JSON report omits spec field, unlike error entries"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 453,
+"why": "key_256*4 yields 128-byte key; blake2b mac key size suspicious"
+}
+],
+"list_price_usd": 0.058546,
+"output_tokens": 595,
+"input_tokens": 13150,
+"ms": 5784
+}

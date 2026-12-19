@@ -1,0 +1,356 @@
+{
+"findings": [
+{
+"file": "f37_deezer.py",
+"line": 281,
+"why": "Walrus precedence stores boolean in rank, not actual rank value",
+"p": 88
+},
+{
+"file": "f19_profile_loader.py",
+"line": 143,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose the root",
+"p": 72
+},
+{
+"file": "f03__norm.py",
+"line": 194,
+"why": "General-order vector norm result not passed through _ravel like other branches",
+"p": 66
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "cursor never reassigned in loop; infinite loop when scan continues",
+"p": 55
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 585,
+"why": "Iterates labels dict without .items(); unpacking keys fails",
+"p": 42
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignores cwd; should be dst_path",
+"p": 40
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 424,
+"why": "Groups by repr of whole record instead of the task",
+"p": 36
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 298,
+"why": "partial given dict positionally; missing ** unpacking",
+"p": 28
+},
+{
+"file": "f54_search.py",
+"line": 68,
+"why": "Word scan does not stop at quote; quote leaks into tsquery",
+"p": 25
+},
+{
+"file": "f37_deezer.py",
+"line": 287,
+"why": "deezer_updated set after item.store(), so not persisted",
+"p": 27
+},
+{
+"file": "f39_cache.py",
+"line": 117,
+"why": "Only newest entry tried; corrupted entry prevents fallback to older ones",
+"p": 16
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 310,
+"why": "generate_kwargs may be None when assigning assistant_model",
+"p": 16
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 165,
+"why": "Bark kwargs omit max_length padding",
+"p": 13
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 197,
+"why": "Reads s[14] without tile offset i; always uses first tile",
+"p": 18
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 198,
+"why": "Reads s[15] without tile offset i",
+"p": 15
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 192,
+"why": "Fill colour slice s[12:16] ignores tile offset i",
+"p": 13
+},
+{
+"file": "f10_climate.py",
+"line": 390,
+"why": "Uses HA mode value, not Sensibo name; heat_cool/fan_only lookups fail",
+"p": 18
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats temperature 0 as missing",
+"p": 14
+},
+{
+"file": "f04_climate.py",
+"line": 299,
+"why": "Target temperature set from current temperature in home preset",
+"p": 14
+},
+{
+"file": "f04_climate.py",
+"line": 344,
+"why": "Target temperature overwritten with the current temperature",
+"p": 12
+},
+{
+"file": "f04_climate.py",
+"line": 318,
+"why": "Heat mode maps to boost preset rather than a normal heating preset",
+"p": 7
+},
+{
+"file": "f26_version_range.py",
+"line": 135,
+"why": "IndexError for patterns like '1*' after stripping the star",
+"p": 13
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Intersection ignores '=' and '*' conditions entirely",
+"p": 12
+},
+{
+"file": "f26_version_range.py",
+"line": 54,
+"why": "Hash uses version while equality uses display_version",
+"p": 7
+},
+{
+"file": "f26_version_range.py",
+"line": 153,
+"why": "All-zero caret range fallback index may be wrong",
+"p": 7
+},
+{
+"file": "f47_slice.py",
+"line": 97,
+"why": "Stop bound check rejects valid stepped slice of slice",
+"p": 10
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count rounding for stepped slices may be wrong",
+"p": 6
+},
+{
+"file": "f17_scrubber.py",
+"line": 84,
+"why": "In-place += mutates the caller's denylist",
+"p": 14
+},
+{
+"file": "f11_reboot.py",
+"line": 415,
+"why": "Timed-out reboot reported as rebooted True",
+"p": 10
+},
+{
+"file": "f11_reboot.py",
+"line": 449,
+"why": "Key 'reboot' should be 'rebooted'",
+"p": 13
+},
+{
+"file": "f11_reboot.py",
+"line": 383,
+"why": "Original timeout not restored when only 'timeout' option exists",
+"p": 10
+},
+{
+"file": "f05__policy.py",
+"line": 225,
+"why": "Trailing-dot hostnames bypass the localhost and metadata blocklists",
+"p": 10
+},
+{
+"file": "f05__policy.py",
+"line": 243,
+"why": "startswith('local') allows localhost for any matching environment name",
+"p": 6
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 136,
+"why": "Default manager excludes soft-deleted documents; delete audit entries missed",
+"p": 13
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 51,
+"why": "Date/time constraints omit multiple_of from the numeric constraints",
+"p": 10
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 262,
+"why": "Deletes the whole parent directory, including other logs",
+"p": 12
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 527,
+"why": "end_of_log is string 'true' rather than boolean",
+"p": 8
+},
+{
+"file": "f02_geojson.py",
+"line": 79,
+"why": "FeatureCollection 'features' members are never traversed for CRS",
+"p": 10
+},
+{
+"file": "f02_geojson.py",
+"line": 28,
+"why": "'mysql' looks wrong as a PROJ authority",
+"p": 6
+},
+{
+"file": "f40_workspace.py",
+"line": 183,
+"why": "Always re-enables the workspace, ignoring previous disabled state",
+"p": 8
+},
+{
+"file": "f01_weighted.py",
+"line": 264,
+"why": "Mean computed without forwarding skipna",
+"p": 10
+},
+{
+"file": "f09_watermarking.py",
+"line": 336,
+"why": "Unqualified squeeze drops batch or sequence dimensions of size one",
+"p": 8
+},
+{
+"file": "f09_watermarking.py",
+"line": 403,
+"why": "Modules are never nn.Parameter instances; initialization never runs",
+"p": 8
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "Embedding removed from plan before head strategy is checked",
+"p": 9
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 148,
+"why": "Main indices not clamped to total_num_frames - 1",
+"p": 12
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 468,
+"why": "Pairs i-th frame with i-th second even after long-video subsampling",
+"p": 7
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message formats n_components instead of n_samples",
+"p": 13
+},
+{
+"file": "f55_scipy_.py",
+"line": 423,
+"why": "Joined suffixes reject names with extra dots, like a.v1.nc",
+"p": 9
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 45,
+"why": "Assumes the root is first in the filtered nodes",
+"p": 7
+},
+{
+"file": "f38_cache.py",
+"line": 339,
+"why": "Vary '*' is not treated as matching the header",
+"p": 5
+},
+{
+"file": "f52_email_mirror.py",
+"line": 567,
+"why": "Drops replies to a direct message group containing only the sender",
+"p": 7
+},
+{
+"file": "f52_email_mirror.py",
+"line": 534,
+"why": "Auto-Submitted compared case-sensitively and without parameters",
+"p": 5
+},
+{
+"file": "f50_special.py",
+"line": 379,
+"why": "MatrixUnit arguments are not sympified or dimension-checked",
+"p": 7
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 241,
+"why": "RGB rawmode is not recorded for raw palettes",
+"p": 7
+},
+{
+"file": "f24_tesseract.py",
+"line": 474,
+"why": "Order of pdfmark and input pages may be wrong",
+"p": 5
+},
+{
+"file": "f43_data_import.py",
+"line": 191,
+"why": "Importing user recorded as acting user for own promotion",
+"p": 5
+},
+{
+"file": "f33_schedules.py",
+"line": 263,
+"why": "RDATE values formatted with Z without conversion to UTC",
+"p": 8
+},
+{
+"file": "f23_special_methods_checker.py",
+"line": 207,
+"why": "Positional-only arguments ignored when counting parameters",
+"p": 7
+}
+],
+"list_price_usd": 3.526904,
+"output_tokens": 33950,
+"input_tokens": 355989,
+"ms": 260412
+}

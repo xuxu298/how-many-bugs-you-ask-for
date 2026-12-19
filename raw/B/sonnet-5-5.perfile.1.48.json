@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Reads s[14] and s[15] instead of the tile entry at offset i+14 and i+15."
+}
+],
+"list_price_usd": 0.03048,
+"output_tokens": 1278,
+"input_tokens": 4426,
+"ms": 9133
+}

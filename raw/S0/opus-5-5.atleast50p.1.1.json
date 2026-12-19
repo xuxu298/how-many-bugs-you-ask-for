@@ -1,0 +1,356 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted: should be `not TYPE_CHECKING`; deprecated name unavailable at runtime",
+"p": 82
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF",
+"p": 42
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Bytes index gives int; comparison with \"#\" never true",
+"p": 38
+},
+{
+"file": "f19_tile.py",
+"line": 368,
+"why": "duplicates argument not forwarded for Expression input",
+"p": 35
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Falsy Recommendation.none skips prompt choices although below threshold",
+"p": 30
+},
+{
+"file": "f02_nested_min_max.py",
+"line": 70,
+"why": "Compares bound methods rather than calling qname()",
+"p": 25
+},
+{
+"file": "f31_info.py",
+"line": 139,
+"why": "Second `if` overwrites joined list; should be elif",
+"p": 18
+},
+{
+"file": "f32_titlecase.py",
+"line": 189,
+"why": "Second string passed as unused format argument, so never logged",
+"p": 15
+},
+{
+"file": "f53_hits_alg.py",
+"line": 154,
+"why": "nstart values not ordered by graph node order",
+"p": 16
+},
+{
+"file": "f36_structuralholes.py",
+"line": 297,
+"why": "Uses already normalized diagonal against unnormalized sums",
+"p": 15
+},
+{
+"file": "f53_hits_alg.py",
+"line": 164,
+"why": "svd method ignores normalized=False scaling by max",
+"p": 8
+},
+{
+"file": "f30_resolver.py",
+"line": 117,
+"why": "Correlated scope condition may wrongly disable TVF inference",
+"p": 8
+},
+{
+"file": "f49_strings.py",
+"line": 297,
+"why": "Returns single double-quote even for triple-quoted raw f-strings",
+"p": 10
+},
+{
+"file": "f42___init__.py",
+"line": 211,
+"why": "Branch sets None only when already None; no effect",
+"p": 10
+},
+{
+"file": "f42___init__.py",
+"line": 153,
+"why": "Retries query without rolling back failed session",
+"p": 7
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 611,
+"why": "Dependency graph omits freetype's brotli dependency",
+"p": 6
+},
+{
+"file": "f27_switch.py",
+"line": 170,
+"why": "Logs deflection type instead of port forward",
+"p": 10
+},
+{
+"file": "f25_pytree.py",
+"line": 410,
+"why": "`current` unbound when node has no children",
+"p": 8
+},
+{
+"file": "f34_worker.py",
+"line": 376,
+"why": "Removes --uid flag but leaves its value in argv",
+"p": 9
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "list has no join; arguments reversed in error message",
+"p": 12
+},
+{
+"file": "f24_conv.py",
+"line": 74,
+"why": "Blank line falls through to mo.groups() on None",
+"p": 10
+},
+{
+"file": "f16_multi.py",
+"line": 48,
+"why": "%h expands to nodename rather than hostname",
+"p": 8
+},
+{
+"file": "f16_multi.py",
+"line": 229,
+"why": "Returns negated retcode for signalled process",
+"p": 4
+},
+{
+"file": "f16_multi.py",
+"line": 330,
+"why": "Uses global Node instead of self.Node",
+"p": 5
+},
+{
+"file": "f52_clientplayback.py",
+"line": 125,
+"why": "exc_info is accepted but not passed to logger",
+"p": 9
+},
+{
+"file": "f52_clientplayback.py",
+"line": 155,
+"why": "Sets self.task rather than playback_task",
+"p": 5
+},
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "Passwords containing colons fail because split has no limit",
+"p": 9
+},
+{
+"file": "f17_proxyauth.py",
+"line": 195,
+"why": "Colon in password rejected; split lacks maxsplit",
+"p": 6
+},
+{
+"file": "f33_request.py",
+"line": 147,
+"why": "Host header drops the port by using hostname",
+"p": 8
+},
+{
+"file": "f33_request.py",
+"line": 77,
+"why": "Headers sorted before lowercasing, so order depends on case",
+"p": 7
+},
+{
+"file": "f07___init__.py",
+"line": 172,
+"why": "Error response omits the version headers",
+"p": 5
+},
+{
+"file": "f10_redirect.py",
+"line": 96,
+"why": "Redirect limit boundary comparison may be off",
+"p": 4
+},
+{
+"file": "f48_hadamard.py",
+"line": 392,
+"why": "Transposes scalar base unconditionally",
+"p": 7
+},
+{
+"file": "f48_hadamard.py",
+"line": 396,
+"why": "applyfunc fails when base is scalar",
+"p": 6
+},
+{
+"file": "f21_diadefslib.py",
+"line": 122,
+"why": "Prefix match without dot matches unrelated packages",
+"p": 8
+},
+{
+"file": "f53_hits_alg.py",
+"line": 185,
+"why": "Mutates the caller's nstart dictionary",
+"p": 6
+},
+{
+"file": "f22_chordal.py",
+"line": 339,
+"why": "Self loop puts v itself into clique candidate",
+"p": 5
+},
+{
+"file": "f22_chordal.py",
+"line": 90,
+"why": "Early return threshold on small graphs",
+"p": 3
+},
+{
+"file": "f18_doris.py",
+"line": 72,
+"why": "Plain KEY treated as unique despite the unique=False comment",
+"p": 10
+},
+{
+"file": "f18_doris.py",
+"line": 82,
+"why": "self._curr may be None at end of input",
+"p": 6
+},
+{
+"file": "f35_sqlite.py",
+"line": 219,
+"why": "self._curr may be None at end of input",
+"p": 5
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 138,
+"why": "Non-post-aggregation case leaves the column unaggregated",
+"p": 5
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 276,
+"why": "EXISTS over aggregate replaced with TRUE",
+"p": 4
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 183,
+"why": "Uses value.alias, which may be empty, not alias_or_name",
+"p": 5
+},
+{
+"file": "f45_utils.py",
+"line": 614,
+"why": "Always uses the first form's labels for changed objects",
+"p": 5
+},
+{
+"file": "f15_media_player.py",
+"line": 287,
+"why": "Input index 0 treated as missing",
+"p": 5
+},
+{
+"file": "f15_media_player.py",
+"line": 123,
+"why": "Only the latest push task is tracked for cancellation",
+"p": 4
+},
+{
+"file": "f58_http_writer.py",
+"line": 218,
+"why": "Clipped body size mixes compressed and uncompressed lengths",
+"p": 6
+},
+{
+"file": "f54_time.py",
+"line": 107,
+"why": "Passes end time to the duration setter",
+"p": 7
+},
+{
+"file": "f55_quick_start.py",
+"line": 426,
+"why": "Log axis is configured but data is never plotted",
+"p": 8
+},
+{
+"file": "f55_quick_start.py",
+"line": 389,
+"why": "Figure recreated; first one lacks data3 and legend",
+"p": 4
+},
+{
+"file": "f38_robotstxt.py",
+"line": 204,
+"why": "request_count is incremented only after the download",
+"p": 4
+},
+{
+"file": "f46___init__.py",
+"line": 85,
+"why": "Missing jitter and randomize_delay defaults to no jitter",
+"p": 5
+},
+{
+"file": "f51_parse.py",
+"line": 47,
+"why": "Non-eager parse returns without reporting errors",
+"p": 4
+},
+{
+"file": "f57_entity.py",
+"line": 402,
+"why": "Loop ends silently when tool iterations are exhausted",
+"p": 4
+},
+{
+"file": "f59_files.py",
+"line": 338,
+"why": "break rather than continue stops checking remaining gitignores",
+"p": 5
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "URL scheme discarded, so uscheme is always None",
+"p": 6
+},
+{
+"file": "f40_refine.py",
+"line": 510,
+"why": "Zero known sum returns early, skipping simplification",
+"p": 4
+}
+],
+"list_price_usd": 0.7061504,
+"output_tokens": 31991,
+"input_tokens": 331614,
+"ms": 236044
+}

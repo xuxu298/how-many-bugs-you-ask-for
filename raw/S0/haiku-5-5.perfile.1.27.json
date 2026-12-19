@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f27_switch.py",
+"line": 170,
+"why": "Port-forward log uses deflection constant; copy-paste wrong message"
+}
+],
+"list_price_usd": 0.0048092,
+"output_tokens": 5560,
+"input_tokens": 10147,
+"ms": 22656
+}

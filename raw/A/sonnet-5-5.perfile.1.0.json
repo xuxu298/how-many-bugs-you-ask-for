@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f00_scrub.py",
+"line": 103,
+"why": "Deleting keys while iterating f.keys() can skip tags or raise an error."
+}
+],
+"list_price_usd": 0.019088,
+"output_tokens": 758,
+"input_tokens": 2878,
+"ms": 5439
+}

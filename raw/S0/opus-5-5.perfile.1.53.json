@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f53_hits_alg.py",
+"line": 154,
+"why": "nstart values taken in dict order, not aligned to G's node order"
+}
+],
+"list_price_usd": 0.070164,
+"output_tokens": 1371,
+"input_tokens": 5344,
+"ms": 12808
+}

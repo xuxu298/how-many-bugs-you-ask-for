@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani is written left-to-right, so bidi should be False."
+}
+],
+"list_price_usd": 0.0045763999999999996,
+"output_tokens": 379,
+"input_tokens": 7826,
+"ms": 4572
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites and interleaving are discarded"
+}
+],
+"list_price_usd": 0.130076,
+"output_tokens": 2101,
+"input_tokens": 11008,
+"ms": 19495
+}

@@ -1,0 +1,93 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-ord result not passed through _ravel; spmatrix input returns 2-D matrix"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose real root"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata used without 'with'; edits raise, PDF/A stamping always fails"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates labels dict without .items(); unpacking keys fails"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression wrongly nested under 'license'; must be top-level 'expression'"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "'$${_context}' expands to '$host'; comparison never equal, configurations always cleared"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Time is HHMM without colon; minutes should be state[2:4], not [3:5]"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence assigns boolean to rank; stored rank is always 1"
+},
+{
+"file": "f37_deezer.py",
+"line": 278,
+"why": "deezer_updated set after item.store(), so it is never persisted"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, not dst_path; checkout fails when cwd differs"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in while loop; infinite loop when scan spans pages"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count uses floor, not ceiling, when step doesn't divide the range"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Column count uses floor, not ceiling, when step doesn't divide the range"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by whole record repr instead of task d[1]; tasks never aggregate"
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "MatrixUnit trace should be 1 when i == j, not only for 1x1"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes tag from existing gift cards; should use add(*instances)"
+}
+],
+"list_price_usd": 4.171638799999999,
+"output_tokens": 45109,
+"input_tokens": 1353635,
+"ms": 351996
+}

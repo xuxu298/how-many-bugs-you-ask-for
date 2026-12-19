@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f12___init__.py",
+"line": 65,
+"why": "Experimental Halving names in __all__ make star import raise ImportError via __getattr__"
+}
+],
+"list_price_usd": 0.03672400000000001,
+"output_tokens": 927,
+"input_tokens": 2274,
+"ms": 8545
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f02_geojson.py",
+"line": 66,
+"why": "Only 'geometries' and 'geometry' are followed; a 'features' list is never traversed, so nested CRS can bypass the check."
+}
+],
+"list_price_usd": 0.01806,
+"output_tokens": 720,
+"input_tokens": 2716,
+"ms": 6735
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f41_unnest_subqueries.py",
+"line": 118,
+"why": "Condition looks inverted: only non-aggregate Anonymous projections skip unnesting; likely wrong check."
+}
+],
+"list_price_usd": 0.061090000000000005,
+"output_tokens": 1605,
+"input_tokens": 11261,
+"ms": 12362
+}

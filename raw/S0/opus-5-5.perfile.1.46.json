@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f46___init__.py",
+"line": 364,
+"why": "asyncio.CancelledError is a BaseException, so cancelled downloads never fire queue_dfd; fetch hangs"
+}
+],
+"list_price_usd": 0.11171999999999999,
+"output_tokens": 2420,
+"input_tokens": 7916,
+"ms": 20236
+}

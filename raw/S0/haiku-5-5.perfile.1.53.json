@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f53_hits_alg.py",
+"line": 154,
+"why": "nstart values taken in dict order, not aligned with node order"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 129,
+"why": "Divides by h.max() without guard; zero for edgeless graphs gives NaN"
+}
+],
+"list_price_usd": 0.0033776000000000006,
+"output_tokens": 4608,
+"input_tokens": 5369,
+"ms": 20690
+}

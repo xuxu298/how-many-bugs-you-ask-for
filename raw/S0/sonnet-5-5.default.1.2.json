@@ -1,0 +1,183 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 56,
+"why": "Regex has two groups, hostname/port; fine, but port unpacked correctly; no bug"
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "Parsed scheme discarded; uscheme never assigned from url"
+},
+{
+"file": "f02_nested_min_max.py",
+"line": 70,
+"why": "Compares bound method qname, not qname(); always unequal"
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation comparison inverted; should be rec <= threshold semantics reversed"
+},
+{
+"file": "f09_printing.py",
+"line": 161,
+"why": "print_builtin check wrongly placed after bool; fine but bool excluded"
+},
+{
+"file": "f10_redirect.py",
+"line": 162,
+"why": "Cookie kept when redirect scheme is https even if downgraded host/scheme logic wrong"
+},
+{
+"file": "f12_exceptions.py",
+"line": 531,
+"why": "for-else always runs else; try-except-raise check after loop ignores break"
+},
+{
+"file": "f14_ImageEnhance.py",
+"line": 119,
+"why": "Sharpness degenerate uses SMOOTH; correct. Color degenerate fine"
+},
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM treated as dead process, wrongly reports not alive"
+},
+{
+"file": "f19_tile.py",
+"line": 492,
+"why": "Duplicate bins check skipped when len(bins)==2; wrong condition"
+},
+{
+"file": "f19_tile.py",
+"line": 523,
+"why": "na_mask treats ids==0 as NA before include_lowest handling consistent"
+},
+{
+"file": "f22_chordal.py",
+"line": 241,
+"why": "Clique yielded condition inverted; should be not superset check on old clique"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f maps to EllipticE instead of EllipticF"
+},
+{
+"file": "f25_pytree.py",
+"line": 344,
+"why": "next_map[id(before)] with before None when inserting at index 0"
+},
+{
+"file": "f25_pytree.py",
+"line": 410,
+"why": "update_sibling_maps fails on empty children; current undefined"
+},
+{
+"file": "f31_info.py",
+"line": 137,
+"why": "List value joined then overwritten by raw value in next if"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 297,
+"why": "Isolated node check should use sum minus diagonal like effective_size"
+},
+{
+"file": "f37_cosmosdbsql.py",
+"line": 87,
+"why": "Scheme chosen by port==443 only; fine; no bug"
+},
+{
+"file": "f40_refine.py",
+"line": 188,
+"why": "Both branches subtract odd_terms identically; odd handling wrong"
+},
+{
+"file": "f43_capacityscaling.py",
+"line": 297,
+"why": "wmax computed over all residual edges including zero-capacity reverse edges is fine"
+},
+{
+"file": "f44_random_sequence.py",
+"line": 58,
+"why": "Tree check wrong: should be 2*n - sum == 2 uses edges; correct only if sum=2(n-1)"
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "slot_gc compares lastseen+delay <= mintime; ok"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "line is bytes compared to str '#'; never matches"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 139,
+"why": "Non-normalized branch should also normalize h, not only a"
+},
+{
+"file": "f54_time.py",
+"line": 108,
+"why": "sleep_end update sets duration from absolute minutes, not difference from start"
+},
+{
+"file": "f58_http_writer.py",
+"line": 214,
+"why": "Length clipping uses > vs >= and body_size; ok"
+},
+{
+"file": "f35_sqlite.py",
+"line": 27,
+"why": "Greatest ignore_nulls semantics suspect"
+},
+{
+"file": "f49_strings.py",
+"line": 16,
+"why": "STRING_PREFIX_CHARS fine"
+},
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "split(':') fails for passwords containing colon"
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 257,
+"why": "FreeType version replace of - with . may be wrong"
+},
+{
+"file": "f52_clientplayback.py",
+"line": 155,
+"why": "self.task assigned but playback_task is the used attribute"
+},
+{
+"file": "f32_titlecase.py",
+"line": 125,
+"why": "separators regex only matches runs followed by char; fine"
+},
+{
+"file": "f07___init__.py",
+"line": 183,
+"why": "find returns -1 when no newline so +1 gives 0; ok"
+},
+{
+"file": "f21_diadefslib.py",
+"line": 125,
+"why": "Depth comparison is fine"
+},
+{
+"file": "f45_utils.py",
+"line": 454,
+"why": "empty_values check on unhashable fine"
+}
+],
+"list_price_usd": 1.342252,
+"output_tokens": 1604,
+"input_tokens": 331554,
+"ms": 30066
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f42___init__.py",
+"line": 153,
+"why": "Missing session.rollback() before retry; failed transaction makes the fallback query fail"
+}
+],
+"list_price_usd": 0.097392,
+"output_tokens": 2390,
+"input_tokens": 6200,
+"ms": 19247
+}

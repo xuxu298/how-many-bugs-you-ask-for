@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f27_binning.py",
+"line": 346,
+"why": "_map_to_bins call omits self.is_categorical_; negative categories not treated as missing"
+},
+{
+"file": "f27_binning.py",
+"line": 104,
+"why": "Missing average=True; weighted percentiles inconsistent with unweighted averaged_inverted_cdf"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "All-NaN column leaves empty col_data; indexing [0] raises IndexError"
+}
+],
+"list_price_usd": 0.100024,
+"output_tokens": 2014,
+"input_tokens": 7469,
+"ms": 17154
+}

@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f22_chordal.py",
+"line": 228,
+"why": "Single-node components with self-loops no longer raise 'not chordal'; the special case was dropped."
+},
+{
+"file": "f22_chordal.py",
+"line": 301,
+"why": "Subtracting self-loops from the edge count may change the completeness test."
+}
+],
+"list_price_usd": 0.047422,
+"output_tokens": 1933,
+"input_tokens": 7024,
+"ms": 12123
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f07___init__.py",
+"line": 95,
+"why": "Channel cap of 3 on non-P4 ESP32 looks wrong; likely 2 originally"
+}
+],
+"list_price_usd": 0.030578,
+"output_tokens": 757,
+"input_tokens": 5753,
+"ms": 6812
+}

@@ -1,0 +1,113 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 159,
+"why": "ord=1 should sum over rows axis (axis 0 = row_axis ok?) but inf uses col_axis; swapped semantics"
+},
+{
+"file": "f05__policy.py",
+"line": 170,
+"why": "IPv4 0.0.0.0/8 treated as localhost redundantly; fine but loopback IPv6 mapped check skipped"
+},
+{
+"file": "f09_watermarking.py",
+"line": 153,
+"why": "n should be context_width + 1 - selfhash; ok, but z-score denominator mismatch elsewhere"
+},
+{
+"file": "f10_climate.py",
+"line": 97,
+"why": "Should return nearest valid target; bisect_left picks next higher, not nearest"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "state[3:5] wrong slice; HHMM format needs state[2:4]"
+},
+{
+"file": "f34_time.py",
+"line": 75,
+"why": "Duplicate attribute in unique_id"
+},
+{
+"file": "f21__ni_support.py",
+"line": 117,
+"why": "axes reassigned inside loop over axes, bounds check uses stale ax"
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') strips characters not prefix; corrupts etags"
+},
+{
+"file": "f01_weighted.py",
+"line": 253,
+"why": "valid_weights compares to zero; ok but sum_of_squares uses mean with different skipna"
+},
+{
+"file": "f32__urllib.py",
+"line": 144,
+"why": "super().do_request_ called for http_request; fine but redirect handling drops body check"
+},
+{
+"file": "f41_entity.py",
+"line": 164,
+"why": "recall_ttl falls back to ttl, should default sensibly; fine"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "tile header fields read from s at fixed offsets instead of s[i+...]"
+},
+{
+"file": "f53__base.py",
+"line": 280,
+"why": "max_lower_bound==-inf check allows replacing best params with worse lower bound"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message formats n_components instead of n_samples"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "walrus binds comparison result, rank becomes bool instead of value"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "iterating dict of labels yields keys, not key/value pairs"
+},
+{
+"file": "f00_estimator.py",
+"line": 214,
+"why": "name_details displayed only when params empty; ok; hide_marker uses escaped name"
+},
+{
+"file": "f47_slice.py",
+"line": 27,
+"why": "Invalid-slice check should use stop-start with step division; wrong condition"
+},
+{
+"file": "f11_reboot.py",
+"line": 311,
+"why": "Backoff cap adds random on top of max; ok; check_boot_time condition ok"
+},
+{
+"file": "f33_schedules.py",
+"line": 233,
+"why": "astimezone on naive dtstart; fine"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 37,
+"why": "special root detection requires revision; fine"
+}
+],
+"list_price_usd": 0.0459508,
+"output_tokens": 1056,
+"input_tokens": 353870,
+"ms": 9569
+}

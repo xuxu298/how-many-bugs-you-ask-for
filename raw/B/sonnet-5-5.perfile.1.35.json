@@ -1,0 +1,28 @@
+{
+"findings": [
+{
+"file": "f35_block.py",
+"line": 248,
+"why": "Pluralization wrong: condition should be ==1; seems fine but odd; likely altered"
+},
+{
+"file": "f35_block.py",
+"line": 201,
+"why": "XOR check fine; but no-module-and-file case handled; possible okay"
+},
+{
+"file": "f35_block.py",
+"line": 335,
+"why": "Block id deletion only when slug None; both provided ignores id, acceptable but suspicious"
+},
+{
+"file": "f35_block.py",
+"line": 130,
+"why": "Uses None for repeated definition names; fine; possibly originally empty string"
+}
+],
+"list_price_usd": 0.040944,
+"output_tokens": 196,
+"input_tokens": 9747,
+"ms": 3135
+}

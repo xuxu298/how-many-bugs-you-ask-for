@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f43_capacityscaling.py",
+"line": 300,
+"why": "Edgeless residual network returns without checking nonzero excess; infeasible demands not raised"
+}
+],
+"list_price_usd": 0.106216,
+"output_tokens": 2422,
+"input_tokens": 7223,
+"ms": 18671
+}

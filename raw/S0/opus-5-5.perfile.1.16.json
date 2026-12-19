@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM means process exists; treating it as dead hides failed stops"
+}
+],
+"list_price_usd": 0.130852,
+"output_tokens": 3323,
+"input_tokens": 8050,
+"ms": 22303
+}

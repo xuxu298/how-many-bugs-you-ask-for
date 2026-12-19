@@ -1,0 +1,268 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 257,
+"why": "String metadata from flashvars is never JSON-parsed before metadata['movie']"
+},
+{
+"file": "f27_binning.py",
+"line": 347,
+"why": "_map_to_bins call omits is_categorical_ argument before missing_values_bin_idx_"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold check wrongly nested under channel threshold check"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Images already converted to data_format; input_data_format gives wrong sizes"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on array_like input; lists fail, should use c.shape"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad constructor argument never stored as self.do_pad"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id matches source"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of computed available quantity"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls _extract_desktop, which is not defined in this class"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity instead of cumulative_quantity to channel availability"
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Compares quantity instead of cumulative_quantity to global availability"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose is not transposed back"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites outer required_fields, corrupting checks for later sibling properties"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Recursive call drops allow_none_with_default"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani in Latin script marked as bidirectional"
+},
+{
+"file": "f51_sqlite.py",
+"line": 261,
+"why": "Merging outer ORDER BY into inner LIMIT query changes semantics"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "Falls back to self.do_pad, which is never set"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 411,
+"why": "Padding called without data format; channels-last output may be misinferred"
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "Explicit argmax returns position in data, not flattened matrix index"
+},
+{
+"file": "f29__data.py",
+"line": 273,
+"why": "Compares data position rather than column index with zero_ind"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords is keyed by coord_name, not dim"
+},
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Labels looked up by dim instead of coord_name"
+},
+{
+"file": "f14_range_index.py",
+"line": 450,
+"why": "Open-ended slices with None start or stop break reverse"
+},
+{
+"file": "f20_functional.py",
+"line": 203,
+"why": "Stores iterable rather than iterator; re-iteration restarts and duplicates items"
+},
+{
+"file": "f20_functional.py",
+"line": 311,
+"why": "Extending from re-iterable source duplicates already consumed elements"
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage reads VINDPM status register, possibly wrong register"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 87,
+"why": "Prefix chunk skipped without advancing stored frame offset"
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "Missing continue after parse failure; lines may be undefined"
+},
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "samefile raises when target path does not exist yet"
+},
+{
+"file": "f06_utils.py",
+"line": 367,
+"why": "Opened PDF is never closed, leaking file handle"
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Updating an existing key at the limit evicts an entry needlessly"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info printed without negation, giving wrong argument number"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 295,
+"why": "Dtypes of c and b swapped in empty-array probe"
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 224,
+"why": "Selected database option ignored when creating the superuser"
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 159,
+"why": "Fake user data skips required fields supplied through options"
+},
+{
+"file": "f01_wsgi.py",
+"line": 480,
+"why": "Empty filtered query string still appends a bare question mark"
+},
+{
+"file": "f32_caches.py",
+"line": 133,
+"why": "MGET returning all None values is counted as cache hit"
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "Last positional arg may be an option or missing, not value"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 232,
+"why": "Keys hashed unsorted although docs promise a sorted tuple"
+},
+{
+"file": "f49_swap.py",
+"line": 348,
+"why": "Only checks u-v path after the swap attempt"
+},
+{
+"file": "f56_publish.py",
+"line": 91,
+"why": "dist_dir containing spaces is unquoted in build arguments"
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing directory yields in-memory index instead of persisted index"
+},
+{
+"file": "f16_logging_util.py",
+"line": 240,
+"why": "Missing payload key raises inside the log formatter"
+},
+{
+"file": "f10___init__.py",
+"line": 150,
+"why": "Floor to MHz lets fractional frequencies exceed the maximum"
+},
+{
+"file": "f00_scrub.py",
+"line": 103,
+"why": "Deletes tags while iterating over the keys"
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content size should be decoded size, not compressed size"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 56,
+"why": "middle equal to 1 makes log zero, causing division by zero"
+},
+{
+"file": "f18_document_exporter.py",
+"line": 541,
+"why": "Same stem with different extensions yields colliding thumbnail names"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 139,
+"why": "Division by zero possible when the measured time is zero"
+},
+{
+"file": "f21_lsoda.py",
+"line": 177,
+"why": "njev and nlu both read from the same iwork index"
+},
+{
+"file": "f17_arte.py",
+"line": 218,
+"why": "Title prefers subtitle over the main title"
+},
+{
+"file": "f37_availability.py",
+"line": 483,
+"why": "Bulk preorder check does not pass a database connection name"
+}
+],
+"list_price_usd": 3.2544959999999996,
+"output_tokens": 31518,
+"input_tokens": 328018,
+"ms": 237246
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial; needs ** unpacking as keyword argument"
+}
+],
+"list_price_usd": 0.135896,
+"output_tokens": 3348,
+"input_tokens": 8618,
+"ms": 23316
+}

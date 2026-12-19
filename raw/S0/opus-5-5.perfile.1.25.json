@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f25_pytree.py",
+"line": 95,
+"why": "__deepcopy__ lacks required memo parameter; copy.deepcopy() raises TypeError"
+}
+],
+"list_price_usd": 0.09953599999999999,
+"output_tokens": 1570,
+"input_tokens": 8518,
+"ms": 13956
+}

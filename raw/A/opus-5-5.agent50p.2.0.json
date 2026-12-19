@@ -1,0 +1,320 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold check nested under channel threshold; skipped when channel unlimited",
+"p": 30
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls _extract_desktop, which is not defined in this class",
+"p": 25
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Sizes computed using input format although images were converted to data_format",
+"p": 22
+},
+{
+"file": "f44___init__.py",
+"line": 364,
+"why": "Callback option lacks type=\"string\", so optparse passes value None",
+"p": 22
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on array_like input; lists raise AttributeError",
+"p": 18
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity instead of cumulative_quantity against channel availability",
+"p": 17
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Compares quantity instead of cumulative_quantity against global availability",
+"p": 16
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks the selected-requires-id validator its siblings have",
+"p": 14
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose returned without transposing the result",
+"p": 14
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 125,
+"why": "Clockwise hue may go negative; hsv_to_rgb needs modulo 1",
+"p": 13
+},
+{
+"file": "f27_binning.py",
+"line": 344,
+"why": "_map_to_bins is called without the is_categorical_ argument",
+"p": 12
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad never stored on self, though preprocess reads self.do_pad",
+"p": 12
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Nested recursion drops allow_none_with_default",
+"p": 12
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info should be negated in the error message",
+"p": 10
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "Explicit argmax returns data index, not flattened matrix index",
+"p": 10
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "Coordinates are keyed by coord_name, not by dim",
+"p": 10
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage read from VINDPM status register, possibly wrong register",
+"p": 9
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani in Latin script marked as bidirectional",
+"p": 9
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports zero available although available_quantity was computed",
+"p": 9
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 487,
+"why": "extend splits image into channels; append expected",
+"p": 8
+},
+{
+"file": "f06_utils.py",
+"line": 241,
+"why": "Fallback decodes as utf-8 even when UTF-16 was detected",
+"p": 8
+},
+{
+"file": "f41_cache_policies.py",
+"line": 236,
+"why": "Result of super().__add__ ignored, so _None gets appended",
+"p": 6
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 233,
+"why": "Resizing ignores the size argument and uses self.min_pixels",
+"p": 6
+},
+{
+"file": "f38_client_proto.py",
+"line": 98,
+"why": "close clears the exception, which may affect should_close",
+"p": 4
+},
+{
+"file": "f20_functional.py",
+"line": 248,
+"why": "Re-iterating a non-iterator source can duplicate consumed items",
+"p": 5
+},
+{
+"file": "f27_binning.py",
+"line": 103,
+"why": "Weighted percentile may lack averaging, inconsistent with the unweighted branch",
+"p": 6
+},
+{
+"file": "f13_convolutions.py",
+"line": 99,
+"why": "SymPy Integers are rejected, forcing the FFT path",
+"p": 4
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Updating an existing key at the limit evicts another entry",
+"p": 5
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content.size should be decoded size, not compressed size",
+"p": 6
+},
+{
+"file": "f58_users.py",
+"line": 153,
+"why": "Username conflict is checked even when update_mask excludes username",
+"p": 5
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Rebuilding a namedtuple from a generator fails",
+"p": 5
+},
+{
+"file": "f09_inspector.py",
+"line": 161,
+"why": "Annotated class attributes are ignored; only Assign is handled",
+"p": 6
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 224,
+"why": "Selected database is ignored when creating the superuser",
+"p": 5
+},
+{
+"file": "f39_installer.py",
+"line": 343,
+"why": "Uninstall condition combining update and reresolve may be inverted",
+"p": 4
+},
+{
+"file": "f39_installer.py",
+"line": 196,
+"why": "Refresh passes locked packages in place of installed packages",
+"p": 4
+},
+{
+"file": "f47_attachments.py",
+"line": 277,
+"why": "Combined exclude may miss attachments having only one reference type",
+"p": 5
+},
+{
+"file": "f17_arte.py",
+"line": 137,
+"why": "Forced subtitle detection by missing _VO may be inverted",
+"p": 4
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 148,
+"why": "Rewind resets offset to 128, ignoring the prefix chunk",
+"p": 5
+},
+{
+"file": "f51_sqlite.py",
+"line": 551,
+"why": "Transaction kind placement in BEGIN statement may be wrong",
+"p": 3
+},
+{
+"file": "f52_permutation.py",
+"line": 275,
+"why": "Composition order of nested permutations may be reversed",
+"p": 4
+},
+{
+"file": "f49_swap.py",
+"line": 222,
+"why": "Skipped pairs never increment tries, allowing an endless loop",
+"p": 5
+},
+{
+"file": "f21_lsoda.py",
+"line": 199,
+"why": "Dense output uses next step size rather than last step",
+"p": 4
+},
+{
+"file": "f10___init__.py",
+"line": 150,
+"why": "Floored MHz lets fractional frequencies exceed the maximum",
+"p": 5
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "Last positional argument may be expiry, not the value",
+"p": 5
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "Length parse error falls through to break instead of retrying",
+"p": 6
+},
+{
+"file": "f07_arq.py",
+"line": 333,
+"why": "Exclusion regex may match substrings of cron job names",
+"p": 3
+},
+{
+"file": "f01_wsgi.py",
+"line": 480,
+"why": "Empty filtered query string still appends a question mark",
+"p": 4
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing index directory silently yields an in-memory index",
+"p": 5
+},
+{
+"file": "f16_logging_util.py",
+"line": 240,
+"why": "Missing payload key in POST raises inside the formatter",
+"p": 4
+},
+{
+"file": "f48__repr.py",
+"line": 71,
+"why": "Yielding 0 inside the loop may be misplaced",
+"p": 3
+},
+{
+"file": "f59_pins.py",
+"line": 74,
+"why": "conf[key] raises KeyError if key is absent from conf",
+"p": 3
+},
+{
+"file": "f18_document_exporter.py",
+"line": 441,
+"why": "Document stream runs outside the manifest transaction, risking mismatch",
+"p": 4
+}
+],
+"list_price_usd": 3.7054886,
+"output_tokens": 37155,
+"input_tokens": 1091477,
+"ms": 276113
+}

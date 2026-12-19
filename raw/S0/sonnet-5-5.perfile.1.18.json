@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f18_doris.py",
+"line": 82,
+"why": "self._curr may be None at end of input, causing AttributeError."
+}
+],
+"list_price_usd": 0.025544000000000004,
+"output_tokens": 906,
+"input_tokens": 4122,
+"ms": 6877
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace should be one when _i == _j, not when shape is 1x1"
+}
+],
+"list_price_usd": 0.069452,
+"output_tokens": 1021,
+"input_tokens": 6130,
+"ms": 9082
+}

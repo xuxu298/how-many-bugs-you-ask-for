@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Scalar derivative of transpose must be transposed; returns untransposed derivative of arg"
+},
+{
+"file": "f24_transpose.py",
+"line": 71,
+"why": "Missing _eval_derivative_matrix_lines override; matrix derivatives don't transpose the argument's lines"
+}
+],
+"list_price_usd": 0.04164,
+"output_tokens": 1258,
+"input_tokens": 2061,
+"ms": 10926
+}

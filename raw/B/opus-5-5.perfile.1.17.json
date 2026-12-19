@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f17_scrubber.py",
+"line": 145,
+"why": "Pops ip_address, so scrub_dict never substitutes the AnnotatedValue; redaction metadata lost"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates caller-supplied denylist, adding PII entries on each instantiation"
+}
+],
+"list_price_usd": 0.050336,
+"output_tokens": 1120,
+"input_tokens": 3493,
+"ms": 9321
+}

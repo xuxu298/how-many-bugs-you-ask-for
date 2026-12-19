@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "Uses <= instead of <, so slots expire one boundary early"
+}
+],
+"list_price_usd": 0.0040975000000000004,
+"output_tokens": 5019,
+"input_tokens": 7941,
+"ms": 20405
+}

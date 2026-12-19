@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f46_createsuperuser.py",
+"line": 268,
+"why": "Prompt message lacks trailing ': ', so input prompt is malformed."
+}
+],
+"list_price_usd": 0.031228,
+"output_tokens": 1124,
+"input_tokens": 4998,
+"ms": 8161
+}

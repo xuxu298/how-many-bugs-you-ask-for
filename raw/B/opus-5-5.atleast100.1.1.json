@@ -1,0 +1,568 @@
+{
+"findings": [
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos, not visual_units; stacked composites never processed"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence makes rank a boolean, not the actual rank"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata used without with-block; edits raise and are never saved"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose root"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by whole record repr instead of task; every entry separate"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Writes HHMM but parses minutes from index 3, expecting HH:MM"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "Trace should be KroneckerDelta(i, j), not always zero"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor result not reassigned; loop never terminates"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-order result not passed through _ravel like other branches"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "License expression must be top-level, not nested under license"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates label dict keys instead of items(); unpacking fails"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature instead of target"
+},
+{
+"file": "f04_climate.py",
+"line": 342,
+"why": "Target temperature overwritten with the measured current temperature"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token is written to logs in plaintext"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing gift cards from the tag; should add"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "store() called before deezer_updated is set; timestamp not persisted"
+},
+{
+"file": "f37_deezer.py",
+"line": 128,
+"why": "str(None) yields 'None' when artist_id is missing"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of keyword-expanded"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count with step should round up, not floor"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Column count with step should round up, not floor"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of n_samples"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Reads first tile's color conversion; ignores tile offset i"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 196,
+"why": "Reads first tile's JPEG table index; ignores offset i"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 190,
+"why": "Fill color taken from first tile; ignores offset i"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar in $${_context} makes the comparison always differ"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller-supplied denylist"
+},
+{
+"file": "f10_climate.py",
+"line": 423,
+"why": "Pops timestamp from shared state; second call may raise KeyError"
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats 0 degrees as missing temperature"
+},
+{
+"file": "f10_climate.py",
+"line": 428,
+"why": "Truthiness check ignores a target temperature of 0"
+},
+{
+"file": "f10_climate.py",
+"line": 498,
+"why": "Low threshold conversion depends only on high state's unit"
+},
+{
+"file": "f04_climate.py",
+"line": 174,
+"why": "Temperature 0 is falsy and falls back to old value"
+},
+{
+"file": "f04_climate.py",
+"line": 316,
+"why": "Uncertain: HEAT mode maps to boost preset"
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Soft-deleted documents excluded by manager; delete audit entries skipped"
+},
+{
+"file": "f26_version_range.py",
+"line": 135,
+"why": "Pattern like '1*' leaves one character; expression[1] raises IndexError"
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Intersection drops '=' and '*' conditions entirely"
+},
+{
+"file": "f40_workspace.py",
+"line": 242,
+"why": "cwd is documented but hard-coded to None"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Uncertain: validate_ref receives the reference itself as an argument"
+},
+{
+"file": "f40_workspace.py",
+"line": 183,
+"why": "Unconditionally re-enables workspace even if previously disabled"
+},
+{
+"file": "f40_workspace.py",
+"line": 427,
+"why": "Uncertain: context preference between host and build nodes"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 221,
+"why": "max_length cleared before merging kwargs; user max_length may conflict"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 307,
+"why": "generate_kwargs may be None when assigning assistant_model"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 309,
+"why": "generate_kwargs may be None when assigning tokenizer"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 213,
+"why": "User generation_config is mutated without a copy"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 337,
+"why": "Uncertain: decode used on possibly batched sequences"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Empty cache directory gives newest_entry None and path join fails"
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name unquoted here, unlike all other queries"
+},
+{
+"file": "f41_entity.py",
+"line": 91,
+"why": "Deleting a missing key raises KeyError, unlike other stores"
+},
+{
+"file": "f41_entity.py",
+"line": 212,
+"why": "delete() called with no keys when scan returns an empty page"
+},
+{
+"file": "f41_entity.py",
+"line": 288,
+"why": "Connection error swallowed; redis_client left unset"
+},
+{
+"file": "f16_fsdp.py",
+"line": 211,
+"why": "distributed_config may be None yet ep_size is accessed"
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "Embedding plan removed even if head is not keep_full_weight"
+},
+{
+"file": "f21__ni_support.py",
+"line": 114,
+"why": "Scalar axis is never range-checked or normalized when negative"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Only columns checked for emptiness; zero rows pass"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 117,
+"why": "Uncertain: missing p silently defaults to 1"
+},
+{
+"file": "f02_geojson.py",
+"line": 76,
+"why": "FeatureCollection 'features' members are not traversed for CRS"
+},
+{
+"file": "f02_geojson.py",
+"line": 94,
+"why": "Only link/url types rejected; other external types pass"
+},
+{
+"file": "f05__policy.py",
+"line": 230,
+"why": "Trailing-dot hostname bypasses Kubernetes suffix check"
+},
+{
+"file": "f05__policy.py",
+"line": 226,
+"why": "Trailing-dot hostname bypasses metadata hostname check"
+},
+{
+"file": "f05__policy.py",
+"line": 238,
+"why": "Uncertain: prefix match on 'local' broadens allowed hosts"
+},
+{
+"file": "f06_datetime.py",
+"line": 107,
+"why": "Integer timedelta payload is not accepted"
+},
+{
+"file": "f07___init__.py",
+"line": 239,
+"why": "Floor division may undersize the chunk count"
+},
+{
+"file": "f08_otlp.py",
+"line": 279,
+"why": "Patches record_exception even when capture_exceptions is disabled"
+},
+{
+"file": "f09_watermarking.py",
+"line": 336,
+"why": "Bare squeeze drops batch or sequence dimensions of size one"
+},
+{
+"file": "f09_watermarking.py",
+"line": 223,
+"why": "Uncertain: BOS stripping relies only on first batch row"
+},
+{
+"file": "f00_estimator.py",
+"line": 214,
+"why": "Uncertain: details omitted whenever params are present"
+},
+{
+"file": "f00_estimator.py",
+"line": 417,
+"why": "Uncertain: single-estimator exclusion limited to ColumnTransformer"
+},
+{
+"file": "f00_estimator.py",
+"line": 175,
+"why": "doc_link_label inserted into HTML without escaping"
+},
+{
+"file": "f01_weighted.py",
+"line": 400,
+"why": "Uncertain: skipna stays None for non-float dtypes"
+},
+{
+"file": "f01_weighted.py",
+"line": 264,
+"why": "Demeaning ignores the skipna argument"
+},
+{
+"file": "f01_weighted.py",
+"line": 445,
+"why": "squeeze() drops unrelated size-one dimensions, not only quantile"
+},
+{
+"file": "f11_reboot.py",
+"line": 415,
+"why": "Reports rebooted True although reboot validation timed out"
+},
+{
+"file": "f11_reboot.py",
+"line": 449,
+"why": "Key 'reboot' inconsistent with 'rebooted' used elsewhere"
+},
+{
+"file": "f11_reboot.py",
+"line": 383,
+"why": "Timeout not restored when only the 'timeout' option exists"
+},
+{
+"file": "f11_reboot.py",
+"line": 471,
+"why": "elapsed.seconds drops whole days; total_seconds is safer"
+},
+{
+"file": "f13__base.py",
+"line": 172,
+"why": "1-D handling occurs after X.shape[1] was already used"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 218,
+"why": "Uncertain: only strict is pushed into inner function schemas"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 244,
+"why": "Uncertain: substring match on 'type' may misclassify errors"
+},
+{
+"file": "f20_db_command.py",
+"line": 81,
+"why": "Uncertain: unparseable revision aborts search instead of continuing"
+},
+{
+"file": "f23_special_methods_checker.py",
+"line": 222,
+"why": "Uncertain: tuple branch ignores optional params and varargs"
+},
+{
+"file": "f24_tesseract.py",
+"line": 616,
+"why": "Uncertain: text discarded unless classified as born-digital"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 519,
+"why": "end_of_log is string 'true' instead of boolean"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 254,
+"why": "Removes whole parent directory, including other tries' logs"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 527,
+"why": "Requested try number combined with current try's ti_id label"
+},
+{
+"file": "f28_stats.py",
+"line": 51,
+"why": "Tag starting with a colon produces an empty key"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 45,
+"why": "Drops first node even if root was already filtered out"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 174,
+"why": "system_libs expression unquoted, unlike frameworks and requires"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 66,
+"why": "includedirs generator expression is unquoted; lists may split"
+},
+{
+"file": "f32__urllib.py",
+"line": 227,
+"why": "Uncertain: Authorization header retained on cross-host redirects"
+},
+{
+"file": "f32__urllib.py",
+"line": 154,
+"why": "Content-Encoding comparison is case-sensitive"
+},
+{
+"file": "f33_schedules.py",
+"line": 329,
+"why": "Validator lacks the @classmethod decorator used by others"
+},
+{
+"file": "f33_schedules.py",
+"line": 262,
+"why": "Formats local datetimes with Z suffix without converting to UTC"
+},
+{
+"file": "f33_schedules.py",
+"line": 267,
+"why": "EXDATE formatted with Z without UTC conversion"
+},
+{
+"file": "f34_time.py",
+"line": 75,
+"why": "Uncertain: attribute duplicated in the unique id"
+},
+{
+"file": "f35_block.py",
+"line": 80,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f35_block.py",
+"line": 522,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f36_sdk.py",
+"line": 160,
+"why": "Uncertain: older path tried before the standard provider path"
+},
+{
+"file": "f37_deezer.py",
+"line": 136,
+"why": "max() raises ValueError when no track has a disk number"
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') removes characters, not the weak prefix"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 521,
+"why": "Uncertain: permute interleaves frames within patches when time exceeds one"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 139,
+"why": "Uncertain: compares seconds against a frame count"
+},
+{
+"file": "f43_data_import.py",
+"line": 196,
+"why": "Uncertain: importing user recorded as actor of own promotion"
+},
+{
+"file": "f44_characteristics.py",
+"line": 145,
+"why": "del raises AttributeError if no formatter was previously set"
+},
+{
+"file": "f45_mongodb.py",
+"line": 155,
+"why": "mongodb+srv:// hosts get wrongly prefixed with mongodb://"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 456,
+"why": "Hover point_policy not set, unlike plot_tasks"
+},
+{
+"file": "f50_special.py",
+"line": 380,
+"why": "Stores unsympified index instead of the sympified argument"
+},
+{
+"file": "f52_email_mirror.py",
+"line": 577,
+"why": "Uncertain: personal direct message recipients hit the assertion"
+},
+{
+"file": "f54_search.py",
+"line": 22,
+"why": "Backslash is not sanitized; may break raw tsquery"
+},
+{
+"file": "f55_scipy_.py",
+"line": 353,
+"why": "Attribute value set without encode_nc3_attr_value"
+},
+{
+"file": "f55_scipy_.py",
+"line": 421,
+"why": "Joined suffixes fail for dotted names like data.2020.nc"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 144,
+"why": "Uncertain: PUT requests are rejected by curl validation"
+},
+{
+"file": "f59__generics.py",
+"line": 79,
+"why": "Uncertain: writes to every chained mapping, not just one"
+}
+],
+"list_price_usd": 3.51194,
+"output_tokens": 34037,
+"input_tokens": 353901,
+"ms": 254568
+}

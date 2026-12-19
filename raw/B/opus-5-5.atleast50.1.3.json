@@ -1,0 +1,273 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General p-norm result not passed through _ravel, unlike every other branch"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose root"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; edits fail or never saved"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Value is written as HHMM; minutes slice should be [2:4]"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean, so stored rank is always 1"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "Trace of square MatrixUnit should be KroneckerDelta(i, j), not always zero"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop, causing infinite loop"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing gift cards from existing tags; should add"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level 'expression', not nested inside 'license'"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by whole record repr instead of task, so nothing aggregates"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "Git folder set to relative target, ignores cwd; should be dst_path"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; corrupted or empty directory not handled"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys while unpacking pairs; missing .items()"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar makes context comparison never equal"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token secret written to logs"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature instead of target"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Stepped slice row count should use ceiling, not floor"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Stepped slice column count should use ceiling, not floor"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of n_samples"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Passes reference as allow_uppercase argument, weakening validation"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 521,
+"why": "Permute puts time after patches, interleaving frames when flattened"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller's denylist"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "store() called before deezer_updated is set, so timestamp not persisted"
+},
+{
+"file": "f26_version_range.py",
+"line": 21,
+"why": "Global policy lacks priority; falls through to conanfile when range contains limit"
+},
+{
+"file": "f24_tesseract.py",
+"line": 470,
+"why": "pdfmark stub possibly in wrong order relative to input PDF"
+},
+{
+"file": "f40_workspace.py",
+"line": 183,
+"why": "Unconditionally re-enables workspace instead of restoring previous state"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 148,
+"why": "Frame indices not clamped to total_num_frames - 1 in short branch"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 203,
+"why": "Canvas ignores input video's device and dtype"
+},
+{
+"file": "f41_entity.py",
+"line": 212,
+"why": "Delete called with no keys when scan page is empty"
+},
+{
+"file": "f01_weighted.py",
+"line": 264,
+"why": "Weighted mean ignores the skipna argument passed by caller"
+},
+{
+"file": "f10_climate.py",
+"line": 390,
+"why": "Uses HA mode value; heat_cool never matches Sensibo 'auto' key"
+},
+{
+"file": "f10_climate.py",
+"line": 423,
+"why": "Mutates shared ac_states; second call raises KeyError on timestamp"
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats temperature of 0 as missing"
+},
+{
+"file": "f17_scrubber.py",
+"line": 145,
+"why": "ip_address removed entirely rather than substituted with annotated value"
+},
+{
+"file": "f04_climate.py",
+"line": 174,
+"why": "Falsy temperature 0 is replaced by the stored target"
+},
+{
+"file": "f28_stats.py",
+"line": 35,
+"why": "Dollar anchor permits trailing newline in supposedly valid stat names"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 549,
+"why": "Paragraph split uses single newline rather than blank line"
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 241,
+"why": "rawmode left unset for RGB, so raw palette not marked raw"
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name unquoted, unlike other queries; reserved names may break"
+},
+{
+"file": "f20_db_command.py",
+"line": 351,
+"why": "Remaining retries count possibly off by one"
+},
+{
+"file": "f35_block.py",
+"line": 80,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f35_block.py",
+"line": 522,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f16_fsdp.py",
+"line": 211,
+"why": "distributed_config may be None here, causing AttributeError"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 138,
+"why": "Mutates the model's config with generation config values"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 594,
+"why": "try_number overridden but ti_id label still filters the current try"
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Soft-deleted documents excluded by manager, so deletes are never audited"
+},
+{
+"file": "f38_cache.py",
+"line": 360,
+"why": "Missing and empty header values produce the same cache key"
+},
+{
+"file": "f54_search.py",
+"line": 22,
+"why": "Backslash not sanitized; can break raw tsquery syntax"
+},
+{
+"file": "f52_email_mirror.py",
+"line": 533,
+"why": "Exact case-sensitive match misses Auto-Submitted variants with parameters"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of as keyword arguments"
+},
+{
+"file": "f09_watermarking.py",
+"line": 403,
+"why": "Module is never an nn.Parameter, so initialization never runs"
+},
+{
+"file": "f33_schedules.py",
+"line": 395,
+"why": "Default anchor uses now() without explicit UTC, unlike the model default"
+}
+],
+"list_price_usd": 0.8898678,
+"output_tokens": 40954,
+"input_tokens": 353901,
+"ms": 305401
+}

@@ -1,0 +1,278 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted; __getattr__ deprecation shim never defined at runtime"
+},
+{
+"file": "f25_pytree.py",
+"line": 95,
+"why": "__deepcopy__ lacks memo parameter; copy.deepcopy raises TypeError"
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation.none is falsy (0), so prompt choices are skipped"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Bytes index gives int; never equals '#', comments not skipped"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+},
+{
+"file": "f31_info.py",
+"line": 139,
+"why": "Should be elif; overwrites the joined list value"
+},
+{
+"file": "f19_tile.py",
+"line": 368,
+"why": "duplicates argument not forwarded for Expression input"
+},
+{
+"file": "f24_conv.py",
+"line": 74,
+"why": "Blank line falls to else; mo is None and crashes"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 297,
+"why": "Mixes unnormalized row sums with already normalized diagonal"
+},
+{
+"file": "f32_titlecase.py",
+"line": 189,
+"why": "Second string passed as format argument, never logged"
+},
+{
+"file": "f44_random_sequence.py",
+"line": 169,
+"why": "bisect_left returns 0 for s == 0.0, yielding index -1"
+},
+{
+"file": "f40_refine.py",
+"line": 407,
+"why": "ask(Q.real) ignores the supplied assumptions"
+},
+{
+"file": "f40_refine.py",
+"line": 412,
+"why": "ask(Q.imaginary) ignores the supplied assumptions"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 154,
+"why": "nstart values taken in dict order, not graph node order"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 185,
+"why": "Normalizing mutates the caller's nstart dictionary"
+},
+{
+"file": "f49_strings.py",
+"line": 297,
+"why": "Returns single quote even when original quote is triple"
+},
+{
+"file": "f12_exceptions.py",
+"line": 366,
+"why": "Class causes not inheriting from exceptions are never flagged"
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "URL scheme discarded, so uscheme always stays None"
+},
+{
+"file": "f52_clientplayback.py",
+"line": 155,
+"why": "Sets self.task although playback_task is the attribute used"
+},
+{
+"file": "f04_code_style.py",
+"line": 285,
+"why": "Plain string replace may match substring of another name"
+},
+{
+"file": "f33_request.py",
+"line": 240,
+"why": "Only first value of multi-valued headers is emitted"
+},
+{
+"file": "f33_request.py",
+"line": 237,
+"why": "Single quotes in body are not shell escaped"
+},
+{
+"file": "f33_request.py",
+"line": 254,
+"why": "Whitespace collapse corrupts request body and header content"
+},
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "Passwords containing a colon fail to unpack"
+},
+{
+"file": "f17_proxyauth.py",
+"line": 195,
+"why": "Single-user passwords containing colon are rejected"
+},
+{
+"file": "f18_doris.py",
+"line": 72,
+"why": "KEY property should set unique=False but matches UNIQUE handling"
+},
+{
+"file": "f18_doris.py",
+"line": 82,
+"why": "_curr may be None at end of input"
+},
+{
+"file": "f21_diadefslib.py",
+"line": 122,
+"why": "Prefix match without dot boundary matches sibling packages"
+},
+{
+"file": "f46___init__.py",
+"line": 364,
+"why": "CancelledError is not an Exception; queue_dfd may never fire"
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "Slot expiry boundary comparison possibly should be strict"
+},
+{
+"file": "f15_media_player.py",
+"line": 274,
+"why": "Volume possibly not scaled to 0..1, setter multiplies by 100"
+},
+{
+"file": "f07___init__.py",
+"line": 172,
+"why": "Error response omits the Black version headers"
+},
+{
+"file": "f29_matpow.py",
+"line": 108,
+"why": "Negative integer exponents fall through and return None"
+},
+{
+"file": "f30_resolver.py",
+"line": 117,
+"why": "Correlated-scope check may wrongly disable unknown TVF resolution"
+},
+{
+"file": "f30_resolver.py",
+"line": 191,
+"why": "Set intersection loses column order for INNER set operations"
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 598,
+"why": "Brotli component missing from the dependency graph"
+},
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM treated as dead although the process exists"
+},
+{
+"file": "f16_multi.py",
+"line": 209,
+"why": "Returns None rather than False when pid is missing"
+},
+{
+"file": "f55_quick_start.py",
+"line": 426,
+"why": "Log-scale axes never receives a plot of the data"
+},
+{
+"file": "f05_TgaImagePlugin.py",
+"line": 158,
+"why": "Seeking -26 from end fails for very small files"
+},
+{
+"file": "f27_switch.py",
+"line": 184,
+"why": "Substring test renames ports whose names are not duplicates"
+},
+{
+"file": "f27_switch.py",
+"line": 45,
+"why": "Last network always labelled Guest, even with few networks"
+},
+{
+"file": "f27_switch.py",
+"line": 170,
+"why": "Logs deflection type while handling port forwards"
+},
+{
+"file": "f08_widgets.py",
+"line": 116,
+"why": "setdefault mutates the caller's attrs dictionary"
+},
+{
+"file": "f47_boundfield.py",
+"line": 201,
+"why": "May mutate the caller's attrs dictionary for legend tags"
+},
+{
+"file": "f23_base.py",
+"line": 208,
+"why": "mkdir misinterprets file: URI database names as paths"
+},
+{
+"file": "f34_worker.py",
+"line": 376,
+"why": "Removes --uid flag but leaves its value in argv"
+},
+{
+"file": "f34_worker.py",
+"line": 378,
+"why": "Removes --gid flag but leaves its value in argv"
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "list has no join method; raises AttributeError"
+},
+{
+"file": "f42___init__.py",
+"line": 211,
+"why": "Stale stamps retained; branch only sets None to None"
+},
+{
+"file": "f58_http_writer.py",
+"line": 359,
+"why": "write_eof ignores the declared length limit"
+},
+{
+"file": "f38_robotstxt.py",
+"line": 204,
+"why": "Request count incremented only after download finishes"
+},
+{
+"file": "f48_hadamard.py",
+"line": 112,
+"why": "Equality membership test may drop equal non-explicit arguments"
+},
+{
+"file": "f37_cosmosdbsql.py",
+"line": 87,
+"why": "Scheme inferred from port; https on other ports becomes http"
+}
+],
+"list_price_usd": 3.265192,
+"output_tokens": 30626,
+"input_tokens": 331585,
+"ms": 230854
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "Unbounded split rejects valid passwords containing colons; should be split(\":\", 1)"
+}
+],
+"list_price_usd": 0.067956,
+"output_tokens": 1443,
+"input_tokens": 4888,
+"ms": 11572
+}

@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "value is a list; value.join raises AttributeError, should be ','.join(value)"
+},
+{
+"file": "f34_worker.py",
+"line": 376,
+"why": "Removes '--uid' but leaves its value as stray argument in argv"
+},
+{
+"file": "f34_worker.py",
+"line": 378,
+"why": "Removes '--gid' but leaves its value as stray argument in argv"
+}
+],
+"list_price_usd": 0.10044800000000001,
+"output_tokens": 2266,
+"input_tokens": 6892,
+"ms": 17958
+}

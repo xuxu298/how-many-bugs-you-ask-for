@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f22_helper.py",
+"line": 105,
+"why": "P and I;16 images not converted first; ImageMath raises unsupported mode"
+}
+],
+"list_price_usd": 0.068596,
+"output_tokens": 1499,
+"input_tokens": 4828,
+"ms": 13074
+}

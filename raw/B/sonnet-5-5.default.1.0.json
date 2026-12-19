@@ -1,0 +1,173 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 159,
+"why": "ord=1 should sum over rows (axis 0) then max; swapped axes inf/1 inconsistent"
+},
+{
+"file": "f06_datetime.py",
+"line": 55,
+"why": "naive-vs-aware handled, but timestamp of naive datetime loses tz; likely tz serialization altered"
+},
+{
+"file": "f09_watermarking.py",
+"line": 191,
+"why": "p-value formula wrong: should be 1 - 0.5*(1+sign*sqrt(1-exp(-2z^2/pi)))"
+},
+{
+"file": "f10_climate.py",
+"line": 97,
+"why": "bisect_left returns first >= target; valid temp lookup fine but check; likely should round to nearest"
+},
+{
+"file": "f13__base.py",
+"line": 135,
+"why": "empty result should use X.iloc/np.empty; ok, but inverse_transform ndim check occurs after support.sum check"
+},
+{
+"file": "f13__base.py",
+"line": 169,
+"why": "1D X shape[1] fails before reshape; ndim check must precede"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "partial passes dict positionally instead of keyword args"
+},
+{
+"file": "f16_fsdp.py",
+"line": 47,
+"why": "is_fsdp_enabled wrongly requires CPU RAM efficient loading flag"
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "plan keys are names; popping module object instead of name"
+},
+{
+"file": "f21__ni_support.py",
+"line": 117,
+"why": "axes reassigned inside loop over axes; range check wrong flow"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "empty check uses shape[1] only; should detect any empty dimension"
+},
+{
+"file": "f26_version_range.py",
+"line": 41,
+"why": "'<=' ... condition for prerelease suffix should apply to '>=' and '<' only; check ok but display"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "minutes parsed from state[3:5] should be state[2:4]"
+},
+{
+"file": "f34_time.py",
+"line": 75,
+"why": "unique_id duplicates attribute component"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "walrus binds boolean comparison to rank instead of value"
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') strips characters not prefix; corrupts etags"
+},
+{
+"file": "f38_cache.py",
+"line": 77,
+"why": "min of ages only valid when both present; fine but int(cc) ok"
+},
+{
+"file": "f44_characteristics.py",
+"line": 145,
+"why": "del of _message_formatter raises AttributeError if unset"
+},
+{
+"file": "f47_slice.py",
+"line": 27,
+"why": "empty-slice check should be (stop-start)*step < 1 only for positive; ok but start/stop validation"
+},
+{
+"file": "f01_weighted.py",
+"line": 253,
+"why": "valid_weights compare fine; sum_of_weights dtype issue"
+},
+{
+"file": "f53__base.py",
+"line": 280,
+"why": "best params selection should not require max_iter>0 branch; max_lower_bound==-inf hack"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "error message formats n_components instead of n_samples"
+},
+{
+"file": "f56_main.py",
+"line": 167,
+"why": "describe_name dash count condition inverted threshold (should be <1)"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "tags only assigned to existing tags; newly created tags never linked"
+},
+{
+"file": "f59__generics.py",
+"line": 49,
+"why": "excess calc wrongly adds size_limit//10 beyond limit"
+},
+{
+"file": "f02_geojson.py",
+"line": 115,
+"why": "authority check should be case-insensitive membership on lowered; fine but 'iau_2015' name"
+},
+{
+"file": "f05__policy.py",
+"line": 134,
+"why": "NAT64 extraction checks fine; ipv4_mapped check order lets ::ffff blocked wrongly"
+},
+{
+"file": "f11_reboot.py",
+"line": 132,
+"why": "comment says <60 sec set to 0 but ok; delay_min fine"
+},
+{
+"file": "f45_mongodb.py",
+"line": 287,
+"why": "cleanup uses app.now() minus delta; group collection fine"
+},
+{
+"file": "f28_stats.py",
+"line": 50,
+"why": "tag without value should map to empty string; partition ok"
+},
+{
+"file": "f04_climate.py",
+"line": 174,
+"why": "temperature of 0 falls back to default due to 'or'"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 426,
+"why": "cnts[free_time] should be subtracted after sorted; fine"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "iterating labels dict yields keys only, unpack fails"
+}
+],
+"list_price_usd": 1.431966,
+"output_tokens": 1649,
+"input_tokens": 353870,
+"ms": 17409
+}

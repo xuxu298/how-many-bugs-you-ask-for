@@ -1,0 +1,33 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted; should be `if not t.TYPE_CHECKING`, so runtime deprecation __getattr__ never exists"
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation.none is falsy (0), so prompt choices are skipped for no-match"
+},
+{
+"file": "f19_tile.py",
+"line": 368,
+"why": "Expression path drops the `duplicates` argument when deferring qcut"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f maps to EllipticE; should be EllipticF"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Binary line[0] is int, never equals \"#\"; comments treated as paths"
+}
+],
+"list_price_usd": 3.336132,
+"output_tokens": 34187,
+"input_tokens": 331550,
+"ms": 246267
+}

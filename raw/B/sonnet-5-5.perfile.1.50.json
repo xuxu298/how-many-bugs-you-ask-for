@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace of a matrix unit should depend on whether i == j, not on shape (1,1)."
+},
+{
+"file": "f50_special.py",
+"line": 47,
+"why": "Skips super()._eval_power for non-integer or symbolic exponents; returns self unconditionally."
+}
+],
+"list_price_usd": 0.033402,
+"output_tokens": 887,
+"input_tokens": 6134,
+"ms": 6951
+}

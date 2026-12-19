@@ -1,0 +1,58 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted; should be `not t.TYPE_CHECKING`, so deprecated name never resolves at runtime"
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation.none is 0 (falsy), so prompt choices vanish for no-recommendation tasks"
+},
+{
+"file": "f19_tile.py",
+"line": 367,
+"why": "`duplicates` argument not forwarded to qcut for Expression input"
+},
+{
+"file": "f25_pytree.py",
+"line": 95,
+"why": "__deepcopy__ lacks memo parameter; copy.deepcopy raises TypeError"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Binary line[0] is int, never equals \"#\"; comments treated as paths"
+},
+{
+"file": "f24_conv.py",
+"line": 74,
+"why": "Blank line falls into else branch; mo is None, mo.groups() crashes"
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "value is a list/tuple without join; should be ','.join(value)"
+},
+{
+"file": "f49_strings.py",
+"line": 297,
+"why": "Raw triple-single-quoted f-string returns single '\"' instead of new_quote"
+},
+{
+"file": "f32_titlecase.py",
+"line": 212,
+"why": "Offset uses cased length; replacements changing length misalign remaining text"
+}
+],
+"list_price_usd": 3.334412,
+"output_tokens": 34089,
+"input_tokens": 331580,
+"ms": 251176
+}

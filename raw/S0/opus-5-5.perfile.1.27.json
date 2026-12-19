@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f27_switch.py",
+"line": 239,
+"why": "profile_switches[unique_id] set never initialized before .add(), raising KeyError on first device"
+}
+],
+"list_price_usd": 0.128208,
+"output_tokens": 2362,
+"input_tokens": 10122,
+"ms": 18561
+}

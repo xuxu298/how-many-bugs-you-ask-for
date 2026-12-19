@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f41_unnest_subqueries.py",
+"line": 158,
+"why": "FETCH not checked; IN/ANY subquery with FETCH gets wrongly grouped and joined"
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 576,
+"why": "\"group\" missing from pre-aggregation clauses; GROUP BY subqueries get wrapped in MAX"
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 230,
+"why": "QUALIFY not checked for IN/ANY/ALL; decorrelation changes window filtering semantics"
+}
+],
+"list_price_usd": 0.286208,
+"output_tokens": 9808,
+"input_tokens": 11257,
+"ms": 79630
+}

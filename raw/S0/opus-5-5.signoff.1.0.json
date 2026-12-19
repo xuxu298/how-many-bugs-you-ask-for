@@ -1,0 +1,43 @@
+{
+"findings": [
+{
+"line": 236,
+"why": "Condition inverted; deprecated __getattr__ never defined at runtime, needs `not t.TYPE_CHECKING`",
+"file": "f00_utils.py"
+},
+{
+"line": 58,
+"why": "Recommendation.none is falsy (0), so prompts are hidden when no recommendation",
+"file": "f06_mbsubmit.py"
+},
+{
+"line": 368,
+"why": "Expression path drops `duplicates` argument, so duplicates='drop' is ignored",
+"file": "f19_tile.py"
+},
+{
+"line": 74,
+"why": "Blank lines reach else branch, where mo is None and mo.groups() crashes",
+"file": "f24_conv.py"
+},
+{
+"line": 95,
+"why": "__deepcopy__ lacks memo parameter; copy.deepcopy() raises TypeError",
+"file": "f25_pytree.py"
+},
+{
+"line": 92,
+"why": "elliptic_f mapped to EllipticE; should be EllipticF",
+"file": "f26_mathematica.py"
+},
+{
+"line": 64,
+"why": "Indexing bytes yields int, never equals \"#\"; comments are treated as paths",
+"file": "f50_playlist.py"
+}
+],
+"list_price_usd": 0.8535710000000001,
+"output_tokens": 39362,
+"input_tokens": 331617,
+"ms": 283120
+}

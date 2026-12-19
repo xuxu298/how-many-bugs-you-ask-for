@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content.size should be decoded length, not the compressed raw body size"
+}
+],
+"list_price_usd": 0.088532,
+"output_tokens": 2313,
+"input_tokens": 5285,
+"ms": 18679
+}

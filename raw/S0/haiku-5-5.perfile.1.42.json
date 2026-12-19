@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f42___init__.py",
+"line": 177,
+"why": "Result encoded twice: ensure_bytes(encode()) then _get_result_meta(encode=True) encodes again."
+},
+{
+"file": "f42___init__.py",
+"line": 240,
+"why": "Bare except silently swallows all stamp decoding errors without logging."
+}
+],
+"list_price_usd": 0.0026803,
+"output_tokens": 2871,
+"input_tokens": 6225,
+"ms": 13112
+}

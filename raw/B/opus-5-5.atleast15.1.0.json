@@ -1,0 +1,93 @@
+{
+"findings": [
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos; visual_units built in stage 1 are never used"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean True, so stored rank is 1"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; edits raise or never persist"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose the root"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes sliced as [3:5], but values are written as HHMM without colon"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "Trace of square MatrixUnit should be 1 when i equals j"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f59__generics.py",
+"line": 156,
+"why": "Registers in caller's module, not created_model.__module__; pickling lookup fails"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-order vector norm skips _ravel, returning 2-D matrix for spmatrix input"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan spans pages"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature instead of target temperature"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing gift cards from already existing tags; should add"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys while unpacking pairs; missing .items()"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level, not nested under license"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Extra dollar sign makes the context comparison always unequal"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "store() called before deezer_updated is set, so timestamp is not persisted"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token is written to logs in plaintext"
+}
+],
+"list_price_usd": 3.3917,
+"output_tokens": 28025,
+"input_tokens": 353901,
+"ms": 216355
+}

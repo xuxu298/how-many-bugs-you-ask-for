@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f25_ops.py",
+"line": 494,
+"why": "Should be elif; the second conversion can re-run after the first converts rhs."
+},
+{
+"file": "f25_ops.py",
+"line": 122,
+"why": "Extra 'or resolvers' condition broadens the non-local override beyond type-valued scope entries."
+}
+],
+"list_price_usd": 0.053444,
+"output_tokens": 1970,
+"input_tokens": 8437,
+"ms": 14182
+}

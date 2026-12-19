@@ -1,0 +1,332 @@
+{
+"findings": [
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "Callback option lacks type='string'; value is None and split fails",
+"p": 50
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity",
+"p": 48
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls _extract_desktop, which is not defined; should be _real_extract",
+"p": 45
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 106,
+"why": "Raw palette data passed as tuple; bytes needed by putpalette",
+"p": 33
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Processed images use data_format, but size read with input_data_format",
+"p": 33
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel unlimited",
+"p": 33
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "a may be array_like without shape; should use c.shape",
+"p": 30
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites required_fields, corrupting checks for later sibling properties",
+"p": 28
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Recursive call drops allow_none_with_default",
+"p": 28
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "self.do_pad is never set in __init__; AttributeError when None",
+"p": 28
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "IndexError when the column is entirely missing values",
+"p": 28
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 126,
+"why": "Hue may be negative; not wrapped modulo 1 before hsv_to_rgb",
+"p": 25
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity rather than cumulative_quantity with channel availability",
+"p": 24
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Compares quantity rather than cumulative_quantity with global availability",
+"p": 23
+},
+{
+"file": "f29__data.py",
+"line": 273,
+"why": "Compares data position with column index; needs indices[extreme_index]",
+"p": 22
+},
+{
+"file": "f29__data.py",
+"line": 346,
+"why": "extreme_index is a storage position, not a linear index",
+"p": 20
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "Explicit argmax returns storage position rather than flattened index",
+"p": 20
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani in Latin script marked as bidirectional",
+"p": 18
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose loses the transpose",
+"p": 18
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id for selected source",
+"p": 17
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "Coords are keyed by coord_name, not dim",
+"p": 16
+},
+{
+"file": "f27_binning.py",
+"line": 84,
+"why": "Zero distinct values not handled; should be <= 1",
+"p": 14
+},
+{
+"file": "f27_binning.py",
+"line": 103,
+"why": "Weighted percentile may not average, unlike the unweighted branch",
+"p": 10
+},
+{
+"file": "f01_wsgi.py",
+"line": 480,
+"why": "Empty filtered query string appends a bare '?'",
+"p": 10
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info printed without negation in error message",
+"p": 10
+},
+{
+"file": "f52_permutation.py",
+"line": 227,
+"why": "Error message formats perm instead of mat",
+"p": 9
+},
+{
+"file": "f37_availability.py",
+"line": 292,
+"why": "country_code not passed when shipping zones are excluded",
+"p": 9
+},
+{
+"file": "f37_availability.py",
+"line": 49,
+"why": "distinct Sum collapses stocks that have equal quantities",
+"p": 9
+},
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Label looked up by dim rather than coord_name",
+"p": 8
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "No continue after length parse failure; lines stays undefined",
+"p": 9
+},
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "samefile raises if target file does not exist yet",
+"p": 9
+},
+{
+"file": "f23__typing_extra.py",
+"line": 485,
+"why": "Module namespace taken from partial object, not its func",
+"p": 8
+},
+{
+"file": "f23__typing_extra.py",
+"line": 251,
+"why": "MRO slice drops the last base class",
+"p": 6
+},
+{
+"file": "f41_cache_policies.py",
+"line": 236,
+"why": "Result of super().__add__ ignored, so _None is appended",
+"p": 8
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage read from VINDPM status register looks wrong",
+"p": 8
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Updating an existing key at the limit evicts another entry",
+"p": 8
+},
+{
+"file": "f10___init__.py",
+"line": 150,
+"why": "Floor division lets fractional MHz above the maximum pass",
+"p": 7
+},
+{
+"file": "f10___init__.py",
+"line": 183,
+"why": "SDIO slot option name lacks HOST unlike sibling options",
+"p": 7
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Namedtuples cannot be rebuilt from a generator",
+"p": 7
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing directory yields in-memory index instead of a persisted one",
+"p": 8
+},
+{
+"file": "f43_diagnostics.py",
+"line": 72,
+"why": "Missing ws config sets a differently named key",
+"p": 5
+},
+{
+"file": "f30_config.py",
+"line": 164,
+"why": "Blueprint use overrides every specific validation status",
+"p": 6
+},
+{
+"file": "f30_config.py",
+"line": 423,
+"why": "Config passed without backward compatibility schema, unlike earlier call",
+"p": 7
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "Content size uses compressed size rather than decoded size",
+"p": 12
+},
+{
+"file": "f40_savehar.py",
+"line": 299,
+"why": "Attribute name case may not match HttpOnly",
+"p": 5
+},
+{
+"file": "f39_installer.py",
+"line": 220,
+"why": "Default value for re-resolve may be inverted",
+"p": 6
+},
+{
+"file": "f39_installer.py",
+"line": 329,
+"why": "Includes optional groups when no groups were selected",
+"p": 7
+},
+{
+"file": "f09_inspector.py",
+"line": 161,
+"why": "Annotated class attributes are ignored; only Assign is handled",
+"p": 8
+},
+{
+"file": "f09_inspector.py",
+"line": 212,
+"why": "context_file may be None, unlike the guarded importfrom path",
+"p": 6
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 300,
+"why": "JSON result omits the spec field used in error entries",
+"p": 5
+},
+{
+"file": "f16_logging_util.py",
+"line": 240,
+"why": "Missing payload key raises inside the log formatter",
+"p": 7
+},
+{
+"file": "f51_sqlite.py",
+"line": 346,
+"why": "Multiplying a string literal modifier by 7 may render incorrectly",
+"p": 7
+},
+{
+"file": "f47_attachments.py",
+"line": 43,
+"why": "no_key=False takes a stronger row lock than needed",
+"p": 4
+},
+{
+"file": "f57_session_state_proxy.py",
+"line": 194,
+"why": "Returns filtered state directly rather than a copy",
+"p": 4
+}
+],
+"list_price_usd": 0.6628170000000001,
+"output_tokens": 29860,
+"input_tokens": 328047,
+"ms": 221673
+}

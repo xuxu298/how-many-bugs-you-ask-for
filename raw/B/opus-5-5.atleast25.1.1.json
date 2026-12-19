@@ -1,0 +1,148 @@
+{
+"findings": [
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean, so stored rank is always 1"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; PDF/A metadata never written"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Value is written as HHMM, but minutes are parsed from state[3:5]"
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace should depend on i == j, not on shape being 1x1"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General vector norm result not passed through _ravel like other branches"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan is paginated"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level 'expression', not nested under 'license'"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() replaces existing gift cards on existing tags; should add()"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Passes reference as allow_uppercase argument, disabling the uppercase check"
+},
+{
+"file": "f37_deezer.py",
+"line": 278,
+"why": "deezer_updated set after item.store(), so it is not persisted"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token is written to logs in plain text"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 190,
+"why": "Fill colour read from first tile entry; offset i is missing"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Compression subtype always read from first tile; offset i is missing"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; corrupted or empty directory blocks older valid entries"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of as keyword arguments"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 307,
+"why": "generate_kwargs may be None when assigning assistant_model"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar in $${_context} makes the context comparison always differ"
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats a 0 degree temperature as missing"
+},
+{
+"file": "f10_climate.py",
+"line": 423,
+"why": "pop mutates shared ac_states; a second call raises KeyError"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Stepped slice length should use ceiling, not floor"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Empty check only tests columns; blocks with zero rows pass"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates over dict keys while unpacking pairs; missing .items()"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller-supplied denylist"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of the invalid n_samples"
+},
+{
+"file": "f02_geojson.py",
+"line": 76,
+"why": "Members under 'features' are not traversed, so nested CRS is unchecked"
+}
+],
+"list_price_usd": 0.5803878,
+"output_tokens": 25480,
+"input_tokens": 353901,
+"ms": 200132
+}

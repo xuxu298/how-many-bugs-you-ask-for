@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f41_unnest_subqueries.py",
+"line": 307,
+"why": "zero_fill skips explicit GROUP BY COUNT, so missing keys yield NULL, not 0"
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 306,
+"why": "Comment describes key-grouped COUNT, but the condition only checks no explicit group"
+}
+],
+"list_price_usd": 0.0199272,
+"output_tokens": 35342,
+"input_tokens": 11282,
+"ms": 139838
+}

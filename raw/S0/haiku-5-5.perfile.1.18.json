@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f18_doris.py",
+"line": 72,
+"why": "KEY lambda ignores comment's requirement of unique=False; identical to UNIQUE"
+}
+],
+"list_price_usd": 0.0030009,
+"output_tokens": 4345,
+"input_tokens": 4143,
+"ms": 18896
+}

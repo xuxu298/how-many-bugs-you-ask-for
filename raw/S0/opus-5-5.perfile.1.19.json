@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f19_tile.py",
+"line": 368,
+"why": "Expression path omits duplicates, so user's duplicates='drop' is silently ignored"
+}
+],
+"list_price_usd": 0.12996,
+"output_tokens": 1652,
+"input_tokens": 12116,
+"ms": 12946
+}

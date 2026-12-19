@@ -1,0 +1,148 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 56,
+"why": "Regex has two groups but port group is third unpack mismatch; also IPv6 hostname handling"
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "Parsed scheme discarded; uscheme never assigned from URL"
+},
+{
+"file": "f03___init__.py",
+"line": 155,
+"why": "Ignored attributes omit __wrapped__ etc.; fine, but lru_cache attrs missing"
+},
+{
+"file": "f05_TgaImagePlugin.py",
+"line": 149,
+"why": "Raw tile args use orientation incorrectly; should be (rawmode, 0, orientation) fine; palette flag check wrong"
+},
+{
+"file": "f07___init__.py",
+"line": 183,
+"why": "find returns -1 when no newline, +1 gives 0, ok; header re-added to diff source wrongly"
+},
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM wrongly treated as dead process; should re-raise"
+},
+{
+"file": "f22_chordal.py",
+"line": 241,
+"why": "Maximal clique check inverted: should yield when not superset"
+},
+{
+"file": "f25_pytree.py",
+"line": 344,
+"why": "next_map[id(before)] when before is None inserts wrong key at index 0"
+},
+{
+"file": "f25_pytree.py",
+"line": 410,
+"why": "update_sibling_maps raises NameError for empty children"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 203,
+"why": "Borgatti formula should be n - 2t/n with t ties; E.size() ok but check"
+},
+{
+"file": "f37_cosmosdbsql.py",
+"line": 87,
+"why": "Scheme chosen by port; should be https unless port nonstandard—acceptable"
+},
+{
+"file": "f44_random_sequence.py",
+"line": 169,
+"why": "bisect_left minus 1 gives wrong index for s equal cdf value"
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "Slot GC uses lastseen+delay instead of lastseen"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "line is bytes; comparing to str '#' never matches"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 129,
+"why": "Hub normalization before computing a changes authority scale vs reference"
+},
+{
+"file": "f54_time.py",
+"line": 109,
+"why": "sleep_end sets duration with end time instead of duration"
+},
+{
+"file": "f55_quick_start.py",
+"line": 426,
+"why": "set_yscale applied before plotting on axs[1] with no data"
+},
+{
+"file": "f58_http_writer.py",
+"line": 214,
+"why": "Condition off: should clip only when length < chunk_len; ok but body_size"
+},
+{
+"file": "f59_files.py",
+"line": 220,
+"why": "Operator list includes '==' inflating; '>=' only should strip, '~=' wrong"
+},
+{
+"file": "f12_exceptions.py",
+"line": 59,
+"why": "_is_raising checks any node in body rather than first statement"
+},
+{
+"file": "f14_ImageEnhance.py",
+"line": 59,
+"why": "Color degenerate should be grayscale image, loses intermediate conversion"
+},
+{
+"file": "f19_tile.py",
+"line": 492,
+"why": "Duplicate check skipped when len(bins)==2 incorrectly"
+},
+{
+"file": "f20_text.py",
+"line": 226,
+"why": "end_index or 0 treats index 0 as None"
+},
+{
+"file": "f40_refine.py",
+"line": 188,
+"why": "Odd-terms parity branches identical removal; coeff adjust logic"
+},
+{
+"file": "f43_capacityscaling.py",
+"line": 314,
+"why": "Reduced cost sign uses +potential(v) - potential(u) correct; flow>=delta check wrong"
+},
+{
+"file": "f10_redirect.py",
+"line": 162,
+"why": "Cookie kept when redirect scheme https even for different scheme downgrade logic"
+},
+{
+"file": "f30_resolver.py",
+"line": 191,
+"why": "INNER set-op intersection loses ordering; columns undefined for other kinds"
+}
+],
+"list_price_usd": 1.339922,
+"output_tokens": 1371,
+"input_tokens": 331554,
+"ms": 24904
+}

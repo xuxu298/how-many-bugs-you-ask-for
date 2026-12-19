@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted; should be `not t.TYPE_CHECKING`, so deprecated `get_content_length` fails at runtime"
+}
+],
+"list_price_usd": 0.056492,
+"output_tokens": 1045,
+"input_tokens": 4450,
+"ms": 21291
+}

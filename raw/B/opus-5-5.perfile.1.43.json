@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Logs the secret Slack access token in plaintext; credential leak into logs"
+}
+],
+"list_price_usd": 0.09051999999999999,
+"output_tokens": 2388,
+"input_tokens": 5346,
+"ms": 19353
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f53_GimpGradientFile.py",
+"line": 126,
+"why": "Clockwise hue can go negative; hsv_to_rgb needs h wrapped modulo 1.0"
+}
+],
+"list_price_usd": 0.05719600000000001,
+"output_tokens": 1569,
+"input_tokens": 3228,
+"ms": 13107
+}

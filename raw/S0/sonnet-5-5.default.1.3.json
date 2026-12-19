@@ -1,0 +1,133 @@
+{
+"findings": [
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "Scheme from URL discarded; uscheme never assigned, so URL scheme ignored"
+},
+{
+"file": "f10_redirect.py",
+"line": 162,
+"why": "Cookie kept when redirect scheme is https even if downgrade/different; condition wrong"
+},
+{
+"file": "f12_exceptions.py",
+"line": 531,
+"why": "for-else runs even after break, try-except-raise check misplaced"
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 62,
+"why": "dt.UTC fine; but timestamp ok. (low confidence)"
+},
+{
+"file": "f14_ImageEnhance.py",
+"line": 86,
+"why": "Uses self.image.mode vs converted image; degenerate mode compared against original, fine; low confidence"
+},
+{
+"file": "f21_diadefslib.py",
+"line": 125,
+"why": "Depth comparison should use relative depth with max_depth inclusive; likely off"
+},
+{
+"file": "f22_chordal.py",
+"line": 241,
+"why": "Clique emit condition inverted/incorrect subset check"
+},
+{
+"file": "f25_pytree.py",
+"line": 344,
+"why": "next_map[id(before)] fails when before is None (should be guarded)"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f maps to EllipticE instead of EllipticF"
+},
+{
+"file": "f32_titlecase.py",
+"line": 146,
+"why": "Falsy preserved word handling ok; but preserve words keyed upper; low confidence"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 203,
+"why": "Borgatti formula uses 2*E.size()/len(E); correct; low confidence"
+},
+{
+"file": "f38_robotstxt.py",
+"line": 97,
+"why": "Spider idle logic inverted check; low confidence"
+},
+{
+"file": "f43_capacityscaling.py",
+"line": 390,
+"why": "Potential update sign: should be p -= d_u - d_t"
+},
+{
+"file": "f44_random_sequence.py",
+"line": 169,
+"why": "bisect_left minus 1 off-by-one on boundary; should be bisect_right-ish"
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "GC checks slot.delay not jitter-adjusted lastseen; low confidence"
+},
+{
+"file": "f51_parse.py",
+"line": 37,
+"why": "ignore_errors check; low confidence"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 139,
+"why": "Non-normalized hubs not scaled by max; asymmetric"
+},
+{
+"file": "f54_time.py",
+"line": 107,
+"why": "sleep_end update passes end minutes as duration instead of difference"
+},
+{
+"file": "f58_http_writer.py",
+"line": 214,
+"why": "length >= chunk_len boundary; low confidence"
+},
+{
+"file": "f11_faulthandler.py",
+"line": 43,
+"why": "Original fd stashed only if enabled, but stderr fd stored; should be fine; low confidence"
+},
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM treated as dead process wrongly"
+},
+{
+"file": "f20_text.py",
+"line": 166,
+"why": "Truncation completed check compares to length incorrectly"
+},
+{
+"file": "f45_utils.py",
+"line": 28,
+"why": "UNQUOTE_RE built from QUOTE_MAP; low confidence"
+},
+{
+"file": "f28_nodeid.py",
+"line": 62,
+"why": "Str reconstruction drops nothing; low confidence"
+},
+{
+"file": "f35_sqlite.py",
+"line": 278,
+"why": "persisted computed from STORED; ok; low confidence"
+}
+],
+"list_price_usd": 1.338052,
+"output_tokens": 1184,
+"input_tokens": 331554,
+"ms": 24517
+}

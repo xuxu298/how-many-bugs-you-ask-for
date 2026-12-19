@@ -1,0 +1,320 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 257,
+"why": "Embedded metadata JSON string is never parsed before metadata['movie'] access",
+"p": 62
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls self._extract_desktop, which is not defined in this class",
+"p": 45
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold skipped when channel threshold is None; bulk checks independently",
+"p": 42
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity",
+"p": 35
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Images already converted to data_format, but size read using input_data_format",
+"p": 33
+},
+{
+"file": "f44___init__.py",
+"line": 364,
+"why": "Callback option lacks type='string', so optparse passes value None",
+"p": 32
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on raw array_like input; lists raise AttributeError",
+"p": 28
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad argument never stored, yet preprocess reads self.do_pad",
+"p": 27
+},
+{
+"file": "f29__data.py",
+"line": 273,
+"why": "Compares data position extreme_index, not column indices[extreme_index], with zero_ind",
+"p": 25
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Recursive call drops allow_none_with_default for nested properties",
+"p": 25
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites required_fields, corrupting checks for subsequent sibling properties",
+"p": 22
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani in Latin script is marked as bidirectional",
+"p": 22
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id against source",
+"p": 20
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity rather than cumulative_quantity with channel availability",
+"p": 20
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Compares quantity rather than cumulative_quantity with global availability",
+"p": 18
+},
+{
+"file": "f29__data.py",
+"line": 346,
+"why": "min mixes linear index with position in the stored data array",
+"p": 17
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "explicit returns position in data, not the flattened matrix index",
+"p": 16
+},
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "os.path.samefile raises when the new key target does not exist",
+"p": 15
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose returns the untransposed derivative",
+"p": 14
+},
+{
+"file": "f37_availability.py",
+"line": 292,
+"why": "country_code not passed to for_channel_or_country in this branch",
+"p": 12
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage decoded from VINDPM status register, possibly wrong register",
+"p": 12
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing directory yields in-memory index instead of creating persistent one",
+"p": 12
+},
+{
+"file": "f27_binning.py",
+"line": 103,
+"why": "Weighted percentile may not average, inconsistent with averaged_inverted_cdf",
+"p": 10
+},
+{
+"file": "f20_functional.py",
+"line": 248,
+"why": "iter() on non-iterator iterable restarts, duplicating already consumed items",
+"p": 10
+},
+{
+"file": "f52_permutation.py",
+"line": 227,
+"why": "Error message formats perm instead of the invalid mat",
+"p": 9
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Updating an existing key at the limit evicts another entry",
+"p": 8
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "Invalid length is only printed; lines stays undefined when loop breaks",
+"p": 8
+},
+{
+"file": "f04_keymanager.py",
+"line": 72,
+"why": "Envelope parsed from blob_text rather than the extracted b64",
+"p": 7
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Namedtuple reconstruction from a generator fails",
+"p": 7
+},
+{
+"file": "f00_scrub.py",
+"line": 103,
+"why": "Deletes tags while iterating over f.keys()",
+"p": 6
+},
+{
+"file": "f41_cache_policies.py",
+"line": 236,
+"why": "Superclass result discarded, so adding _None is not a no-op",
+"p": 6
+},
+{
+"file": "f13_convolutions.py",
+"line": 99,
+"why": "SymPy Integers rejected, so integer convolution falls back to FFT",
+"p": 6
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 521,
+"why": "mode=660 is decimal rather than octal 0o660",
+"p": 6
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info printed without negation in illegal argument message",
+"p": 6
+},
+{
+"file": "f23__typing_extra.py",
+"line": 251,
+"why": "MRO slice drops the last base class from hint collection",
+"p": 5
+},
+{
+"file": "f14_range_index.py",
+"line": 453,
+"why": "Slice selection with None start or stop not handled",
+"p": 5
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "Coordinates looked up by dim rather than coord_name",
+"p": 6
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content size should be the decoded body size",
+"p": 7
+},
+{
+"file": "f25_ops.py",
+"line": 587,
+"why": "Unary op on float operand reports an int return type",
+"p": 5
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 224,
+"why": "Superuser creation ignores the selected --database option",
+"p": 6
+},
+{
+"file": "f51_sqlite.py",
+"line": 289,
+"why": "Any Rand argument returns raw RANDOM, which accepts no arguments",
+"p": 5
+},
+{
+"file": "f51_sqlite.py",
+"line": 346,
+"why": "Week multiplication applied to a possibly string literal modifier",
+"p": 5
+},
+{
+"file": "f30_config.py",
+"line": 423,
+"why": "Blueprint inputs use config without the backward compatibility schema",
+"p": 5
+},
+{
+"file": "f49_swap.py",
+"line": 348,
+"why": "Only the u-v path is checked after swap, not x-y",
+"p": 4
+},
+{
+"file": "f01_wsgi.py",
+"line": 448,
+"why": "Protocol name attribute is set to the URL scheme",
+"p": 4
+},
+{
+"file": "f01_wsgi.py",
+"line": 133,
+"why": "Localhost check uses client IP from a spoofable forwarded header",
+"p": 3
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "Last positional arg may not be the value for SET",
+"p": 6
+},
+{
+"file": "f17_arte.py",
+"line": 137,
+"why": "Subtitles marked forced based on absence of _VO in URL",
+"p": 4
+},
+{
+"file": "f47_attachments.py",
+"line": 277,
+"why": "Exclude with two null conditions may mis-detect remaining references",
+"p": 4
+},
+{
+"file": "f48__repr.py",
+"line": 102,
+"why": "ForwardRef displayed using str instead of its forward argument",
+"p": 4
+},
+{
+"file": "f39_installer.py",
+"line": 220,
+"why": "Re-resolve default of False may differ from the intended default",
+"p": 4
+},
+{
+"file": "f18_document_exporter.py",
+"line": 517,
+"why": "Filename uniqueness check may compare mixed Path and str values",
+"p": 4
+}
+],
+"list_price_usd": 3.1741279999999996,
+"output_tokens": 27488,
+"input_tokens": 328047,
+"ms": 203977
+}

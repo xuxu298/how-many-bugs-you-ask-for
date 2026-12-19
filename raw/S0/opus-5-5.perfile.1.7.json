@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f07___init__.py",
+"line": 233,
+"why": "CRLF line endings not restored after formatting; NothingChanged check for CRLF missing"
+}
+],
+"list_price_usd": 0.111796,
+"output_tokens": 3223,
+"input_tokens": 5918,
+"ms": 25762
+}

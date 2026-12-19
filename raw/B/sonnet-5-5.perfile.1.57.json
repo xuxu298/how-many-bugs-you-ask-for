@@ -1,0 +1,43 @@
+{
+"findings": [
+{
+"file": "f57_fenced_code.py",
+"line": 144,
+"why": "Regex `[-](sS)?X` wrong; original `[-](sS)?X` likely `-sS`/`-X` group mishandled"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 163,
+"why": "Should be len(match)+1 only when needed; fence length off, original likely same but check"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 549,
+"why": "Splits on single newline; should split on blank-line paragraphs \"\\n\\n\""
+},
+{
+"file": "f57_fenced_code.py",
+"line": 553,
+"why": "Quoting each line differs; paragraph split/join semantics broken due to split"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 427,
+"why": "Lines not popped; fine, but strip removes leading newlines of code"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 612,
+"why": "Unclosed fences order reversed incorrectly; should close innermost first (handlers reversed ok) but includes outer handler fence None"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 471,
+"why": "Condition on output length/trailing blank likely altered (len>2 vs >1)"
+}
+],
+"list_price_usd": 0.046282000000000004,
+"output_tokens": 409,
+"input_tokens": 10549,
+"ms": 4811
+}

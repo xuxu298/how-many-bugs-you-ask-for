@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Deprecated __getattr__ is defined only under TYPE_CHECKING; condition should be negated."
+}
+],
+"list_price_usd": 0.023212,
+"output_tokens": 540,
+"input_tokens": 4454,
+"ms": 9573
+}

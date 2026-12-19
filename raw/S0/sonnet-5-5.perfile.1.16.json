@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM wrongly treated as dead process; original only tolerates ESRCH, so permission errors are swallowed."
+}
+],
+"list_price_usd": 0.054912,
+"output_tokens": 2270,
+"input_tokens": 8054,
+"ms": 12703
+}

@@ -1,0 +1,148 @@
+{
+"findings": [
+{
+"file": "f12_humanize.py",
+"line": 17,
+"why": "round_away_from_one imported/used; likely fine, but intword threshold logic questionable"
+},
+{
+"file": "f13_convolutions.py",
+"line": 372,
+"why": "Extra term added after loop for smask==0 double counts when mask>0 (should only apply once)"
+},
+{
+"file": "f17_arte.py",
+"line": 173,
+"why": "lang_pref bit order/conditions likely altered from original"
+},
+{
+"file": "f21_lsoda.py",
+"line": 199,
+"why": "h should be rwork[11] but order/yh indexing; dense output t reference suspicious"
+},
+{
+"file": "f27_binning.py",
+"line": 58,
+"why": "searchsorted of nan on sorted data fine; but n_distincts==1 check ignores empty data"
+},
+{
+"file": "f28__schema.py",
+"line": 275,
+"why": "Language check fine; fast flag for text omitted indexed param"
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Eviction should happen when len >= limit; ok, but limit==0 return skips setitem correctly"
+},
+{
+"file": "f40_savehar.py",
+"line": 139,
+"why": "connect_time should be computed in ms; timing ok but ssl_time should be excluded from connect"
+},
+{
+"file": "f06_utils.py",
+"line": 177,
+"why": "Born-digital should require len(text) >= threshold semantics; tagged check logic suspicious"
+},
+{
+"file": "f20_functional.py",
+"line": 153,
+"why": "padlist uses len(container) which fails for iterables"
+},
+{
+"file": "f20_functional.py",
+"line": 137,
+"why": "chunks yields extra item; fine, but regen __iter__ logic risky"
+},
+{
+"file": "f10___init__.py",
+"line": 119,
+"why": "ESP32 SPI max_frequency/default values suspicious"
+},
+{
+"file": "f14_range_index.py",
+"line": 454,
+"why": "new_stop should be min(pos[1], size) but uses pos computed by round; slice end off-by-one"
+},
+{
+"file": "f01_wsgi.py",
+"line": 251,
+"why": "Span status should be 'error' for >=400 only for server errors (>=500)"
+},
+{
+"file": "f03__signature.py",
+"line": 153,
+"why": "present_params iterated after islice consumed dict values view; comparison ok but name check"
+},
+{
+"file": "f04_keymanager.py",
+"line": 160,
+"why": "Line count formula (len+17)//18 correct; but paperkey idx formatting"
+},
+{
+"file": "f05_loaddata.py",
+"line": 396,
+"why": "rsplit(\".\", 2) should be maxsplit 2 appropriate; check compression parts"
+},
+{
+"file": "f49_swap.py",
+"line": 222,
+"why": "max_tries check occurs after swap attempt; n>=max_tries should be n>max_tries"
+},
+{
+"file": "f52_permutation.py",
+"line": 86,
+"why": "KroneckerDelta uses perm.apply(i) instead of inverse mapping"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "a.shape used before conversion; list input fails"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani marked bidi True; should be False"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 72,
+"why": "step should be pos >= middle returns 1.0; ok but sphere functions check"
+},
+{
+"file": "f24_transpose.py",
+"line": 55,
+"why": "Adjoint of transpose should be conjugate of arg; ok but _eval_conjugate should return arg.adjoint()"
+},
+{
+"file": "f29__data.py",
+"line": 63,
+"why": "Reciprocal multiply for itruediv loses precision for integer types"
+},
+{
+"file": "f38_client_proto.py",
+"line": 216,
+"why": "still_bound uses >= while elsewhere; boundary inconsistency"
+},
+{
+"file": "f47_attachments.py",
+"line": 43,
+"why": "select_for_update(no_key=False) should likely be no_key=True"
+},
+{
+"file": "f58_users.py",
+"line": 52,
+"why": "Appending role or r.name logic fine; password hash applied"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "available_quantity reported as 0 instead of computed available_quantity"
+}
+],
+"list_price_usd": 1.325774,
+"output_tokens": 1383,
+"input_tokens": 327987,
+"ms": 16916
+}

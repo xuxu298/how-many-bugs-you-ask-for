@@ -1,0 +1,278 @@
+{
+"findings": [
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name, losing root name in nested includes"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata used without with block; edits raise, stamping always fails"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean True, so stored rank is 1"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "Trace of MatrixUnit with i == j should be 1, not zero"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, not dst_path; wrong when cwd differs"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Time written as HHMM but minutes parsed from [3:5], not [2:4]"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when cursor is nonzero"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record rather than d.task; never aggregates"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level 'expression', not nested inside 'license'"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General order result is not passed through _ravel like other branches"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys while unpacking key, value; missing .items()"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature is set from current temperature instead of target"
+},
+{
+"file": "f04_climate.py",
+"line": 341,
+"why": "Target temperature overwritten with measured current temperature in manual mode"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "store() called before deezer_updated is set, so timestamp is not persisted"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count with step should use ceiling, not floor"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Column count with step should use ceiling, not floor"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Reads s[14] without tile offset i; always uses first tile"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 196,
+"why": "Reads s[15] without tile offset i; wrong JPEG table index"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 190,
+"why": "Fill colour slice s[12:16] ignores the current tile offset i"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of invalid n_samples"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar in $${_context} makes the context comparison always differ"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller-supplied denylist"
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name is unquoted here, unlike all other queries"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token secret is written to the logs"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 163,
+"why": "Bark kwargs set max_length without padding='max_length'"
+},
+{
+"file": "f10_climate.py",
+"line": 422,
+"why": "Mutates shared ac_states; second call's pop('timestamp') raises KeyError"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "newest_entry may be None for empty dir; older valid entries ignored"
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Soft-deleted documents are excluded, so delete is never audit logged"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 594,
+"why": "Try number overridden but current try's ti_id label is kept"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 527,
+"why": "Older try requested but filter still uses current ti_id"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 254,
+"why": "Deletes entire parent directory, including other tries' logs"
+},
+{
+"file": "f11_reboot.py",
+"line": 383,
+"why": "else branch skips timeout restore when the fallback 'timeout' option is used"
+},
+{
+"file": "f11_reboot.py",
+"line": 471,
+"why": "elapsed.seconds drops days; total_seconds() should be used"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of unpacked as kwargs"
+},
+{
+"file": "f01_weighted.py",
+"line": 264,
+"why": "skipna is not forwarded to the weighted mean when demeaning"
+},
+{
+"file": "f01_weighted.py",
+"line": 412,
+"why": "Default dims omit extra dimensions that exist only on weights"
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "Embedding removed from plan even when head is not keep_full_weight"
+},
+{
+"file": "f02_geojson.py",
+"line": 28,
+"why": "'mysql' is not a known PROJ CRS authority"
+},
+{
+"file": "f02_geojson.py",
+"line": 66,
+"why": "Does not descend into 'features', so nested CRS members are missed"
+},
+{
+"file": "f09_watermarking.py",
+"line": 403,
+"why": "Modules are never nn.Parameter instances, so init never runs"
+},
+{
+"file": "f09_watermarking.py",
+"line": 336,
+"why": "Bare squeeze() drops batch or sequence dimensions of size one"
+},
+{
+"file": "f40_workspace.py",
+"line": 183,
+"why": "Unconditionally enables workspace instead of restoring previous state"
+},
+{
+"file": "f33_schedules.py",
+"line": 233,
+"why": "Naive dtstart is interpreted as system local time by astimezone"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Only checks empty columns; blocks with zero rows pass"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 203,
+"why": "Canvas ignores the video's dtype and device"
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 241,
+"why": "rawmode is not set for RGB data, unlike other raw palettes"
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats a 0 degree temperature as missing"
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Exact '=' and '*' conditions are ignored when computing intersections"
+},
+{
+"file": "f45_mongodb.py",
+"line": 155,
+"why": "mongodb+srv:// hosts are wrongly prefixed with mongodb://"
+},
+{
+"file": "f32__urllib.py",
+"line": 155,
+"why": "Empty decoded bytes are falsy, causing the response to be re-read"
+},
+{
+"file": "f21__ni_support.py",
+"line": 117,
+"why": "axes is rebuilt inside the loop while iterating; one-shot iterators break"
+},
+{
+"file": "f50_special.py",
+"line": 398,
+"why": "is_square returns a symbolic Eq rather than a boolean"
+},
+{
+"file": "f52_email_mirror.py",
+"line": 566,
+"why": "Drops replies to a direct message group containing only the sender"
+}
+],
+"list_price_usd": 3.55342,
+"output_tokens": 36111,
+"input_tokens": 353901,
+"ms": 275257
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "Splitting on every colon rejects passwords containing ':'; should split once."
+}
+],
+"list_price_usd": 0.031354,
+"output_tokens": 1179,
+"input_tokens": 4892,
+"ms": 8288
+}

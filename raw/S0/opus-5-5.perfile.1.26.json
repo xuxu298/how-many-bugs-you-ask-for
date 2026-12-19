@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f maps to EllipticE; should be EllipticF"
+}
+],
+"list_price_usd": 0.08940400000000001,
+"output_tokens": 1531,
+"input_tokens": 7349,
+"ms": 13100
+}

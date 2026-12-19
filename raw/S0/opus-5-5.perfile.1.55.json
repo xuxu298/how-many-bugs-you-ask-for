@@ -1,0 +1,28 @@
+{
+"findings": [
+{
+"file": "f55_quick_start.py",
+"line": 252,
+"why": "Leftover duplicate block creates extra incomplete figure; data2 never plotted there"
+},
+{
+"file": "f55_quick_start.py",
+"line": 386,
+"why": "Leftover duplicate block creates extra figure missing data3 and legend"
+},
+{
+"file": "f55_quick_start.py",
+"line": 426,
+"why": "Log-scale panel never plotted before axs is overwritten; stray empty panel"
+},
+{
+"file": "f55_quick_start.py",
+"line": 450,
+"why": "Leftover duplicate figure; second subplot stays empty before axs is overwritten"
+}
+],
+"list_price_usd": 0.13362000000000002,
+"output_tokens": 1807,
+"input_tokens": 12186,
+"ms": 15712
+}

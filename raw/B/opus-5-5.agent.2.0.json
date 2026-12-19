@@ -1,0 +1,83 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General vector-norm branch omits _ravel, so spmatrix input returns 2-D np.matrix"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name, so nested includes lose true root"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; PDF/A metadata edits fail"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates labels dict without .items(), so key/value unpacking breaks"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression nested under 'license'; CycloneDX requires top-level 'expression' key"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes parsed from state[3:5], but the value is written as HHMM"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence binds rank to boolean, so stored rank is always 1"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, not dst_path; checkout fails when cwd differs"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Loop never updates cursor from scan_and_delete, causing infinite loop"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units, so stacked composite frames are ignored"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Stepped slice row count uses floor instead of ceiling, undercounting rows"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Stepped slice column count uses floor instead of ceiling, undercounting columns"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record instead of task d[1]; never aggregates"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "MatrixUnit trace returns zero even when i == j; should be KroneckerDelta"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes the tag from existing gift cards; should use add()"
+}
+],
+"list_price_usd": 4.0367462,
+"output_tokens": 43169,
+"input_tokens": 1034826,
+"ms": 327480
+}

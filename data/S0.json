@@ -1,0 +1,977 @@
+{
+ "set": "S0",
+ "files": [
+  {
+   "name": "f00_utils.py",
+   "repo": "pallets/werkzeug",
+   "path": "src/werkzeug/sansio/utils.py",
+   "commit": "e734a078b1bd1b6ef298d837c04e231daff594db",
+   "numbered_sha256": "3c70f890894ffd24bfd60d51af6ce4b76178c26e770d2d0b9bb1f0c31a4b6c80"
+  },
+  {
+   "name": "f01_couchdb.py",
+   "repo": "celery/celery",
+   "path": "celery/backends/couchdb.py",
+   "commit": "a2a3b8d52da6b0b4b678e5a6bb08f3da12e9c9b4",
+   "numbered_sha256": "3cd763862542d8a38da08de38144a19b607cbe04b87cedf5e8704ed0313ec4ff"
+  },
+  {
+   "name": "f02_nested_min_max.py",
+   "repo": "pylint-dev/pylint",
+   "path": "pylint/checkers/nested_min_max.py",
+   "commit": "ea1e1b518a3669106b41acbbd19ce60ff7751a7a",
+   "numbered_sha256": "271b0f017fcc1c25e28a2d9ab50e92d9722a4565cb36372981373ff09e09a4d7"
+  },
+  {
+   "name": "f03___init__.py",
+   "repo": "pytest-dev/pytest",
+   "path": "src/_pytest/mark/__init__.py",
+   "commit": "fe186ac0bcdfac43cf4ab78c2d28070894468233",
+   "numbered_sha256": "5c08b3c49af3a7fa3a76879bb1e726fd150154eff474dde9216a73fb82d9105a"
+  },
+  {
+   "name": "f04_code_style.py",
+   "repo": "pylint-dev/pylint",
+   "path": "pylint/extensions/code_style.py",
+   "commit": "9d087a0c5cf2bf220aa58f06946618449763a718",
+   "numbered_sha256": "791243882991aadf2c2f1561740df77b21fa3b7105fefae6baa34b3b6a9eec86"
+  },
+  {
+   "name": "f05_TgaImagePlugin.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/TgaImagePlugin.py",
+   "commit": "e99d2c0a8dc8f570e9529578339d5d59d780b1a4",
+   "numbered_sha256": "11eff2b9a86cd509e3529f3ee93f71ad5f1cdccf1fc87cce53b545452dbe97ab"
+  },
+  {
+   "name": "f06_mbsubmit.py",
+   "repo": "beetbox/beets",
+   "path": "beetsplug/mbsubmit.py",
+   "commit": "1a56ed566cf92c8072f768a27f5043cc8ecba896",
+   "numbered_sha256": "4cebc3f335af25b2df0f40a898b28b19529973d597754c1fee6f3ab6636b8471"
+  },
+  {
+   "name": "f07___init__.py",
+   "repo": "psf/black",
+   "path": "src/blackd/__init__.py",
+   "commit": "7b979bc7abc36ca31d9e81284740165bc15ed9a0",
+   "numbered_sha256": "88f2d47af109264c4d9c7dff20f4d7c3eb3101dc986abb9be8d68013148c99cf"
+  },
+  {
+   "name": "f08_widgets.py",
+   "repo": "django/django",
+   "path": "django/contrib/gis/forms/widgets.py",
+   "commit": "5d95d9236fa4ededfb1931c60a65432385ece85f",
+   "numbered_sha256": "032914c244391d5480d94bfc8f5d276232dad455c92aa215a1be09a3f4d688c5"
+  },
+  {
+   "name": "f09_printing.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/interactive/printing.py",
+   "commit": "edca6097619b75390735d7200bdfca4bb8bcdaa3",
+   "numbered_sha256": "05ff6354568ad57617d2bc6531ed2c7261698d2c92168bed4e669e46dec3882e"
+  },
+  {
+   "name": "f10_redirect.py",
+   "repo": "scrapy/scrapy",
+   "path": "scrapy/downloadermiddlewares/redirect.py",
+   "commit": "e7672cfb2adb670069b16b7b4e0227ff1442f483",
+   "numbered_sha256": "2e54941a6751de466467a451ab0d96370790f097ccd55fb50415165dccf51484"
+  },
+  {
+   "name": "f11_faulthandler.py",
+   "repo": "pytest-dev/pytest",
+   "path": "src/_pytest/faulthandler.py",
+   "commit": "f5240bef4d8b31232d570fb80ea4f7c50b087d1b",
+   "numbered_sha256": "21757796233d317866957e5f2e659f80f161e5d5998d8c7cb54d8870f19f55df"
+  },
+  {
+   "name": "f12_exceptions.py",
+   "repo": "pylint-dev/pylint",
+   "path": "pylint/checkers/exceptions.py",
+   "commit": "ae3ee5354062ca35c0d243f673a2bf3ee2e4f376",
+   "numbered_sha256": "8561cc82228a06429f1f96a126aa57f84275b23b16d75034b7e52cd9dfc72971"
+  },
+  {
+   "name": "f13_generate-sbom.py",
+   "repo": "python-pillow/Pillow",
+   "path": ".github/generate-sbom.py",
+   "commit": "b3008e0ea14c467ae945d257078266b7b9c5697a",
+   "numbered_sha256": "ccc266169f14261bc7faa810b3cb5683b100815306cea474eab690074760df14"
+  },
+  {
+   "name": "f14_ImageEnhance.py",
+   "repo": "python-pillow/Pillow",
+   "path": "src/PIL/ImageEnhance.py",
+   "commit": "889c51b891d9c0465fe824ef03bc1ff8e895dbee",
+   "numbered_sha256": "46a21617f7b84549ebd59b7a6d0f51bf11a8d1aa863f99706c03c31182fa2154"
+  },
+  {
+   "name": "f15_media_player.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/hegel/media_player.py",
+   "commit": "ef9a5dd9cfe7aaab70fa990c8f862dc83f8df3bc",
+   "numbered_sha256": "d12c30a66c0fcec33372ec205b4f6dbebddaa0901472f7e35756058913652e45"
+  },
+  {
+   "name": "f16_multi.py",
+   "repo": "celery/celery",
+   "path": "celery/apps/multi.py",
+   "commit": "c1fd34ebc7e717b33abbfdf0fc1b6794fdbf1a0d",
+   "numbered_sha256": "43f2bacef5afa54ad4682e95fabd5f965c1fa3ae723e283fcb14b571607f8649"
+  },
+  {
+   "name": "f17_proxyauth.py",
+   "repo": "mitmproxy/mitmproxy",
+   "path": "mitmproxy/addons/proxyauth.py",
+   "commit": "2e8915671df9ea7ce851bd5125a272b49924ac20",
+   "numbered_sha256": "2450991503a076812ac22d1e9d0b0a9d6fd4b7dfde55051bf686cc1b70e580c4"
+  },
+  {
+   "name": "f18_doris.py",
+   "repo": "tobymao/sqlglot",
+   "path": "sqlglot/parsers/doris.py",
+   "commit": "438adbf2dc362e8e0ede98b781add47725ad5aad",
+   "numbered_sha256": "61bec4b212dc737ff756f7ddd31740abf53a87acf2e5a39c0d01487345e82d73"
+  },
+  {
+   "name": "f19_tile.py",
+   "repo": "pandas-dev/pandas",
+   "path": "pandas/core/reshape/tile.py",
+   "commit": "664e52c16cc8906471128b75ef757df88f870507",
+   "numbered_sha256": "f79c0659ae4cf369f6f29d022fe4fd14c3cbe3ebe4ea3d76c474439d8b2928af"
+  },
+  {
+   "name": "f20_text.py",
+   "repo": "django/django",
+   "path": "django/utils/text.py",
+   "commit": "a3934abd4c0d43430efec34d6ae933794df2c2f5",
+   "numbered_sha256": "d362f246d70df4cca873faddd89e8b682b4f099ec760b69e0ac32e7369c4e18d"
+  },
+  {
+   "name": "f21_diadefslib.py",
+   "repo": "pylint-dev/pylint",
+   "path": "pylint/pyreverse/diadefslib.py",
+   "commit": "f1e511a21a29e3d8023e3fc1d30efa3056099088",
+   "numbered_sha256": "cb134db02e6bf3445aeabf4c0909de710a88cfa54a01a8d42a1c651ccbf61968"
+  },
+  {
+   "name": "f22_chordal.py",
+   "repo": "networkx/networkx",
+   "path": "networkx/algorithms/chordal.py",
+   "commit": "7bae4cac876598a7f4a2b624f7948fea12ee785e",
+   "numbered_sha256": "fe143193ff2d05c385560a8e55d58aa890186d59d89faece9dc5650f7a54f9e6"
+  },
+  {
+   "name": "f23_base.py",
+   "repo": "django/django",
+   "path": "django/db/backends/sqlite3/base.py",
+   "commit": "b8c210089282f3656b4b833cdefa77be4ec45e5b",
+   "numbered_sha256": "790081fb45b7a5162f74ee7de8d63b9ef379aa7bd81caab6538127b40470347d"
+  },
+  {
+   "name": "f24_conv.py",
+   "repo": "psf/black",
+   "path": "src/blib2to3/pgen2/conv.py",
+   "commit": "9f9c675f27fa96f2a901fb0cb8ac3b5d8d579c79",
+   "numbered_sha256": "9d2aff735a3fef623418bec601125ad29518502df8dc1153d8e27484085ee08c"
+  },
+  {
+   "name": "f25_pytree.py",
+   "repo": "psf/black",
+   "path": "src/blib2to3/pytree.py",
+   "commit": "b10cbe43b8169e688ab86989ddcc8ad2a53ff2cd",
+   "numbered_sha256": "4faa21f4c276efc8ab4a030b152bfe3363d8d8466b31bad45f61f8bdc3e80cce"
+  },
+  {
+   "name": "f26_mathematica.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/printing/mathematica.py",
+   "commit": "bfb177ed523cfac92135da1c52997e1313d04fde",
+   "numbered_sha256": "5037555fe95d37cf0ae5645a34d4048ffc44aea72c96ded7a3b598c49a01e203"
+  },
+  {
+   "name": "f27_switch.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/fritz/switch.py",
+   "commit": "35a4b6c54b781c87716cf281153749da612334f2",
+   "numbered_sha256": "4d9f0695557b4cf0da2734d57a70c46120d96b4d1db8de6ae98513e285201947"
+  },
+  {
+   "name": "f28_nodeid.py",
+   "repo": "pytest-dev/pytest",
+   "path": "src/_pytest/nodeid.py",
+   "commit": "fc9a7ef678f64d17f1c03b619f3842ea1d127e74",
+   "numbered_sha256": "2b180c3ec3b47669d01a34d566ecfb34c10b96bcba0ee63614c4869a6fbd455a"
+  },
+  {
+   "name": "f29_matpow.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/matrices/expressions/matpow.py",
+   "commit": "9c154ed11993ce606e631c2f881ad0875cec3b03",
+   "numbered_sha256": "541ff3dc2b0eebcb181589454dd7245964a4112def92fd44f1747a61faff0c08"
+  },
+  {
+   "name": "f30_resolver.py",
+   "repo": "tobymao/sqlglot",
+   "path": "sqlglot/optimizer/resolver.py",
+   "commit": "a20a4d9e5eb3e5cf33d69148d40c25737b32d437",
+   "numbered_sha256": "22a9868369b1186db8ca39d5afd030b5e7aecfb07ad08bea38b870594fa4d401"
+  },
+  {
+   "name": "f31_info.py",
+   "repo": "beetbox/beets",
+   "path": "beetsplug/info.py",
+   "commit": "ee6e08a7c85f7c5ae16ad8b5d5953a04bf633952",
+   "numbered_sha256": "d3478a52cb116fbe805c2b7a933db3b71e0fe7f4e394273e9d719de8cda8afee"
+  },
+  {
+   "name": "f32_titlecase.py",
+   "repo": "beetbox/beets",
+   "path": "beetsplug/titlecase.py",
+   "commit": "96b2b9d71b9f6a8f8a628396325b6fd839dfa036",
+   "numbered_sha256": "056f551d5af8c511212bd27d092354f7a0c881bc85136f1b092ad921a1810c70"
+  },
+  {
+   "name": "f33_request.py",
+   "repo": "scrapy/scrapy",
+   "path": "scrapy/utils/request.py",
+   "commit": "e49bc32d0ed875f4958bbe28210d5319e9f2c9ae",
+   "numbered_sha256": "48d6322b92dabb43a557335ba7e58d75cf20519b8b4042be35a139ae829b4b6e"
+  },
+  {
+   "name": "f34_worker.py",
+   "repo": "celery/celery",
+   "path": "celery/bin/worker.py",
+   "commit": "a651e086b7db3b196ef592e1f7dbb5418ec910b3",
+   "numbered_sha256": "50efa7df0d3f6cee2b908a87e300d6b5701bd75557dcf4c8bb715babe169e592"
+  },
+  {
+   "name": "f35_sqlite.py",
+   "repo": "tobymao/sqlglot",
+   "path": "sqlglot/parsers/sqlite.py",
+   "commit": "90659e63fc8f3c4626f41b162961210b9d619fe4",
+   "numbered_sha256": "404ef8081a989c3e789ecdb6ebb3c827f3c055edacabe81cad69dfb434a62bb1"
+  },
+  {
+   "name": "f36_structuralholes.py",
+   "repo": "networkx/networkx",
+   "path": "networkx/algorithms/structuralholes.py",
+   "commit": "4a72b69adcf22da900710cd39cf6212b9420db12",
+   "numbered_sha256": "edb180b6ebca707add9072cf072b86b51da502cb452e676da1f0b36f0a1b2101"
+  },
+  {
+   "name": "f37_cosmosdbsql.py",
+   "repo": "celery/celery",
+   "path": "celery/backends/cosmosdbsql.py",
+   "commit": "5e2dca76c41dc42c3a47314bdf393904f0861c65",
+   "numbered_sha256": "9f01a5b2ff2640f41e6d87e1bbe9914be675fa39285e37c0e39f239c7565fba9"
+  },
+  {
+   "name": "f38_robotstxt.py",
+   "repo": "scrapy/scrapy",
+   "path": "scrapy/downloadermiddlewares/robotstxt.py",
+   "commit": "4001c07fea040cbbaaac505412698ee91c7a1034",
+   "numbered_sha256": "3eed2b13109ec1c92d5260a6dfc65e485c533473950f4d857feab03d66e36af8"
+  },
+  {
+   "name": "f39_functemplate.py",
+   "repo": "beetbox/beets",
+   "path": "beets/util/functemplate.py",
+   "commit": "9a9603e08538b9cf976d650733cbe05b8ca5b314",
+   "numbered_sha256": "c4b015e8eae963ff65a690b7a4d6d90189d816ec67af6ccf6e1b49b128176174"
+  },
+  {
+   "name": "f40_refine.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/assumptions/refine.py",
+   "commit": "4b806232e239d308349711cdab286716c6bac7d8",
+   "numbered_sha256": "5d06161ea1338f6dcfd76b167abb2247e0fd126203db6f11740cd096b9400f67"
+  },
+  {
+   "name": "f41_unnest_subqueries.py",
+   "repo": "tobymao/sqlglot",
+   "path": "sqlglot/optimizer/unnest_subqueries.py",
+   "commit": "197f2fa6be1189c4ea40895283d3abde2e1ca051",
+   "numbered_sha256": "c50e131d05445d9b7eb214d1c4342e1de1d3224f40d28fae7a889051e1ad12c9"
+  },
+  {
+   "name": "f42___init__.py",
+   "repo": "celery/celery",
+   "path": "celery/backends/database/__init__.py",
+   "commit": "c45016323d44867d291e3e7e94d4036ea0a37ac1",
+   "numbered_sha256": "e9dbc46b3d09c633900b5319208a10e7df9f22b1f7bb7274a56e08c92609ea73"
+  },
+  {
+   "name": "f43_capacityscaling.py",
+   "repo": "networkx/networkx",
+   "path": "networkx/algorithms/flow/capacityscaling.py",
+   "commit": "e59d71890e745effb3724dc4b5620b23f92e0ee3",
+   "numbered_sha256": "8486c7f447f51faead220e3eeb366ea3c4ccbf5d5ce6b42afec19160b9b18aed"
+  },
+  {
+   "name": "f44_random_sequence.py",
+   "repo": "networkx/networkx",
+   "path": "networkx/utils/random_sequence.py",
+   "commit": "c70ef2a552438ab2b6af2749cb42f4897f459fe9",
+   "numbered_sha256": "1972f720a7e1a8d05e8d40fdb48cfdb044af26c49a80da2b394e99ed4eef11c1"
+  },
+  {
+   "name": "f45_utils.py",
+   "repo": "django/django",
+   "path": "django/contrib/admin/utils.py",
+   "commit": "c0b7e5e4e4546e8ddc58262f1945938bb9d9ac2d",
+   "numbered_sha256": "d684a72383682d7d364864b0dcd5d5a0ab132f0932c39661c3bb00450f29ddda"
+  },
+  {
+   "name": "f46___init__.py",
+   "repo": "scrapy/scrapy",
+   "path": "scrapy/core/downloader/__init__.py",
+   "commit": "2c9804b93a90930403e8278c716e72d97033e4b0",
+   "numbered_sha256": "825e5c299c0fb12f4d5fdc0ad9cf1321f6f6072b5fcb1f85b5fc543a1ceced9e"
+  },
+  {
+   "name": "f47_boundfield.py",
+   "repo": "django/django",
+   "path": "django/forms/boundfield.py",
+   "commit": "c61620099cfa1874c12771a4637e405f59c287a8",
+   "numbered_sha256": "8bc31261d5d2f8a8fcc6c8a4ff6fe93cca8672d1369486e48f545b453d50ae7f"
+  },
+  {
+   "name": "f48_hadamard.py",
+   "repo": "sympy/sympy",
+   "path": "sympy/matrices/expressions/hadamard.py",
+   "commit": "7e706a60052b09496f2f91e5a9c6fc04a2ebee7e",
+   "numbered_sha256": "06e30ab1aeae0e38b6e6bfdb9b9ac87a5a801088c16782f75a3aff1a284ca484"
+  },
+  {
+   "name": "f49_strings.py",
+   "repo": "psf/black",
+   "path": "src/black/strings.py",
+   "commit": "7cda83abf1fd93cbfc039a083819f7476f826d42",
+   "numbered_sha256": "b2382032e91acc7af8ed3cf3975a9801d5e87779613fe93056b2e2cc6b63a37f"
+  },
+  {
+   "name": "f50_playlist.py",
+   "repo": "beetbox/beets",
+   "path": "beetsplug/playlist.py",
+   "commit": "769492bb0c7db8af95109d3e515e3f14918829fa",
+   "numbered_sha256": "b6c12333310d71bff89d5908a1cc1994a3cdce5fb72f73535e86e778877895c7"
+  },
+  {
+   "name": "f51_parse.py",
+   "repo": "python/mypy",
+   "path": "mypy/parse.py",
+   "commit": "1ca7337fefd5d3b427bbecc093d6e4b34bf2501e",
+   "numbered_sha256": "e539b326a60143fcc7147ef6f6b26fe66b873d4e23c137329cba7e975950ab8c"
+  },
+  {
+   "name": "f52_clientplayback.py",
+   "repo": "mitmproxy/mitmproxy",
+   "path": "mitmproxy/addons/clientplayback.py",
+   "commit": "f7701d5f6b69e103bcc4995a641447ae70574e99",
+   "numbered_sha256": "384d2f00d65c8435a7bf69aea6bf8c584d06675cfd03dc60f4db9a3c67e79269"
+  },
+  {
+   "name": "f53_hits_alg.py",
+   "repo": "networkx/networkx",
+   "path": "networkx/algorithms/link_analysis/hits_alg.py",
+   "commit": "675034adb14a790336121e4e0f9d8097b880ec41",
+   "numbered_sha256": "dbe66a11b61be96e4e690f43aef9543656306a068d9bc9d7af0b31f62b81817e"
+  },
+  {
+   "name": "f54_time.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/starlink/time.py",
+   "commit": "312095748d0b43b28bba33383bb4091adfc8e438",
+   "numbered_sha256": "4eb31dc44e67e4504aa2c79f04be182816aa92a4182ad7f7f0f967924deb58bd"
+  },
+  {
+   "name": "f55_quick_start.py",
+   "repo": "matplotlib/matplotlib",
+   "path": "galleries/users_explain/quick_start.py",
+   "commit": "0c40cc5f554fcaa1d993dd29a25af5e207cb297d",
+   "numbered_sha256": "151f2a615d1f527718117fe270d19fcd2ac2514eb275ca8dd29bb93785451f61"
+  },
+  {
+   "name": "f56_entity.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/cover/entity.py",
+   "commit": "61e6a866bc818ac6cc406e42a1f0e2cc0a66018d",
+   "numbered_sha256": "0ac6991b3ce9194241391193f773c9da62876f254f03403c1b7c96ab203dbb22"
+  },
+  {
+   "name": "f57_entity.py",
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components/open_router/entity.py",
+   "commit": "596205f715399c79f0f8be14eaee496c34615a1d",
+   "numbered_sha256": "fca5d6522dd8d8d54488edf7a41f4aa7ef180b506aab670a3a3274541bac77ec"
+  },
+  {
+   "name": "f58_http_writer.py",
+   "repo": "aio-libs/aiohttp",
+   "path": "aiohttp/http_writer.py",
+   "commit": "dea24897ae5d92034595e386129d1b0de903f994",
+   "numbered_sha256": "6fa695e66b0c942038a398a42416f4d70f52c2f9ca65b05a75c1570b6d13ee43"
+  },
+  {
+   "name": "f59_files.py",
+   "repo": "psf/black",
+   "path": "src/black/files.py",
+   "commit": "a374625b351b789de1c691d29d562949d0856db6",
+   "numbered_sha256": "fde7f3ed4d27dee47328aa86c951e16319a8e7f6094f9c13bf6a0be880fc72db"
+  }
+ ],
+ "bugs": [
+  {
+   "file": "f00_utils.py",
+   "lines": [
+    236
+   ],
+   "fix_commit": "92229dc4167511fd75055002acc49bd7e297ce81",
+   "date": "2026-10-15"
+  },
+  {
+   "file": "f01_couchdb.py",
+   "lines": [
+    1,
+    60
+   ],
+   "fix_commit": "1803162ab9d3dafe6e90ea1b424f0a56202fcab2",
+   "date": "2026-12-13"
+  },
+  {
+   "file": "f02_nested_min_max.py",
+   "lines": [
+    93,
+    103,
+    113
+   ],
+   "fix_commit": "39c08fbfa5d451bf410a78ec2bdced43b09cd18d",
+   "date": "2026-10-07"
+  },
+  {
+   "file": "f03___init__.py",
+   "lines": [
+    220
+   ],
+   "fix_commit": "a0825b5013ff12cf4ef5e36a6c085c384b26915b",
+   "date": "2026-12-14"
+  },
+  {
+   "file": "f04_code_style.py",
+   "lines": [
+    285,
+    286,
+    287,
+    288,
+    289
+   ],
+   "fix_commit": "d66e0c411af7a3dfc3380e634ff51241f533ef5a",
+   "date": "2026-12-15"
+  },
+  {
+   "file": "f05_TgaImagePlugin.py",
+   "lines": [
+    158
+   ],
+   "fix_commit": "bc6d0f8580db19a48486f7b984b56a196bb13685",
+   "date": "2026-12-05"
+  },
+  {
+   "file": "f06_mbsubmit.py",
+   "lines": [
+    58
+   ],
+   "fix_commit": "578a24468be47db01f3152e62305fa3b5d32a650",
+   "date": "2026-10-07"
+  },
+  {
+   "file": "f07___init__.py",
+   "lines": [
+    183,
+    184,
+    185
+   ],
+   "fix_commit": "45749bf76d48f25540eb3bb92b25f59bc43733de",
+   "date": "2026-11-24"
+  },
+  {
+   "file": "f08_widgets.py",
+   "lines": [
+    8,
+    43
+   ],
+   "fix_commit": "af4319f7217e33ad5db747226765f09b49ec07ba",
+   "date": "2026-11-03"
+  },
+  {
+   "file": "f09_printing.py",
+   "lines": [
+    9,
+    155,
+    225
+   ],
+   "fix_commit": "06fdc356176f6ae82c865a365701f64c5ee67aa9",
+   "date": "2026-10-03"
+  },
+  {
+   "file": "f10_redirect.py",
+   "lines": [
+    5,
+    222,
+    223,
+    224,
+    230
+   ],
+   "fix_commit": "0778a7411daccef99485d10791da2db9e99dccc9",
+   "date": "2026-10-09"
+  },
+  {
+   "file": "f11_faulthandler.py",
+   "lines": [
+    27
+   ],
+   "fix_commit": "2ab97ff6ef879618e6254b48a1e7ce6eda600bb6",
+   "date": "2026-10-05"
+  },
+  {
+   "file": "f12_exceptions.py",
+   "lines": [
+    15,
+    368
+   ],
+   "fix_commit": "47e67578bef317ff0feb0211ba84ba3ba958645f",
+   "date": "2026-09-14"
+  },
+  {
+   "file": "f13_generate-sbom.py",
+   "lines": [
+    395,
+    397,
+    398,
+    404
+   ],
+   "fix_commit": "52244a4ae606e5b6f188a6273434a20a83b5b95b",
+   "date": "2026-11-23"
+  },
+  {
+   "file": "f14_ImageEnhance.py",
+   "lines": [
+    103
+   ],
+   "fix_commit": "3f52d540e9fac1165e4a7d684c38eeb0ae870e89",
+   "date": "2026-12-08"
+  },
+  {
+   "file": "f15_media_player.py",
+   "lines": [
+    188,
+    204,
+    206
+   ],
+   "fix_commit": "971d75682c6e36620aae476a79bc0e88e5626cea",
+   "date": "2026-10-27"
+  },
+  {
+   "file": "f16_multi.py",
+   "lines": [
+    316
+   ],
+   "fix_commit": "535308894040fe861a4151edceff5afdd3284d25",
+   "date": "2026-09-16"
+  },
+  {
+   "file": "f17_proxyauth.py",
+   "lines": [
+    172
+   ],
+   "fix_commit": "3368a0a06ae6195aad817a1ece1aaeb6fe0353a1",
+   "date": "2026-10-03"
+  },
+  {
+   "file": "f18_doris.py",
+   "lines": [
+    48
+   ],
+   "fix_commit": "c5e479d7e33f0666dd74b9010a6744d7aca568ec",
+   "date": "2026-11-25"
+  },
+  {
+   "file": "f19_tile.py",
+   "lines": [
+    374,
+    382,
+    383
+   ],
+   "fix_commit": "d6655bc07429d34914ff94a534a2172737cdf115",
+   "date": "2026-09-16"
+  },
+  {
+   "file": "f20_text.py",
+   "lines": [
+    169
+   ],
+   "fix_commit": "454f44fc8f52d0b925a7661b9809061f257eeac9",
+   "date": "2026-12-02"
+  },
+  {
+   "file": "f21_diadefslib.py",
+   "lines": [
+    249,
+    250,
+    259
+   ],
+   "fix_commit": "b99a594da39806f0af75981958d2521274e699f8",
+   "date": "2026-09-03"
+  },
+  {
+   "file": "f22_chordal.py",
+   "lines": [
+    238
+   ],
+   "fix_commit": "2fbfa1447c2780e80d357df01e5c940186356a05",
+   "date": "2026-12-01"
+  },
+  {
+   "file": "f23_base.py",
+   "lines": [
+    206,
+    208
+   ],
+   "fix_commit": "53155300b4967a7adff142b73b32add8ade44563",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "f24_conv.py",
+   "lines": [
+    64,
+    71,
+    114
+   ],
+   "fix_commit": "601c629e1107afe11c984e89ac0209307e3d4739",
+   "date": "2026-09-24"
+  },
+  {
+   "file": "f25_pytree.py",
+   "lines": [
+    95
+   ],
+   "fix_commit": "8f4a058eeb2c664ef1cc2847d3882fc4a82fe3fa",
+   "date": "2026-11-15"
+  },
+  {
+   "file": "f26_mathematica.py",
+   "lines": [
+    92,
+    117,
+    118,
+    338
+   ],
+   "fix_commit": "20e9f8390af80c3c411220a0f326aa4888744d59",
+   "date": "2026-10-26"
+  },
+  {
+   "file": "f27_switch.py",
+   "lines": [
+    516
+   ],
+   "fix_commit": "2dda7b08825fe5a04391f2b688bd86069631b7ed",
+   "date": "2026-11-22"
+  },
+  {
+   "file": "f28_nodeid.py",
+   "lines": [
+    60,
+    61
+   ],
+   "fix_commit": "50234b4e670064c42a4c29cb6258115a2079ba4c",
+   "date": "2026-11-15"
+  },
+  {
+   "file": "f29_matpow.py",
+   "lines": [
+    95,
+    99
+   ],
+   "fix_commit": "34d402c29b86e266256f3d26de77b7ff2239993d",
+   "date": "2026-11-07"
+  },
+  {
+   "file": "f30_resolver.py",
+   "lines": [
+    364
+   ],
+   "fix_commit": "9943dc465a01192412e595367f41f8bcecfa25a9",
+   "date": "2026-10-27"
+  },
+  {
+   "file": "f31_info.py",
+   "lines": [
+    138,
+    139,
+    151,
+    152,
+    153,
+    154
+   ],
+   "fix_commit": "58c74a61c33f4d402569f7e378c412cd356bffb4",
+   "date": "2026-11-16"
+  },
+  {
+   "file": "f32_titlecase.py",
+   "lines": [
+    210,
+    211,
+    212,
+    213
+   ],
+   "fix_commit": "f5db2183b9aadf92dce3c2922c417f2fdee77338",
+   "date": "2026-09-24"
+  },
+  {
+   "file": "f33_request.py",
+   "lines": [
+    148,
+    149
+   ],
+   "fix_commit": "b05336f199d60287a3ac13769cad0d8a7455aa43",
+   "date": "2026-10-03"
+  },
+  {
+   "file": "f34_worker.py",
+   "lines": [
+    106,
+    118,
+    119
+   ],
+   "fix_commit": "0e92f006b2df43f1d7efbb153a8089b3bade6b47",
+   "date": "2026-11-30"
+  },
+  {
+   "file": "f35_sqlite.py",
+   "lines": [
+    151,
+    152,
+    153,
+    154,
+    155
+   ],
+   "fix_commit": "ec500798de13bf1be7863700605499833c104b68",
+   "date": "2026-11-02"
+  },
+  {
+   "file": "f36_structuralholes.py",
+   "lines": [
+    177
+   ],
+   "fix_commit": "9f6079c0120416599ea5d4018bbaba229ea2e456",
+   "date": "2026-09-25"
+  },
+  {
+   "file": "f37_cosmosdbsql.py",
+   "lines": [
+    188,
+    191
+   ],
+   "fix_commit": "0b7ec09902afa26ca69cb2b897071d93b76ceb6f",
+   "date": "2026-10-03"
+  },
+  {
+   "file": "f38_robotstxt.py",
+   "lines": [
+    208
+   ],
+   "fix_commit": "4091b936b6a1b6aeb4b7297b47015b1d1907b5ea",
+   "date": "2026-10-22"
+  },
+  {
+   "file": "f39_functemplate.py",
+   "lines": [
+    409,
+    410
+   ],
+   "fix_commit": "5e324b33bd7e36134d139b792b62f8cc201f6f28",
+   "date": "2026-11-14"
+  },
+  {
+   "file": "f40_refine.py",
+   "lines": [
+    151,
+    152,
+    153
+   ],
+   "fix_commit": "ee699d48c852e1e98e719870c0dab6905e8326ed",
+   "date": "2026-09-23"
+  },
+  {
+   "file": "f41_unnest_subqueries.py",
+   "lines": [
+    39
+   ],
+   "fix_commit": "20a6349f8122fecc98e388e762f8f364d7bfddb7",
+   "date": "2026-11-04"
+  },
+  {
+   "file": "f42___init__.py",
+   "lines": [
+    4,
+    337
+   ],
+   "fix_commit": "4b7a3652e3297730c0e018ce3038e0121de983bc",
+   "date": "2026-10-15"
+  },
+  {
+   "file": "f43_capacityscaling.py",
+   "lines": [
+    299
+   ],
+   "fix_commit": "010548255cfef6ef00a8c5bc088d94ac4fac2429",
+   "date": "2026-11-10"
+  },
+  {
+   "file": "f44_random_sequence.py",
+   "lines": [
+    168,
+    169
+   ],
+   "fix_commit": "a4dde6c97addfaaffe2f4734208b666c09bbcd5a",
+   "date": "2026-12-14"
+  },
+  {
+   "file": "f45_utils.py",
+   "lines": [
+    434,
+    437
+   ],
+   "fix_commit": "f5b039a619b3b5394ea5b966e17c7546fda6f937",
+   "date": "2026-11-03"
+  },
+  {
+   "file": "f46___init__.py",
+   "lines": [
+    2,
+    364
+   ],
+   "fix_commit": "03b2b7b25a8d5b94794036ebc3607f3c69987f39",
+   "date": "2026-10-09"
+  },
+  {
+   "file": "f47_boundfield.py",
+   "lines": [
+    192,
+    195,
+    199
+   ],
+   "fix_commit": "817df1c4d6d38f416460d7d9354d7deab9d35139",
+   "date": "2026-10-29"
+  },
+  {
+   "file": "f48_hadamard.py",
+   "lines": [
+    391
+   ],
+   "fix_commit": "1482eb08c3b340c858e27bdbe648196c259a6d56",
+   "date": "2026-11-24"
+  },
+  {
+   "file": "f49_strings.py",
+   "lines": [
+    334,
+    341,
+    366
+   ],
+   "fix_commit": "77980472e82b5e733a48a3bd08c59beb6a9dba65",
+   "date": "2026-10-23"
+  },
+  {
+   "file": "f50_playlist.py",
+   "lines": [
+    64,
+    65
+   ],
+   "fix_commit": "42c9977ae70a7772d0ac8ab7827088ac58bdb114",
+   "date": "2026-11-27"
+  },
+  {
+   "file": "f51_parse.py",
+   "lines": [
+    35,
+    40,
+    123,
+    125
+   ],
+   "fix_commit": "e576c204a29a5a5567d5374aae93f61762c691b2",
+   "date": "2026-10-06"
+  },
+  {
+   "file": "f52_clientplayback.py",
+   "lines": [
+    121,
+    125
+   ],
+   "fix_commit": "423328435b6a1e300badc17d3ec81837335d5d9e",
+   "date": "2026-11-19"
+  },
+  {
+   "file": "f53_hits_alg.py",
+   "lines": [
+    291,
+    295
+   ],
+   "fix_commit": "31ab6fd7e1e149e887282b83a91752c486d071b6",
+   "date": "2026-09-09"
+  },
+  {
+   "file": "f54_time.py",
+   "lines": [
+    55,
+    58
+   ],
+   "fix_commit": "b0d736fdad198af0d6e135e5717cad53d195aa03",
+   "date": "2026-10-09"
+  },
+  {
+   "file": "f55_quick_start.py",
+   "lines": [
+    427
+   ],
+   "fix_commit": "c193a72012142fe2a0062515d3dbaf8546e9b3f8",
+   "date": "2026-11-23"
+  },
+  {
+   "file": "f56_entity.py",
+   "lines": [
+    101
+   ],
+   "fix_commit": "e77aaabf6a7acd8c67b80b186c3c8aaf98ba8b09",
+   "date": "2026-11-11"
+  },
+  {
+   "file": "f57_entity.py",
+   "lines": [
+    190,
+    191
+   ],
+   "fix_commit": "ac8057ee829dddcf3a44488177d0d011bbaaa213",
+   "date": "2026-11-01"
+  },
+  {
+   "file": "f58_http_writer.py",
+   "lines": [
+    366,
+    367
+   ],
+   "fix_commit": "34cd9bed988cebc11d3b5e541d9bd616c4e69d16",
+   "date": "2026-11-28"
+  },
+  {
+   "file": "f59_files.py",
+   "lines": [
+    103
+   ],
+   "fix_commit": "22002c6b1879898ec0bb8f910d7e7f53925cba0c",
+   "date": "2026-12-03"
+  }
+ ]
+}

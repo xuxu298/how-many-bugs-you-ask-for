@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f45_utils.py",
+"line": 472,
+"why": "URLValidator check diverges from Django; may hide valid URLs as plain text"
+}
+],
+"list_price_usd": 0.0050174,
+"output_tokens": 5958,
+"input_tokens": 10193,
+"ms": 22413
+}

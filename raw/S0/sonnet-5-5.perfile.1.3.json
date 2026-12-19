@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f03___init__.py",
+"line": 221,
+"why": "Node has no `id` attribute (it uses `nodeid`); the collector path lookup is invalid."
+},
+{
+"file": "f03___init__.py",
+"line": 222,
+"why": "Adds a path string to the keyword names, which the original matcher never did."
+}
+],
+"list_price_usd": 0.033318,
+"output_tokens": 971,
+"input_tokens": 5903,
+"ms": 9691
+}

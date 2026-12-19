@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f29___init__.py",
+"line": 88,
+"why": "Key is just `name`, not the documented module-qualified `<module_name>.<n>`; collisions possible."
+}
+],
+"list_price_usd": 0.03879,
+"output_tokens": 527,
+"input_tokens": 8381,
+"ms": 4958
+}

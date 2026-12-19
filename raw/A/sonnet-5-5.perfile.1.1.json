@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f01_wsgi.py",
+"line": 480,
+"why": "`is not None` check appends a bare '?' when the filtered query string is empty."
+}
+],
+"list_price_usd": 0.044108,
+"output_tokens": 960,
+"input_tokens": 8628,
+"ms": 7293
+}

@@ -1,0 +1,33 @@
+{
+"findings": [
+{
+"file": "f28_stats.py",
+"line": 50,
+"why": "Docstring says empty value after colon maps to empty; plain tags fine, but multi-colon handling questionable"
+},
+{
+"file": "f28_stats.py",
+"line": 143,
+"why": "Annotation fine, but tuple assignment unparenthesized and shared dict; benign. Likely none"
+},
+{
+"file": "f28_stats.py",
+"line": 118,
+"why": "Exception catch omits other errors like ValueError/OSError from factory"
+},
+{
+"file": "f28_stats.py",
+"line": 323,
+"why": "Start order inconsistent with stop; legacy started before regular"
+},
+{
+"file": "f28_stats.py",
+"line": 197,
+"why": "Zero-length check drops empty tags but also empty strings; ok, though falsy handling suspicious"
+}
+],
+"list_price_usd": 0.027376,
+"output_tokens": 266,
+"input_tokens": 6180,
+"ms": 3677
+}

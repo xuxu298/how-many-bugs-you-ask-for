@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f21_diadefslib.py",
+"line": 122,
+"why": "Prefix match lacks dot boundary; 'foo' wrongly matches unrelated module 'foobar'"
+}
+],
+"list_price_usd": 0.088648,
+"output_tokens": 2266,
+"input_tokens": 5417,
+"ms": 17280
+}

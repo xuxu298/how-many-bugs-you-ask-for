@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani uses Latin script here (left-to-right); bidi should be False"
+}
+],
+"list_price_usd": 0.07492800000000001,
+"output_tokens": 618,
+"input_tokens": 7822,
+"ms": 6824
+}

@@ -1,0 +1,83 @@
+{
+"findings": [
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean, so stored rank is always 1"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are never used"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; edits raise, PDF/A stamping fails"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root"
+},
+{
+"file": "f39_cache.py",
+"line": 103,
+"why": "Only newest entry tried; corrupted newest hides other valid cache entries"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General vector norm result not passed through _ravel, unlike other branches"
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace ignores i == j; diagonal matrix units wrongly give zero"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole result, not task; every entry separate"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes slice assumes HH:MM, but values are written as HHMM"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level 'expression', not nested inside 'license'"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when multiple scan pages"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token secret is written to logs"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() replaces existing gift cards on the tag; should be add()"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys while unpacking pairs; missing .items()"
+}
+],
+"list_price_usd": 0.6528278000000001,
+"output_tokens": 29102,
+"input_tokens": 353901,
+"ms": 222185
+}

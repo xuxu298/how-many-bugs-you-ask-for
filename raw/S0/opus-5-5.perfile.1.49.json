@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f49_strings.py",
+"line": 69,
+"why": "Leading tabs must expand to 8 columns (Python/PEP 257 default), not 4"
+}
+],
+"list_price_usd": 0.13295200000000001,
+"output_tokens": 3286,
+"input_tokens": 8405,
+"ms": 25163
+}

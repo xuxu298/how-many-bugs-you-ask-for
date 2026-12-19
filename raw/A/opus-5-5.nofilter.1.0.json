@@ -1,0 +1,103 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls self._extract_desktop, which is not defined in this class"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "Nested recursion drops allow_none_with_default, so nested fields use default False"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites outer required_fields, corrupting null handling for later sibling properties"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "Coords are keyed by coord_name; indexing by dim fails when they differ"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose is not transposed; returns derivative of arg"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Namedtuple inputs break: constructor receives a single generator argument"
+},
+{
+"file": "f27_binning.py",
+"line": 344,
+"why": "_map_to_bins call omits is_categorical_ argument; categorical features are not distinguished"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "IndexError when column is all missing or zero-weighted (empty col_data)"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 106,
+"why": "Raw palette given a tuple instead of bytes; putpalette needs bytes"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel threshold None"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity, not cumulative_quantity, ignoring existing lines when not replacing"
+},
+{
+"file": "f44___init__.py",
+"line": 364,
+"why": "Callback option --set lacks type='string'; value is None and split crashes"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id matches source, unlike sibling actions"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani (Latin script) is marked bidi True; should be False"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Images already converted to data_format; using input_data_format gives wrong sizes"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "self.do_pad is never set in __init__; do_pad=None raises AttributeError"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on raw input; array_like lists raise AttributeError"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info is not negated in illegal argument message"
+}
+],
+"list_price_usd": 3.284796,
+"output_tokens": 33035,
+"input_tokens": 328013,
+"ms": 247499
+}

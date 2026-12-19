@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw `videos` instead of the constructed `visual_units`, ignoring stacked composites."
+}
+],
+"list_price_usd": 0.058104,
+"output_tokens": 1406,
+"input_tokens": 11012,
+"ms": 10529
+}

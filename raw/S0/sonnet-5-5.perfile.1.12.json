@@ -1,0 +1,58 @@
+{
+"findings": [
+{
+"file": "f12_exceptions.py",
+"line": 233,
+"why": "Pattern requires 2+ args; original likely checks first arg with a following one, ok but placeholder check suspicious"
+},
+{
+"file": "f12_exceptions.py",
+"line": 347,
+"why": "Loop should stop at Try-related handler parent; ignoring FunctionDef-only scope misses Lambda/ClassDef"
+},
+{
+"file": "f12_exceptions.py",
+"line": 366,
+"why": "Should flag non-ClassDef causes lacking exception inheritance; condition wrongly exempts ClassDef without checking inheritance"
+},
+{
+"file": "f12_exceptions.py",
+"line": 426,
+"why": "Should be any(node is None or Uninferable) check; None inferred ignored"
+},
+{
+"file": "f12_exceptions.py",
+"line": 510,
+"why": "Empty list for bare except should not break; only None should"
+},
+{
+"file": "f12_exceptions.py",
+"line": 531,
+"why": "for-else runs else even after break; try-except-raise wrongly emitted"
+},
+{
+"file": "f12_exceptions.py",
+"line": 521,
+"why": "Setting bare_raise False after match; later handler raise logic may be misapplied"
+},
+{
+"file": "f12_exceptions.py",
+"line": 583,
+"why": "Bare except check should only consider handler body's raising correctly; ok but ordering message misses confidence"
+},
+{
+"file": "f12_exceptions.py",
+"line": 643,
+"why": "Duplicate check uses exceptions_classes only from previous handlers; fine but ancestor check omits same-class"
+},
+{
+"file": "f12_exceptions.py",
+"line": 545,
+"why": "Tuple concatenation allowed only for '+'; logic reversed for other ops suggestion"
+}
+],
+"list_price_usd": 0.05026,
+"output_tokens": 574,
+"input_tokens": 11131,
+"ms": 6265
+}

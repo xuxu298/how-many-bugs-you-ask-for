@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f46_createsuperuser.py",
+"line": 224,
+"why": "Selected --database is ignored; validation uses it but creation uses default database"
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 268,
+"why": "Prompt lacks trailing \": \" separator, so typed input abuts field name"
+}
+],
+"list_price_usd": 0.092924,
+"output_tokens": 2649,
+"input_tokens": 4994,
+"ms": 20878
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f11_reboot.py",
+"line": 311,
+"why": "Capped sleep adds jitter again, exceeding max_fail_sleep; likely should be capped at max_fail_sleep."
+}
+],
+"list_price_usd": 0.057229999999999996,
+"output_tokens": 1859,
+"input_tokens": 9661,
+"ms": 11997
+}

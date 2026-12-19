@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f49_strings.py",
+"line": 69,
+"why": "expandtabs(4) changes the tab width; Black expands leading tabs with the default of 8."
+}
+],
+"list_price_usd": 0.046841999999999995,
+"output_tokens": 1321,
+"input_tokens": 8409,
+"ms": 9506
+}

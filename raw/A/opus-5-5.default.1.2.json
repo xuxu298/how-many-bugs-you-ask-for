@@ -1,0 +1,58 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold check wrongly nested; skipped when channel threshold is None"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Processed images use data_format, but sizes are read using input_data_format"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad never stored; preprocess(do_pad=None) raises AttributeError on self.do_pad"
+},
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "Callback option lacks type=\"string\"; value is None, so _store_dict crashes"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls undefined method _extract_desktop; should re-extract via _real_extract"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on raw array_like input; lists raise AttributeError"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites outer required_fields, so later sibling properties use nested required list"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing documented source/work_pool_id consistency"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani (Latin script) is left-to-right; bidi should be False"
+}
+],
+"list_price_usd": 3.250996,
+"output_tokens": 31357,
+"input_tokens": 327983,
+"ms": 233775
+}

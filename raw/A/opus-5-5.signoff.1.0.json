@@ -1,0 +1,68 @@
+{
+"findings": [
+{
+"line": 238,
+"why": "Calls self._extract_desktop, which this class never defines; raises AttributeError",
+"file": "f02_odnoklassniki.py"
+},
+{
+"line": 254,
+"why": "Overwrites parent's required_fields, so later sibling properties use nested required list",
+"file": "f11_validation.py"
+},
+{
+"line": 255,
+"why": "Recursive call drops allow_none_with_default for nested properties",
+"file": "f11_validation.py"
+},
+{
+"line": 73,
+"why": "Derivative of transpose by scalar is returned without transposing the result",
+"file": "f24_transpose.py"
+},
+{
+"line": 80,
+"why": "IndexError when column is all NaN or zero-weighted, leaving empty col_data",
+"file": "f27_binning.py"
+},
+{
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity",
+"file": "f37_availability.py"
+},
+{
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel threshold is None",
+"file": "f37_availability.py"
+},
+{
+"line": 192,
+"why": "No validator enforces documented source/work_pool_id consistency, unlike sibling action classes",
+"file": "f45_actions.py"
+},
+{
+"line": 37,
+"why": "Azerbaijani in Latin script is left-to-right; bidi should be False",
+"file": "f50___init__.py"
+},
+{
+"line": 261,
+"why": "Outer ORDER BY merges into inner query having LIMIT, changing selected rows",
+"file": "f51_sqlite.py"
+},
+{
+"line": 157,
+"why": "Constructor never stores do_pad; setting ignored, and do_pad=None raises AttributeError",
+"file": "f54_image_processing_emu3.py"
+},
+{
+"line": 217,
+"why": "Uses a.shape on raw array_like input; lists fail, should use c.shape",
+"file": "f55__decomp_cholesky.py"
+}
+],
+"list_price_usd": 3.277612,
+"output_tokens": 32661,
+"input_tokens": 328050,
+"ms": 247785
+}

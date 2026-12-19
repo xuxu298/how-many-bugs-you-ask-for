@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f32_caches.py",
+"line": 78,
+"why": "Description never truncated to integration.max_data_size; integration parameter is unused"
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "args[-1] picks option like EX seconds, not value, for SET"
+}
+],
+"list_price_usd": 0.052092,
+"output_tokens": 1461,
+"input_tokens": 2860,
+"ms": 12151
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f33_FliImagePlugin.py",
+"line": 106,
+"why": "Raw palette data must be bytes; tuple makes putpalette raise TypeError on load"
+}
+],
+"list_price_usd": 0.070252,
+"output_tokens": 2247,
+"input_tokens": 3165,
+"ms": 16608
+}

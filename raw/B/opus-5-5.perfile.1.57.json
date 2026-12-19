@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f57_fenced_code.py",
+"line": 516,
+"why": "Broad except swallows highlighting errors, including render timeouts, instead of propagating them"
+}
+],
+"list_price_usd": 0.165972,
+"output_tokens": 4081,
+"input_tokens": 10545,
+"ms": 30772
+}

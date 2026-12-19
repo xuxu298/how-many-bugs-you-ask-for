@@ -1,0 +1,43 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Inverted guard: deprecated __getattr__ only defined when TYPE_CHECKING, never at runtime"
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Truthiness check drops Recommendation.none (0); should test `is not None`"
+},
+{
+"file": "f19_tile.py",
+"line": 367,
+"why": "qcut Expression branch does not forward `duplicates`, silently ignoring it"
+},
+{
+"file": "f24_conv.py",
+"line": 74,
+"why": "Blank line reaches else branch; mo is None, so mo.groups() crashes"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "value.join(',') on list/tuple raises AttributeError; should be ','.join(value)"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Bytes index gives int, never equals \"#\"; comments treated as paths"
+}
+],
+"list_price_usd": 4.077619,
+"output_tokens": 50068,
+"input_tokens": 1082537,
+"ms": 364538
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f09_inspector.py",
+"line": 161,
+"why": "Class-level annotated assignments (AnnAssign) are skipped; only Assign is handled."
+}
+],
+"list_price_usd": 0.050412,
+"output_tokens": 1422,
+"input_tokens": 9049,
+"ms": 9808
+}

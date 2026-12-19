@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f08_widgets.py",
+"line": 76,
+"why": "OpenLayersWidget base_layer should be None; a string breaks the JS default OSM layer."
+}
+],
+"list_price_usd": 0.017582,
+"output_tokens": 769,
+"input_tokens": 2474,
+"ms": 10131
+}

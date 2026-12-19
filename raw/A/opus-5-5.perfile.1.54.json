@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Processed images are in data_format; input_data_format yields wrong sizes and padding"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "self.do_pad never assigned in __init__; do_pad=None raises AttributeError, setting ignored"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 487,
+"why": "extend splits each image along first axis; should append whole image"
+}
+],
+"list_price_usd": 0.121324,
+"output_tokens": 1429,
+"input_tokens": 11594,
+"ms": 11986
+}

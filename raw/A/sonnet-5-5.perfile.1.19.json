@@ -1,0 +1,38 @@
+{
+"findings": [
+{
+"file": "f19___init__.py",
+"line": 186,
+"why": "Listening socket consumption likely wrong type/count; server mode consumes TCP_LISTEN once, fine but inconsistent with comments"
+},
+{
+"file": "f19___init__.py",
+"line": 188,
+"why": "Comment says 4 client connections but counts sockets inconsistent; likely wrong count"
+},
+{
+"file": "f19___init__.py",
+"line": 322,
+"why": "Stereo-before-mono ordering ok, but opus not filtered by sample rate despite comment"
+},
+{
+"file": "f19___init__.py",
+"line": 325,
+"why": "Player psram_stack read from player config but falls back False, ignoring hub setting"
+},
+{
+"file": "f19___init__.py",
+"line": 308,
+"why": "Player config may be None if player_support requested without register_player_config"
+},
+{
+"file": "f19___init__.py",
+"line": 156,
+"why": "Check ok but slot limit may be off-by-one relative to library"
+}
+],
+"list_price_usd": 0.031124,
+"output_tokens": 316,
+"input_tokens": 6992,
+"ms": 3641
+}

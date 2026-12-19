@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f32_titlecase.py",
+"line": 190,
+"why": "Second f-string passed as a log format arg, not concatenated into the message"
+}
+],
+"list_price_usd": 0.024312,
+"output_tokens": 664,
+"input_tokens": 4419,
+"ms": 6557
+}

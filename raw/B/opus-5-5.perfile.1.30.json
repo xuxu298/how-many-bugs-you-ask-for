@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expressions must be {\"expression\": lic}, not nested under \"license\"; violates CycloneDX schema"
+}
+],
+"list_price_usd": 0.068072,
+"output_tokens": 1376,
+"input_tokens": 5070,
+"ms": 12446
+}

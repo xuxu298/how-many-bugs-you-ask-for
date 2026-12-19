@@ -1,0 +1,332 @@
+{
+"findings": [
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean, so stored rank is always 1",
+"p": 95
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata used without with-block; edits raise, PDF/A stamping always fails",
+"p": 85
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are never used",
+"p": 87
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root",
+"p": 80
+},
+{
+"file": "f39_cache.py",
+"line": 103,
+"why": "Only newest entry tried; corrupted newest or empty dir lacks fallback",
+"p": 73
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace of square MatrixUnit ignores i == j; diagonal units return zero",
+"p": 72
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General vector norm result not raveled, unlike every other branch",
+"p": 62
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes parsed from [3:5] although time is written as HHMM",
+"p": 58
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, ignoring cwd; should be dst_path",
+"p": 58
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by whole record repr rather than task d[1]",
+"p": 48
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan is multi-page",
+"p": 45
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys as pairs; missing .items()",
+"p": 42
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 78,
+"why": "getpalette lacks rawmode argument; RGBA palettes decode with wrong stride",
+"p": 35
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() on existing tag removes previously tagged gift cards; should add",
+"p": 33
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression nested under license; schema requires top-level expression",
+"p": 32
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature when selecting home preset",
+"p": 22
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token written to logs in plaintext",
+"p": 22
+},
+{
+"file": "f11_reboot.py",
+"line": 422,
+"why": "Async support flag _supports_async is not set",
+"p": 18
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar sign makes context comparison always unequal",
+"p": 25
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count uses floor instead of ceiling for stepped slices",
+"p": 18
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Column count uses floor instead of ceiling for stepped slices",
+"p": 14
+},
+{
+"file": "f43_data_import.py",
+"line": 241,
+"why": "Deletes realm by string_id without verifying this import created it",
+"p": 14
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 197,
+"why": "Tokenizer BatchEncoding.to may not accept dtype without device",
+"p": 14
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 241,
+"why": "rawmode left unset for RGB raw palettes",
+"p": 10
+},
+{
+"file": "f02_geojson.py",
+"line": 66,
+"why": "FeatureCollection features are not traversed for nested CRS",
+"p": 12
+},
+{
+"file": "f04_climate.py",
+"line": 342,
+"why": "Target temperature overwritten by current temperature in manual mode",
+"p": 12
+},
+{
+"file": "f40_workspace.py",
+"line": 183,
+"why": "Unconditionally re-enables workspace instead of restoring previous state",
+"p": 10
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 222,
+"why": "max_length cleared before generate_kwargs merge, so limits can conflict",
+"p": 8
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 307,
+"why": "generate_kwargs may be None when assigning assistant_model",
+"p": 9
+},
+{
+"file": "f21__ni_support.py",
+"line": 114,
+"why": "Scalar axis is neither range checked nor normalized when negative",
+"p": 12
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "Embedding dropped from plan even when head is not planned",
+"p": 9
+},
+{
+"file": "f07___init__.py",
+"line": 239,
+"why": "Floor division may undersize chunk count for non-multiple buffer sizes",
+"p": 9
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 254,
+"why": "Removes entire parent directory, possibly base folder or other tries' logs",
+"p": 10
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 594,
+"why": "Other try number combined with current ti_id label filter",
+"p": 7
+},
+{
+"file": "f55_scipy_.py",
+"line": 449,
+"why": "Holding acquire_context while opening dataset is unusual, may close file",
+"p": 7
+},
+{
+"file": "f54_search.py",
+"line": 22,
+"why": "Backslash and double quote not sanitized; raw tsquery may be invalid",
+"p": 10
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name unquoted, unlike every other query",
+"p": 7
+},
+{
+"file": "f41_entity.py",
+"line": 91,
+"why": "Deleting a missing key raises KeyError when setting empty value",
+"p": 8
+},
+{
+"file": "f41_entity.py",
+"line": 212,
+"why": "delete called with no keys when scan page is empty",
+"p": 9
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates caller's denylist",
+"p": 10
+},
+{
+"file": "f37_deezer.py",
+"line": 278,
+"why": "deezer_updated set after store, so it is not persisted",
+"p": 14
+},
+{
+"file": "f37_deezer.py",
+"line": 128,
+"why": "None artist_id is converted to string 'None'",
+"p": 9
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of n_samples",
+"p": 9
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats zero degrees as missing temperature",
+"p": 9
+},
+{
+"file": "f10_climate.py",
+"line": 423,
+"why": "pop mutates shared ac_states; second call raises KeyError",
+"p": 9
+},
+{
+"file": "f11_reboot.py",
+"line": 449,
+"why": "Result key 'reboot' inconsistent with 'rebooted' elsewhere",
+"p": 8
+},
+{
+"file": "f35_block.py",
+"line": 80,
+"why": "Empty description makes splitlines()[0] raise IndexError",
+"p": 7
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Intersection ignores '=' and '*' conditions",
+"p": 10
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 148,
+"why": "Main frame indices not clamped to total_num_frames - 1",
+"p": 14
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "partial receives dict positionally instead of as keyword arguments",
+"p": 12
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') strips characters rather than the weak prefix",
+"p": 6
+},
+{
+"file": "f09_watermarking.py",
+"line": 168,
+"why": "LRU cache keyed by tensor identity never hits",
+"p": 7
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Reads s[14] without tile offset i, always using first tile",
+"p": 10
+},
+{
+"file": "f00_estimator.py",
+"line": 565,
+"why": "estimator.js opened without explicit utf-8 encoding",
+"p": 5
+}
+],
+"list_price_usd": 0.8418936,
+"output_tokens": 38555,
+"input_tokens": 353930,
+"ms": 298781
+}

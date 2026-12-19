@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords is keyed by coord name, but this indexes it with dim; fails when they differ."
+}
+],
+"list_price_usd": 0.038676,
+"output_tokens": 774,
+"input_tokens": 7735,
+"ms": 7479
+}

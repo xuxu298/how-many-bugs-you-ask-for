@@ -1,0 +1,113 @@
+{
+"findings": [
+{
+"line": 190,
+"why": "General-order vector norm skips _ravel; spmatrix input returns 2-D np.matrix",
+"file": "f03__norm.py"
+},
+{
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root",
+"file": "f19_profile_loader.py"
+},
+{
+"line": 424,
+"why": "open_metadata not used as context manager; edits raise, PDF/A stamping always fails",
+"file": "f24_tesseract.py"
+},
+{
+"line": 577,
+"why": "Iterates labels dict without .items(); unpacking keys fails for non-empty labels",
+"file": "f27_cloud_logging_task_handler.py"
+},
+{
+"line": 225,
+"why": "SPDX expression nested under 'license'; CycloneDX requires top-level 'expression' entry",
+"file": "f30_cyclonedx.py"
+},
+{
+"line": 209,
+"why": "Extra '$' makes context comparison always differ, clearing same-context exe configurations",
+"file": "f31_target_configuration.py"
+},
+{
+"line": 110,
+"why": "Values are HHMM without separator; minutes should be state[2:4]",
+"file": "f34_time.py"
+},
+{
+"line": 272,
+"why": "Walrus precedence assigns boolean to rank; stored rank is always 1",
+"file": "f37_deezer.py"
+},
+{
+"line": 278,
+"why": "deezer_updated set after item.store(), so never persisted to database",
+"file": "f37_deezer.py"
+},
+{
+"line": 110,
+"why": "Empty directory gives None entry and crashes; corrupt newest never tries older entries",
+"file": "f39_cache.py"
+},
+{
+"line": 140,
+"why": "Passes reference as allow_uppercase argument, disabling uppercase name validation",
+"file": "f40_workspace.py"
+},
+{
+"line": 218,
+"why": "git.folder is relative to process cwd, not clone cwd; should be dst_path",
+"file": "f40_workspace.py"
+},
+{
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan needs multiple pages",
+"file": "f41_entity.py"
+},
+{
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored",
+"file": "f42_video_processing_minicpmv4_6.py"
+},
+{
+"line": 74,
+"why": "Row count with step should use ceiling, not floor",
+"file": "f47_slice.py"
+},
+{
+"line": 76,
+"why": "Column count with step should use ceiling, not floor",
+"file": "f47_slice.py"
+},
+{
+"line": 195,
+"why": "JPEG subtype bytes read without tile offset i; always uses first tile's",
+"file": "f48_FpxImagePlugin.py"
+},
+{
+"line": 421,
+"why": "Groups by repr of whole result record, not task; same tasks never aggregate",
+"file": "f49_profile_visualize.py"
+},
+{
+"line": 407,
+"why": "Trace of square MatrixUnit with i == j should be 1, not 0",
+"file": "f50_special.py"
+},
+{
+"line": 454,
+"why": "Error message reports n_components instead of the invalid n_samples",
+"file": "f53__base.py"
+},
+{
+"line": 173,
+"why": "set() removes existing gift cards from pre-existing tags; should use add()",
+"file": "f58_gift_card_bulk_create.py"
+}
+],
+"list_price_usd": 3.582056,
+"output_tokens": 37530,
+"input_tokens": 353933,
+"ms": 281637
+}

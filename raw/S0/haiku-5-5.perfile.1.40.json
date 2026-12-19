@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f40_refine.py",
+"line": 407,
+"why": "Real check ignores given assumptions, so Q.positive(x) alone never refines sign"
+},
+{
+"file": "f40_refine.py",
+"line": 412,
+"why": "Imaginary check ignores given assumptions, dropping valid refinements"
+}
+],
+"list_price_usd": 0.0137982,
+"output_tokens": 23434,
+"input_tokens": 10407,
+"ms": 89949
+}

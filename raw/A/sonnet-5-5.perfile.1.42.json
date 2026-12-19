@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f42_add.py",
+"line": 9,
+"why": "AoT is imported from non-existent `tomlrt`; should be `tomlkit`."
+},
+{
+"file": "f42_add.py",
+"line": 108,
+"why": "`install` is not a tomlkit method; should set tool.poetry.source via setdefault."
+}
+],
+"list_price_usd": 0.015477999999999999,
+"output_tokens": 663,
+"input_tokens": 2213,
+"ms": 5644
+}

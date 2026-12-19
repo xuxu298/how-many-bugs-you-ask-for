@@ -1,0 +1,273 @@
+{
+"findings": [
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; metadata edits fail or are lost"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean True, not the rank value"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "Trace of square matrix unit is 1 when i == j"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root"
+},
+{
+"file": "f39_cache.py",
+"line": 103,
+"why": "Only newest entry tried; corrupted or empty should fall back to others"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record, not d.task; tasks never group"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when cursor is nonzero"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing gift cards from tag; should use add()"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes slice assumes colon, but values are written as HHMM"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignores cwd; should be dst_path"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General vector norm result not passed through _ravel like other branches"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Passes reference as allow_uppercase argument, disabling the uppercase check"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature instead of target"
+},
+{
+"file": "f04_climate.py",
+"line": 341,
+"why": "Coordinator update overwrites target temperature with current temperature"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 521,
+"why": "Permute order interleaves frames with patches when time exceeds one"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token is written to logs"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates label dict keys rather than items(); unpacking fails"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 527,
+"why": "Try number overridden but ti_id label of current try kept"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "store() called before deezer_updated is set, so timestamp is not persisted"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 190,
+"why": "Fill data read from first tile entry, not offset by i"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Color conversion flag always read from first tile entry"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 196,
+"why": "JPEG table index always read from first tile entry"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count with step should use ceiling, not floor"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Column count with step should use ceiling, not floor"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of n_samples"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of as keyword arguments"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller's denylist"
+},
+{
+"file": "f10_climate.py",
+"line": 422,
+"why": "Mutates shared ac_states; second pop of timestamp raises KeyError"
+},
+{
+"file": "f10_climate.py",
+"line": 390,
+"why": "HA mode value heat_cool does not match Sensibo auto key"
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats temperature of 0 as missing"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must not be nested under license object"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar in $${_context} breaks comparison; condition is always true"
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Intersection silently drops '=' and '*' conditions"
+},
+{
+"file": "f26_version_range.py",
+"line": 135,
+"why": "expression[1] raises IndexError for patterns like '1*' after trimming"
+},
+{
+"file": "f24_tesseract.py",
+"line": 469,
+"why": "continue_on_soft_render_error setting is documented but never passed"
+},
+{
+"file": "f55_scipy_.py",
+"line": 421,
+"why": "Joining all suffixes rejects names such as data.2020.nc"
+},
+{
+"file": "f01_weighted.py",
+"line": 445,
+"why": "squeeze() drops every length-one dimension, not just quantile"
+},
+{
+"file": "f01_weighted.py",
+"line": 264,
+"why": "skipna is not forwarded to the weighted mean when demeaning"
+},
+{
+"file": "f02_geojson.py",
+"line": 66,
+"why": "FeatureCollection 'features' members are not traversed for nested CRS"
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name unquoted in DELETE, unlike the other queries"
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Deleted documents are excluded by default manager; no audit entries"
+},
+{
+"file": "f34_time.py",
+"line": 98,
+"why": "Written time lacks the colon that native_value parsing expects"
+},
+{
+"file": "f21__ni_support.py",
+"line": 117,
+"why": "axes rebuilt inside the loop that iterates over it"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Empty check ignores blocks with zero rows"
+},
+{
+"file": "f11_reboot.py",
+"line": 316,
+"why": "Inner exception shadows e; original error text is lost"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 221,
+"why": "max_length cleared before user generate_kwargs are merged"
+},
+{
+"file": "f45_mongodb.py",
+"line": 155,
+"why": "mongodb+srv:// hosts get a wrongly prefixed scheme and port"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 213,
+"why": "Empty fenced blocks are silently dropped from output"
+},
+{
+"file": "f06_datetime.py",
+"line": 107,
+"why": "Integer timedelta payloads are rejected, unlike datetime branch"
+},
+{
+"file": "f35_block.py",
+"line": 80,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f05__policy.py",
+"line": 220,
+"why": "Trailing-dot hostnames bypass the blocked hostname checks"
+},
+{
+"file": "f20_db_command.py",
+"line": 351,
+"why": "Remaining retries count is off by one"
+}
+],
+"list_price_usd": 0.6885078,
+"output_tokens": 30886,
+"input_tokens": 353901,
+"ms": 241755
+}

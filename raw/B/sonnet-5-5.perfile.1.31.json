@@ -1,0 +1,33 @@
+{
+"findings": [
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "`$${_context}` is wrong; should be `${_context}` variable reference."
+},
+{
+"file": "f31_target_configuration.py",
+"line": 66,
+"why": "includedirs not quoted, unlike other properties; semicolon lists break."
+},
+{
+"file": "f31_target_configuration.py",
+"line": 174,
+"why": "system_libs not quoted, unlike frameworks; lists with semicolons break."
+},
+{
+"file": "f31_target_configuration.py",
+"line": 166,
+"why": "IMPORTED_LINK_DEPENDENT_LIBRARIES set in COMPILE_ONLY branch is suspicious/incorrect."
+},
+{
+"file": "f31_target_configuration.py",
+"line": 160,
+"why": "COMPILE_ONLY version check message/version mismatch is plausible; likely wrong threshold."
+}
+],
+"list_price_usd": 0.027548,
+"output_tokens": 294,
+"input_tokens": 6153,
+"ms": 3497
+}

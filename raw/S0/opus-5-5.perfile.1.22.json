@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f22_chordal.py",
+"line": 238,
+"why": "Checks previous clique, not new; final non-clique yielded for non-chordal C4"
+}
+],
+"list_price_usd": 0.104512,
+"output_tokens": 2418,
+"input_tokens": 7020,
+"ms": 18496
+}

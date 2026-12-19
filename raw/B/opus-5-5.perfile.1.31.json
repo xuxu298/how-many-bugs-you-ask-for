@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Extra `$` makes context comparison always differ, wiping previously defined exe configurations"
+}
+],
+"list_price_usd": 0.140084,
+"output_tokens": 4545,
+"input_tokens": 6149,
+"ms": 33022
+}

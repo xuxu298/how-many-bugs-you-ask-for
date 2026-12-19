@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f21_lsoda.py",
+"line": 178,
+"why": "nlu should come from iwork[11], not iwork[12] (which is njev)."
+}
+],
+"list_price_usd": 0.028574,
+"output_tokens": 853,
+"input_tokens": 5012,
+"ms": 6446
+}

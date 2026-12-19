@@ -1,0 +1,273 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted; should be `if not t.TYPE_CHECKING`, so deprecated name is unavailable"
+},
+{
+"file": "f25_pytree.py",
+"line": 95,
+"why": "__deepcopy__ lacks memo parameter; copy.deepcopy raises TypeError"
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation.none is falsy, so prompts are skipped for no recommendation"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Bytes index yields int; never equals \"#\", so comments aren't skipped"
+},
+{
+"file": "f19_tile.py",
+"line": 368,
+"why": "Expression path drops the duplicates argument"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "value is a list; value.join raises AttributeError"
+},
+{
+"file": "f49_strings.py",
+"line": 297,
+"why": "Raw triple-single-quoted f-string gets single double quote, not new_quote"
+},
+{
+"file": "f24_conv.py",
+"line": 74,
+"why": "Blank line falls to else branch; mo is None and crashes"
+},
+{
+"file": "f31_info.py",
+"line": 139,
+"why": "Should be elif; joined list value is overwritten by raw list"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 154,
+"why": "nstart values not ordered to match graph node order"
+},
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "split(\":\") without maxsplit rejects passwords containing colons"
+},
+{
+"file": "f17_proxyauth.py",
+"line": 195,
+"why": "Single-user password containing colon raises ValueError"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 297,
+"why": "Subtracts normalized diagonal from unnormalized sums; self-loop isolation misdetected"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 308,
+"why": "Self-loop-only nodes not treated as isolated, unlike effective_size"
+},
+{
+"file": "f34_worker.py",
+"line": 376,
+"why": "Removes --uid flag but leaves its value in argv"
+},
+{
+"file": "f34_worker.py",
+"line": 378,
+"why": "Removes --gid flag but leaves its value in argv"
+},
+{
+"file": "f32_titlecase.py",
+"line": 188,
+"why": "Second string passed as format argument; cased list never logged"
+},
+{
+"file": "f27_switch.py",
+"line": 170,
+"why": "Logs deflection type in port forwarding code"
+},
+{
+"file": "f21_diadefslib.py",
+"line": 122,
+"why": "Prefix match without dot boundary matches unrelated packages"
+},
+{
+"file": "f16_multi.py",
+"line": 48,
+"why": "%h expands to nodename, possibly wrong value"
+},
+{
+"file": "f15_media_player.py",
+"line": 274,
+"why": "Volume may need scaling from 0-100 to 0-1"
+},
+{
+"file": "f15_media_player.py",
+"line": 287,
+"why": "Truthiness check treats input index 0 as missing"
+},
+{
+"file": "f02_nested_min_max.py",
+"line": 70,
+"why": "Compares bound methods qname without calling them"
+},
+{
+"file": "f33_request.py",
+"line": 240,
+"why": "Only the first value of multi-valued headers is emitted"
+},
+{
+"file": "f33_request.py",
+"line": 147,
+"why": "Host header drops non-default port"
+},
+{
+"file": "f33_request.py",
+"line": 237,
+"why": "Single quotes in body not escaped for shell"
+},
+{
+"file": "f30_resolver.py",
+"line": 191,
+"why": "Set intersection loses column order for INNER BY NAME"
+},
+{
+"file": "f30_resolver.py",
+"line": 238,
+"why": "extend may mutate the expression's named_selects list"
+},
+{
+"file": "f18_doris.py",
+"line": 72,
+"why": "Plain KEY should set unique=False, but is parsed like UNIQUE"
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "URL scheme discarded, so uscheme is always None"
+},
+{
+"file": "f37_cosmosdbsql.py",
+"line": 87,
+"why": "Scheme chosen only by port; HTTPS on other ports becomes http"
+},
+{
+"file": "f08_widgets.py",
+"line": 116,
+"why": "Mutates the caller's attrs dictionary"
+},
+{
+"file": "f40_refine.py",
+"line": 510,
+"why": "Returns unrefined when known coefficients sum to zero"
+},
+{
+"file": "f44_random_sequence.py",
+"line": 169,
+"why": "bisect_left yields index -1 when random value is 0.0"
+},
+{
+"file": "f43_capacityscaling.py",
+"line": 305,
+"why": "Floating-point log can give wrong power of two"
+},
+{
+"file": "f48_hadamard.py",
+"line": 112,
+"why": "Equality-based membership test may misclassify matrix arguments"
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 597,
+"why": "Brotli component never appears in the dependency graph"
+},
+{
+"file": "f29_matpow.py",
+"line": 95,
+"why": "Adjoint does not conjugate the exponent"
+},
+{
+"file": "f52_clientplayback.py",
+"line": 155,
+"why": "Sets unused self.task instead of playback_task"
+},
+{
+"file": "f59_files.py",
+"line": 338,
+"why": "break stops checking remaining gitignore files; continue may be intended"
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "Boundary comparison <= may collect slots exactly at age limit"
+},
+{
+"file": "f47_boundfield.py",
+"line": 96,
+"why": "Checks only widget.attrs for id, per-call attrs handled separately"
+},
+{
+"file": "f49_strings.py",
+"line": 166,
+"why": "Prefix reversal reorders string prefixes; condition may be inverted"
+},
+{
+"file": "f42___init__.py",
+"line": 211,
+"why": "Branch is a no-op; stale stamps never cleared"
+},
+{
+"file": "f45_utils.py",
+"line": 614,
+"why": "Uses first form's labels; fails if formset has no forms"
+},
+{
+"file": "f54_time.py",
+"line": 107,
+"why": "Passes end time minutes to a duration setter"
+},
+{
+"file": "f09_printing.py",
+"line": 84,
+"why": "Printer settings not forwarded to stringify_func"
+},
+{
+"file": "f58_http_writer.py",
+"line": 364,
+"why": "Body write notification ignores declared length and uses uncompressed size"
+},
+{
+"file": "f38_robotstxt.py",
+"line": 204,
+"why": "Request count incremented only after the download completes"
+},
+{
+"file": "f22_chordal.py",
+"line": 401,
+"why": "Already chordal graphs return all-zero elimination ordering"
+},
+{
+"file": "f28_nodeid.py",
+"line": 50,
+"why": "Splits at first bracket, so bracketed names are misparsed"
+},
+{
+"file": "f55_quick_start.py",
+"line": 426,
+"why": "Log-scaled axes never receives plotted data"
+}
+],
+"list_price_usd": 0.6777645999999999,
+"output_tokens": 30572,
+"input_tokens": 331585,
+"ms": 226307
+}

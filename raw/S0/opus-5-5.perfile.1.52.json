@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f52_clientplayback.py",
+"line": 125,
+"why": "exc_info parameter is accepted but never passed to logger.log, losing tracebacks"
+}
+],
+"list_price_usd": 0.0917,
+"output_tokens": 2563,
+"input_tokens": 5056,
+"ms": 19162
+}

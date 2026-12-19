@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "scheme discarded with _, so uscheme stays None"
+},
+{
+"file": "f25_pytree.py",
+"line": 95,
+"why": "missing memo parameter; copy.deepcopy passes memo"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+}
+],
+"list_price_usd": 1.80986,
+"output_tokens": 48324,
+"input_tokens": 331656,
+"ms": 254727
+}

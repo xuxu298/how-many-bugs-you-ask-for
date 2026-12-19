@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f03___init__.py",
+"line": 221,
+"why": "Adds full collector path instead of its name, broadening -k substring matches"
+}
+],
+"list_price_usd": 0.0021386,
+"output_tokens": 1908,
+"input_tokens": 5924,
+"ms": 9746
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing documented source/work_pool_id consistency, unlike sibling action classes"
+}
+],
+"list_price_usd": 0.062487999999999995,
+"output_tokens": 762,
+"input_tokens": 5907,
+"ms": 7330
+}

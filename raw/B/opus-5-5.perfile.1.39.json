@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; corrupt newest hides valid older ones, empty dir crashes"
+}
+],
+"list_price_usd": 0.08063999999999999,
+"output_tokens": 1910,
+"input_tokens": 5306,
+"ms": 13567
+}

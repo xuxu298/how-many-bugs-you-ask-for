@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage decoded from VINDPM register (0x0D), not SYSV ADC register (0x0F)"
+}
+],
+"list_price_usd": 0.057532,
+"output_tokens": 1817,
+"input_tokens": 2650,
+"ms": 14144
+}

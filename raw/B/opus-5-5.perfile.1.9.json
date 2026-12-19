@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f09_watermarking.py",
+"line": 336,
+"why": "Bare squeeze() drops batch/seq/depth dims of size 1, causing wrong broadcasting; use squeeze(-1, -2)"
+},
+{
+"file": "f09_watermarking.py",
+"line": 168,
+"why": "lru_cache keyed on fresh tensor hashed by identity, so it never hits"
+}
+],
+"list_price_usd": 0.13216,
+"output_tokens": 1980,
+"input_tokens": 11571,
+"ms": 16300
+}

@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f46_publisher.py",
+"line": 22,
+"why": "Original: endswith('/legacy') appends '/'; fine. But likely should handle other forms; low confidence"
+},
+{
+"file": "f46_publisher.py",
+"line": 63,
+"why": "Original uses 'not (username and password)'; fine; but token lookup skipped if one provided"
+},
+{
+"file": "f46_publisher.py",
+"line": 80,
+"why": "cert fallback to certificates.verify is wrong; should be certificates.cert or verify only appropriately"
+}
+],
+"list_price_usd": 0.009954,
+"output_tokens": 177,
+"input_tokens": 2047,
+"ms": 3101
+}

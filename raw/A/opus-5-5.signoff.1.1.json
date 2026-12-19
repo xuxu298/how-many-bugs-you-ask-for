@@ -1,0 +1,78 @@
+{
+"findings": [
+{
+"line": 238,
+"why": "Calls self._extract_desktop, which is not defined; raises AttributeError for boosty embeds",
+"file": "f02_odnoklassniki.py"
+},
+{
+"line": 254,
+"why": "Overwrites required_fields, so later sibling properties use the nested schema's list",
+"file": "f11_validation.py"
+},
+{
+"line": 73,
+"why": "Scalar derivative of a transpose must be transposed; returns untransposed derivative",
+"file": "f24_transpose.py"
+},
+{
+"line": 80,
+"why": "IndexError when column is all NaN or zero-weighted (empty col_data)",
+"file": "f27_binning.py"
+},
+{
+"line": 49,
+"why": "Sum distinct collapses stocks with equal quantities, undercounting total",
+"file": "f37_availability.py"
+},
+{
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity",
+"file": "f37_availability.py"
+},
+{
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel threshold is None",
+"file": "f37_availability.py"
+},
+{
+"line": 367,
+"why": "Callback option lacks type=\"string\", so optparse passes value None to _store_dict",
+"file": "f44___init__.py"
+},
+{
+"line": 37,
+"why": "Azerbaijani (Latin script) is left-to-right; bidi should be False",
+"file": "f50___init__.py"
+},
+{
+"line": 261,
+"why": "Outer ORDER BY merges into inner query having LIMIT, changing which rows return",
+"file": "f51_sqlite.py"
+},
+{
+"line": 126,
+"why": "Clockwise hue can go negative; hsv_to_rgb then gives wrong colours, needs modulo 1",
+"file": "f53_GimpGradientFile.py"
+},
+{
+"line": 372,
+"why": "self.do_pad is never set in __init__; constructor value ignored, None raises AttributeError",
+"file": "f54_image_processing_emu3.py"
+},
+{
+"line": 409,
+"why": "Uses input_data_format on images already converted to data_format; sizes wrong",
+"file": "f54_image_processing_emu3.py"
+},
+{
+"line": 217,
+"why": "Uses a.shape on raw array_like input; lists raise AttributeError, use c.shape",
+"file": "f55__decomp_cholesky.py"
+}
+],
+"list_price_usd": 0.9321776,
+"output_tokens": 43328,
+"input_tokens": 328050,
+"ms": 310617
+}

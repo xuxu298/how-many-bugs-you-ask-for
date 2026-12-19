@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f02_nested_min_max.py",
+"line": 70,
+"why": "Compares bound methods `qname` instead of calling `qname()`; fragile comparison"
+}
+],
+"list_price_usd": 0.020998,
+"output_tokens": 725,
+"input_tokens": 3438,
+"ms": 9541
+}

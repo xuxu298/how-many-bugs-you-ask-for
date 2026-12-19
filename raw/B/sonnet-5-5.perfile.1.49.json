@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record, so every record gets its own group instead of one per task."
+}
+],
+"list_price_usd": 0.045512,
+"output_tokens": 1606,
+"input_tokens": 7364,
+"ms": 9879
+}

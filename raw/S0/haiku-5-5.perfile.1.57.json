@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f57_entity.py",
+"line": 75,
+"why": "Filters unsupported combiner keys only at top level, not nested schemas"
+},
+{
+"file": "f57_entity.py",
+"line": 104,
+"why": "Drops empty user content, so attachment-only messages break the later assert"
+}
+],
+"list_price_usd": 0.003153,
+"output_tokens": 3494,
+"input_tokens": 7031,
+"ms": 16752
+}

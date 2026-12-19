@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message formats n_components instead of the invalid n_samples value."
+}
+],
+"list_price_usd": 0.045236,
+"output_tokens": 708,
+"input_tokens": 9540,
+"ms": 6078
+}

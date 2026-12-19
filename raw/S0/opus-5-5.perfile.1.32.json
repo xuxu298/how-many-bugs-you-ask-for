@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f32_titlecase.py",
+"line": 212,
+"why": "Offset uses cased length; length-changing replacements drop or duplicate remaining text"
+},
+{
+"file": "f32_titlecase.py",
+"line": 189,
+"why": "Stray comma passes new value as unused format argument, omitting it"
+}
+],
+"list_price_usd": 0.074712,
+"output_tokens": 1970,
+"input_tokens": 4415,
+"ms": 15444
+}

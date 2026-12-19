@@ -1,0 +1,43 @@
+{
+"findings": [
+{
+"file": "f10___init__.py",
+"line": 28,
+"why": "AUTO_LOAD comment mentions esp32_ble; watchdog autoload likely unneeded/incorrect"
+},
+{
+"file": "f10___init__.py",
+"line": 119,
+"why": "ESP32 variant default spi_mode 2 likely wrong (should be 3)"
+},
+{
+"file": "f10___init__.py",
+"line": 133,
+"why": "Frequency min 1e6 likely too restrictive; original lower bound differs"
+},
+{
+"file": "f10___init__.py",
+"line": 150,
+"why": "Floor division truncates frequency; should round, e.g. 26MHz"
+},
+{
+"file": "f10___init__.py",
+"line": 199,
+"why": "D1 pin required in 1-bit mode but comment contradicts; fine; D2/D3 logic suspect"
+},
+{
+"file": "f10___init__.py",
+"line": 294,
+"why": "Setting False option is dropped; should disable task-from-SPIRAM explicitly"
+},
+{
+"file": "f10___init__.py",
+"line": 80,
+"why": "Default bus_width 4 forces D2/D3 required; default likely should be 4 only with pins"
+}
+],
+"list_price_usd": 0.03661,
+"output_tokens": 381,
+"input_tokens": 8201,
+"ms": 3979
+}

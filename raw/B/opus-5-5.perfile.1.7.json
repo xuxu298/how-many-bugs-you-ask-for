@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f07___init__.py",
+"line": 251,
+"why": "set_rx_buffer_size(channel[CONF_BUFFER_SIZE]) never called; base UARTComponent's rx buffer size stays unset"
+}
+],
+"list_price_usd": 0.09606400000000001,
+"output_tokens": 2504,
+"input_tokens": 5749,
+"ms": 20527
+}

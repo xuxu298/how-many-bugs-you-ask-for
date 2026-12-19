@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing cards from pre-existing tags; should use add(*instances)"
+}
+],
+"list_price_usd": 0.049748,
+"output_tokens": 1059,
+"input_tokens": 3572,
+"ms": 8506
+}

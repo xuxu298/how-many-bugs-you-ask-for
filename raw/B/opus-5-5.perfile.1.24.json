@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; PDF/A metadata edits fail or never persist"
+},
+{
+"file": "f24_tesseract.py",
+"line": 469,
+"why": "continue_on_soft_render_error user setting never passed to generate_pdfa despite documented behavior"
+}
+],
+"list_price_usd": 0.13318400000000002,
+"output_tokens": 2304,
+"input_tokens": 10889,
+"ms": 19482
+}

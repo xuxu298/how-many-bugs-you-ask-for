@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "explicit=True returns position in stored data, not flattened matrix index"
+}
+],
+"list_price_usd": 0.13626,
+"output_tokens": 2977,
+"input_tokens": 9591,
+"ms": 22806
+}

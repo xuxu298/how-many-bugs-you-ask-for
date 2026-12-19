@@ -1,0 +1,268 @@
+{
+"findings": [
+{
+"line": 170,
+"why": "hide_marker compares escaped name; fine, but doc_label uses unescaped link label",
+"file": "f00_estimator.py"
+},
+{
+"line": 253,
+"why": "valid_weights should check sum_of_weights != 0 but the mask logic is fine; weights_cum/h clip uses nw instead of n",
+"file": "f01_weighted.py"
+},
+{
+"line": 115,
+"why": "match.group(1) already lowercased; fine, but OGC_URN allows empty version only; AUTHORITY_CODE lacks 'ogc' check",
+"file": "f02_geojson.py"
+},
+{
+"line": 159,
+"why": "ord 1 should sum over axis=row_axis then max; axes for inf swapped relative to docs",
+"file": "f03__norm.py"
+},
+{
+"line": 174,
+"why": "'temperature or default' ignores a valid 0 temperature",
+"file": "f04_climate.py"
+},
+{
+"line": 44,
+"why": "Blocking all IPv4-mapped IPv6 prevents extracted embedded IPv4 check logic redundancy",
+"file": "f05__policy.py"
+},
+{
+"line": 57,
+"why": "o.timestamp() for naive datetimes loses local-time semantics on roundtrip",
+"file": "f06_datetime.py"
+},
+{
+"line": 239,
+"why": "output chunk count uses max(...,2)+1 inconsistent with comment of one extra slot",
+"file": "f07___init__.py"
+},
+{
+"line": 110,
+"why": "original record_exception captured before already-patched check, wraps itself on repeat",
+"file": "f08_otlp.py"
+},
+{
+"line": 216,
+"why": "torch.any != torch.all check on has_bos fine; prior clamp on tensor prior okay",
+"file": "f09_watermarking.py"
+},
+{
+"line": 97,
+"why": "bisect_left returns first >= target, rounding up instead of nearest valid temp",
+"file": "f10_climate.py"
+},
+{
+"line": 308,
+"why": "fail_sleep cap should not add random_int again beyond max",
+"file": "f11_reboot.py"
+},
+{
+"line": 300,
+"why": "partial passes dict positionally instead of keyword constraint",
+"file": "f15__known_annotated_metadata.py"
+},
+{
+"line": 47,
+"why": "is_fsdp_enabled wrongly requires CPU RAM efficient loading flag too",
+"file": "f16_fsdp.py"
+},
+{
+"line": 85,
+"why": "self.denylist += pii_denylist mutates user-provided denylist list in place",
+"file": "f17_scrubber.py"
+},
+{
+"line": 142,
+"why": "passes profile_name as root_profile_name instead of root_profile_name",
+"file": "f19_profile_loader.py"
+},
+{
+"line": 83,
+"why": "should be <= wanted? walking back finds strictly lower, ok; check mismatch in migrate (to_version vs from)",
+"file": "f20_db_command.py"
+},
+{
+"line": 116,
+"why": "loop reassigns axes inside loop over axes, range check applied only after first",
+"file": "f21__ni_support.py"
+},
+{
+"line": 149,
+"why": "checks only shape[1]==0, should check any empty dimension",
+"file": "f22__decomp_cossin.py"
+},
+{
+"line": 240,
+"why": "verb 'was' should depend on expected params, current_params<=1 misleading",
+"file": "f23_special_methods_checker.py"
+},
+{
+"line": 354,
+"why": "image_dpi<70 warning fine; sidecar condition on pages inverted",
+"file": "f24_tesseract.py"
+},
+{
+"line": 144,
+"why": "elif codec_config branch runs only when sampling_rate is None, loop overwrites earlier match",
+"file": "f25_text_to_audio.py"
+},
+{
+"line": 253,
+"why": "lower_limit <= upper_limit uses total_ordering with display-based eq, wrong compare",
+"file": "f26_version_range.py"
+},
+{
+"line": 299,
+"why": "KeyError if map_index label missing in label_conditions",
+"file": "f27_cloud_logging_task_handler.py"
+},
+{
+"line": 330,
+"why": "duration taken from regular timer; stop order fine",
+"file": "f28_stats.py"
+},
+{
+"line": 35,
+"why": "special root detection requires revision which may be absent for real roots",
+"file": "f30_cyclonedx.py"
+},
+{
+"line": 209,
+"why": "'$${_context}' should be '${_context}'",
+"file": "f31_target_configuration.py"
+},
+{
+"line": 144,
+"why": "super().do_request_ called from http_request is fine; gz decodes only with decoded_response truthiness",
+"file": "f32__urllib.py"
+},
+{
+"line": 233,
+"why": "set of dtstarts compared after converting; ok; to_rrule modifies until incorrectly",
+"file": "f33_schedules.py"
+},
+{
+"line": 75,
+"why": "unique_id duplicates attribute twice",
+"file": "f34_time.py"
+},
+{
+"line": 110,
+"why": "state[3:5] should be state[2:4] for HHMM",
+"file": "f34_time.py"
+},
+{
+"line": 248,
+"why": "block_text singular only when count==1 fine; '0<n<2' ok",
+"file": "f35_block.py"
+},
+{
+"line": 272,
+"why": "walrus binds comparison result, rank becomes bool not value",
+"file": "f37_deezer.py"
+},
+{
+"line": 261,
+"why": "strip('W/') strips characters not prefix, corrupts etags",
+"file": "f38_cache.py"
+},
+{
+"line": 35,
+"why": "redundant yml check; finds ws without conanws folder name semantics",
+"file": "f40_workspace.py"
+},
+{
+"line": 216,
+"why": "clear loop never updates cursor, infinite loop",
+"file": "f41_entity.py"
+},
+{
+"line": 478,
+"why": "groups original videos instead of visual_units built earlier",
+"file": "f42_video_processing_minicpmv4_6.py"
+},
+{
+"line": 97,
+"why": "logs slack_access_token secret",
+"file": "f43_data_import.py"
+},
+{
+"line": 80,
+"why": "resolved_cert prefers certificates.cert over verify wrongly",
+"file": "f46_publisher.py"
+},
+{
+"line": 27,
+"why": "error check (stop-start)*step<1 wrong for negative step",
+"file": "f47_slice.py"
+},
+{
+"line": 95,
+"why": "stop should use start1+step1*stop2 correct; check stop>stop1",
+"file": "f47_slice.py"
+},
+{
+"line": 70,
+"why": "bisect_left index selection may pick palette smaller than needed",
+"file": "f49_profile_visualize.py"
+},
+{
+"line": 283,
+"why": "power formula should be n**(exp-1) using shape[1]; fine",
+"file": "f50_special.py"
+},
+{
+"line": 267,
+"why": "negative palette should be 255 - i//len, not reversed index division",
+"file": "f51_ImagePalette.py"
+},
+{
+"line": 566,
+"why": "emails includes sender; <=1 check ok",
+"file": "f52_email_mirror.py"
+},
+{
+"line": 280,
+"why": "selection uses 'or max_lower_bound == -inf' acceptable; best_params unset if n_iter",
+"file": "f53__base.py"
+},
+{
+"line": 22,
+"why": "regex omits metacharacters like backslash/quote handling inconsistent with docs",
+"file": "f54_search.py"
+},
+{
+"line": 412,
+"why": "gzip magic check ok; mmap copy logic inverted",
+"file": "f55_scipy_.py"
+},
+{
+"line": 167,
+"why": "count('-')<2 inconsistent with 23.1.0-51-g format (2 dashes) fine",
+"file": "f56_main.py"
+},
+{
+"line": 549,
+"why": "format_quote splits on single newline so paragraphs split per line",
+"file": "f57_fenced_code.py"
+},
+{
+"line": 167,
+"why": "tags_instances queryset re-evaluated after bulk_create excludes new tags from assignment",
+"file": "f58_gift_card_bulk_create.py"
+},
+{
+"line": 49,
+"why": "excess computation removes extra 10%, acceptable",
+"file": "f59__generics.py"
+}
+],
+"list_price_usd": 0.0673475,
+"output_tokens": 3195,
+"input_tokens": 353937,
+"ms": 22446
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "`task.rec and` skips Recommendation.none (falsy), so no prompt choices appear for it."
+}
+],
+"list_price_usd": 0.012228,
+"output_tokens": 338,
+"input_tokens": 2213,
+"ms": 3765
+}

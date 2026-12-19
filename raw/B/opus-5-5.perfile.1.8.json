@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f08_otlp.py",
+"line": 121,
+"why": "event_from_exception missing client_options=get_client().options, so user's client settings are ignored"
+}
+],
+"list_price_usd": 0.069572,
+"output_tokens": 1343,
+"input_tokens": 5340,
+"ms": 10007
+}

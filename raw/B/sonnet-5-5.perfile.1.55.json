@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f55_scipy_.py",
+"line": 349,
+"why": "Dimension names coerced with str(v) instead of passing variable.dims unchanged"
+}
+],
+"list_price_usd": 0.04375999999999999,
+"output_tokens": 1108,
+"input_tokens": 8171,
+"ms": 8593
+}

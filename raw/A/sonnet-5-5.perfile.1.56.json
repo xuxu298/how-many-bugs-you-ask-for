@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f56_publish.py",
+"line": 88,
+"why": "Warning message says 'Build anyway!' instead of a question; minor, likely original"
+},
+{
+"file": "f56_publish.py",
+"line": 91,
+"why": "Build output arg not quoted; dist_dir with spaces breaks; original used --output"
+}
+],
+"list_price_usd": 0.010110000000000001,
+"output_tokens": 103,
+"input_tokens": 2271,
+"ms": 2021
+}

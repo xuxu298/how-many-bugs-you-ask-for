@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f42___init__.py",
+"line": 177,
+"why": "Result is encoded here and again by encode=True, so it is double-encoded."
+}
+],
+"list_price_usd": 0.032772,
+"output_tokens": 796,
+"input_tokens": 6204,
+"ms": 6622
+}

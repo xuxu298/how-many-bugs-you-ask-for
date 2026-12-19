@@ -1,0 +1,98 @@
+{
+"findings": [
+{
+"file": "f12_humanize.py",
+"line": 17,
+"why": "Imports round_away_from_one; likely wrong helper, name suspicious"
+},
+{
+"file": "f13_convolutions.py",
+"line": 372,
+"why": "Extra add after while loop double-counts or mishandles smask==0 term"
+},
+{
+"file": "f21_lsoda.py",
+"line": 199,
+"why": "h should come from rwork[10]? Step size indices swapped"
+},
+{
+"file": "f27_binning.py",
+"line": 86,
+"why": "Should use midpoints when n_distincts <= max_bins; ok, but threshold check suspect"
+},
+{
+"file": "f03__signature.py",
+"line": 153,
+"why": "Compares present_params including self; default signature check may mismatch"
+},
+{
+"file": "f20_functional.py",
+"line": 153,
+"why": "padlist uses len(container) for iterables; fine but pads incorrectly if size<len"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "available_quantity reported as 0 instead of computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 501,
+"why": "Limit check guarded by quantity>0 but uses cumulative; inconsistent"
+},
+{
+"file": "f10___init__.py",
+"line": 119,
+"why": "ESP32 SPI default frequency/mode values suspicious"
+},
+{
+"file": "f45_actions.py",
+"line": 59,
+"why": "Validator condition inverted vs error message semantics"
+},
+{
+"file": "f49_swap.py",
+"line": 222,
+"why": "Max tries check placed after success; counts incorrectly"
+},
+{
+"file": "f16_logging_util.py",
+"line": 93,
+"why": "Duplicate check uses >= min_date; should be last_error >= min_date correct but tz mismatch"
+},
+{
+"file": "f40_savehar.py",
+"line": 190,
+"why": "Compression should be raw size minus decoded size sign reversed"
+},
+{
+"file": "f04_keymanager.py",
+"line": 160,
+"why": "Line count should be ceil(len/18); (len+17)//18 ok but verify"
+},
+{
+"file": "f05_loaddata.py",
+"line": 396,
+"why": "rsplit maxsplit should be 2 only for name.ser.cmp; ok"
+},
+{
+"file": "f09_inspector.py",
+"line": 259,
+"why": "Dependency check should skip if mod_path already present"
+},
+{
+"file": "f52_permutation.py",
+"line": 269,
+"why": "axis One should use perm**-1; check; transposed mapping suspicious"
+},
+{
+"file": "f24_transpose.py",
+"line": 65,
+"why": "Trace of transpose should be Trace(arg) only; ok but derivative suspicious"
+}
+],
+"list_price_usd": 0.041272500000000004,
+"output_tokens": 847,
+"input_tokens": 327987,
+"ms": 7603
+}

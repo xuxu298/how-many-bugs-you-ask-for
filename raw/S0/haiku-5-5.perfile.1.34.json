@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "list has no join method; error path raises AttributeError instead of self.fail"
+},
+{
+"file": "f34_worker.py",
+"line": 359,
+"why": "None disable_prefetch not popped, so it leaks into Worker kwargs"
+}
+],
+"list_price_usd": 0.0028062,
+"output_tokens": 2846,
+"input_tokens": 6917,
+"ms": 12137
+}

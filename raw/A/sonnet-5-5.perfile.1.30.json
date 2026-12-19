@@ -1,0 +1,28 @@
+{
+"findings": [
+{
+"file": "f30_config.py",
+"line": 53,
+"why": "Minimal schema requires id; it should be optional, so fallback config fails."
+},
+{
+"file": "f30_config.py",
+"line": 54,
+"why": "Minimal schema requires alias; it should be optional."
+},
+{
+"file": "f30_config.py",
+"line": 91,
+"why": "CONF_ID is required in the platform schema; it should be optional."
+},
+{
+"file": "f30_config.py",
+"line": 92,
+"why": "CONF_ALIAS is required in the platform schema; it should be optional."
+}
+],
+"list_price_usd": 0.045804,
+"output_tokens": 1378,
+"input_tokens": 8007,
+"ms": 9868
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f21_diadefslib.py",
+"line": 122,
+"why": "startswith without dot matches sibling packages, e.g. 'pkg' matches 'pkg2'"
+}
+],
+"list_price_usd": 0.0035442,
+"output_tokens": 4912,
+"input_tokens": 5442,
+"ms": 20003
+}

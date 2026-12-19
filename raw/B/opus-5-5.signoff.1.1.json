@@ -1,0 +1,98 @@
+{
+"findings": [
+{
+"line": 190,
+"why": "General-order vector norm skips _ravel, returning 2-D np.matrix for spmatrix input",
+"file": "f03__norm.py"
+},
+{
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes get wrong root",
+"file": "f19_profile_loader.py"
+},
+{
+"line": 424,
+"why": "open_metadata not used as context manager; PDF/A metadata never written",
+"file": "f24_tesseract.py"
+},
+{
+"line": 577,
+"why": "Iterates labels dict without .items(); unpacking string keys fails",
+"file": "f27_cloud_logging_task_handler.py"
+},
+{
+"line": 225,
+"why": "SPDX expression nested under 'license'; CycloneDX requires top-level 'expression' entry",
+"file": "f30_cyclonedx.py"
+},
+{
+"line": 209,
+"why": "Double '$' makes context comparison always differ, wiping existing exe configurations",
+"file": "f31_target_configuration.py"
+},
+{
+"line": 110,
+"why": "Time is HHMM without separator; minutes should be state[2:4]",
+"file": "f34_time.py"
+},
+{
+"line": 272,
+"why": "Walrus precedence assigns boolean to rank, so stored rank is always 1",
+"file": "f37_deezer.py"
+},
+{
+"line": 278,
+"why": "deezer_updated set after item.store(), so it is never persisted",
+"file": "f37_deezer.py"
+},
+{
+"line": 110,
+"why": "Only newest entry tried; corrupted one hides older entries, empty directory crashes",
+"file": "f39_cache.py"
+},
+{
+"line": 218,
+"why": "git.folder is relative target, ignoring cwd; should be dst_path",
+"file": "f40_workspace.py"
+},
+{
+"line": 217,
+"why": "Cursor never updated in loop, causing infinite loop when scan continues",
+"file": "f41_entity.py"
+},
+{
+"line": 478,
+"why": "Groups raw videos instead of visual_units, ignoring stacked composite frames",
+"file": "f42_video_processing_minicpmv4_6.py"
+},
+{
+"line": 74,
+"why": "Stepped slice length uses floor, not ceiling, dropping last row (also columns)",
+"file": "f47_slice.py"
+},
+{
+"line": 421,
+"why": "Groups by repr of whole record instead of task, so tasks never aggregate",
+"file": "f49_profile_visualize.py"
+},
+{
+"line": 407,
+"why": "Trace of square MatrixUnit returns zero even when i equals j",
+"file": "f50_special.py"
+},
+{
+"line": 78,
+"why": "getpalette omits rawmode, defaulting to RGB; wrong stride for RGBA/CMYK palettes",
+"file": "f51_ImagePalette.py"
+},
+{
+"line": 173,
+"why": "set() removes existing gift cards from pre-existing tags; should use add()",
+"file": "f58_gift_card_bulk_create.py"
+}
+],
+"list_price_usd": 0.7759542,
+"output_tokens": 35258,
+"input_tokens": 353933,
+"ms": 267669
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f06_utils.py",
+"line": 241,
+"why": "Fallback hardcodes utf-8 instead of detected encoding; malformed UTF-16 files become garbage"
+}
+],
+"list_price_usd": 0.077,
+"output_tokens": 1260,
+"input_tokens": 6476,
+"ms": 9729
+}

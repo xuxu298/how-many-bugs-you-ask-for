@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "Pops embed module unconditionally, dropping it from the plan when lm_head isn't keep_full_weight."
+}
+],
+"list_price_usd": 0.03866,
+"output_tokens": 1298,
+"input_tokens": 6421,
+"ms": 9734
+}

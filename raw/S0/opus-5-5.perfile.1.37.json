@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f37_cosmosdbsql.py",
+"line": 191,
+"why": "CreateDocument raises 409 on existing key; state updates need UpsertDocument"
+}
+],
+"list_price_usd": 0.05286400000000001,
+"output_tokens": 1128,
+"input_tokens": 3789,
+"ms": 9576
+}

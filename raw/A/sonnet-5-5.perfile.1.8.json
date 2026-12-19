@@ -1,0 +1,28 @@
+{
+"findings": [
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage should use the SYS voltage register, not VINDPM_STATUS."
+},
+{
+"file": "f08___init__.py",
+"line": 60,
+"why": "Charge current decode likely needs mask 0x7F; the default may be fine, but the base is missing."
+},
+{
+"file": "f08___init__.py",
+"line": 68,
+"why": "Precharge current field mask/shift suspect; the precharge field is the upper nibble, so shift=4 is fine but the mask may be wrong."
+},
+{
+"file": "f08___init__.py",
+"line": 77,
+"why": "sensor_schema uses a nonexistent 'kind' parameter; voltage sensors need unit and device_class."
+}
+],
+"list_price_usd": 0.013012,
+"output_tokens": 240,
+"input_tokens": 2654,
+"ms": 3301
+}

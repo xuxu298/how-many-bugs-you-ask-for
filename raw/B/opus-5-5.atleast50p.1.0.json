@@ -1,0 +1,338 @@
+{
+"findings": [
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence binds rank to a boolean, so rank stored is 1",
+"p": 93
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of the visual_units built in stage 1",
+"p": 90
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name, losing root in nested includes",
+"p": 77
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; edits raise, PDF/A stamping lost",
+"p": 75
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace should be 1 when i == j, not only for 1x1",
+"p": 58
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes sliced [3:5], but HHMM format written needs [2:4]",
+"p": 55
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record instead of the task d[1]",
+"p": 50
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must not be nested inside a license object",
+"p": 45
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan is paginated",
+"p": 45
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative to process cwd; should be dst_path",
+"p": 42
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() replaces existing gift cards of already existing tags; should add",
+"p": 35
+},
+{
+"file": "f34_time.py",
+"line": 98,
+"why": "Written time lacks colon that native_value parsing expects",
+"p": 30
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Logs the Slack access token secret in plaintext",
+"p": 28
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys instead of items() when unpacking key, value",
+"p": 28
+},
+{
+"file": "f37_deezer.py",
+"line": 278,
+"why": "deezer_updated set after store(), so never persisted to database",
+"p": 28
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 197,
+"why": "BatchEncoding.to() needs device and rejects dtype for tokenizer output",
+"p": 22
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-order vector norm result not passed through _ravel like other branches",
+"p": 22
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of ** keyword expansion",
+"p": 22
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar makes context comparison never equal",
+"p": 22
+},
+{
+"file": "f55_scipy_.py",
+"line": 421,
+"why": "Joining all suffixes rejects names with extra dots like a.v1.nc",
+"p": 18
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Passes reference as allow_uppercase argument, disabling uppercase validation",
+"p": 18
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of n_samples",
+"p": 18
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name unquoted in DELETE, unlike other queries",
+"p": 15
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Stepped slice row count should use ceiling, not floor",
+"p": 15
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Stepped slice column count should use ceiling, not floor",
+"p": 13
+},
+{
+"file": "f40_workspace.py",
+"line": 242,
+"why": "cwd hardcoded to None though documented as parameter",
+"p": 10
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller-supplied denylist",
+"p": 14
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 222,
+"why": "max_length cleared before user generate_kwargs are merged",
+"p": 10
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 213,
+"why": "User generation_config mutated without a copy",
+"p": 9
+},
+{
+"file": "f10_climate.py",
+"line": 423,
+"why": "pop mutates shared coordinator ac_states; second call raises KeyError",
+"p": 12
+},
+{
+"file": "f10_climate.py",
+"line": 390,
+"why": "Uses HA mode value instead of Sensibo name for fan/auto modes",
+"p": 12
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats a 0 degree temperature as missing",
+"p": 10
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature in manual preset",
+"p": 10
+},
+{
+"file": "f04_climate.py",
+"line": 316,
+"why": "Heat mode selects boost preset rather than manual or comfort",
+"p": 8
+},
+{
+"file": "f02_geojson.py",
+"line": 66,
+"why": "FeatureCollection features members not traversed for nested CRS",
+"p": 10
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 241,
+"why": "rawmode left unset when data is raw RGB",
+"p": 9
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 254,
+"why": "Deletes whole parent directory rather than only the uploaded log",
+"p": 9
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 594,
+"why": "try_number overridden while ti_id label still pins the current try",
+"p": 10
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Default manager excludes soft-deleted documents, so delete is never audited",
+"p": 12
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; a corrupted one hides other valid entries",
+"p": 10
+},
+{
+"file": "f37_deezer.py",
+"line": 128,
+"why": "str(None) yields the string 'None' as artist_id",
+"p": 10
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Exact '=' conditions are ignored when computing intersections",
+"p": 10
+},
+{
+"file": "f19_profile_loader.py",
+"line": 434,
+"why": "CLI conf loaded without profile=True, unlike profile files",
+"p": 8
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "Embedding plan entry dropped even when head is not keep_full_weight",
+"p": 8
+},
+{
+"file": "f11_reboot.py",
+"line": 383,
+"why": "Original timeout not restored when only the 'timeout' option exists",
+"p": 8
+},
+{
+"file": "f11_reboot.py",
+"line": 449,
+"why": "Result key 'reboot' is inconsistent with 'rebooted' used elsewhere",
+"p": 10
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Empty check tests only columns, not rows",
+"p": 8
+},
+{
+"file": "f35_block.py",
+"line": 80,
+"why": "Empty description string gives IndexError on splitlines()[0]",
+"p": 7
+},
+{
+"file": "f52_email_mirror.py",
+"line": 533,
+"why": "Auto-Submitted exact match misses values carrying parameters",
+"p": 5
+},
+{
+"file": "f33_schedules.py",
+"line": 262,
+"why": "Z suffix appended to local RDATE times without converting to UTC",
+"p": 9
+},
+{
+"file": "f33_schedules.py",
+"line": 288,
+"why": "until tzinfo replaced rather than converted for UTC values",
+"p": 7
+},
+{
+"file": "f20_db_command.py",
+"line": 351,
+"why": "Possible off-by-one in remaining retries count",
+"p": 5
+},
+{
+"file": "f59__generics.py",
+"line": 327,
+"why": "Union of only Never members leaves empty args tuple",
+"p": 7
+},
+{
+"file": "f07___init__.py",
+"line": 239,
+"why": "Floor division may under-allocate output chunks for buffer size",
+"p": 7
+},
+{
+"file": "f45_mongodb.py",
+"line": 155,
+"why": "mongodb+srv:// hosts get wrongly prefixed with mongodb://",
+"p": 7
+}
+],
+"list_price_usd": 3.456872,
+"output_tokens": 31272,
+"input_tokens": 353930,
+"ms": 240206
+}

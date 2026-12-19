@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f55__decomp_cholesky.py",
+"line": 296,
+"why": "dtypes swapped: eye should use c.dtype, ones should use b1.dtype"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Error message reports info instead of -info for the illegal argument number"
+}
+],
+"list_price_usd": 0.046556,
+"output_tokens": 914,
+"input_tokens": 9355,
+"ms": 7162
+}

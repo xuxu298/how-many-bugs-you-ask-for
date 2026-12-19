@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by whole record repr, not task; should use repr(d[1])"
+}
+],
+"list_price_usd": 0.124952,
+"output_tokens": 3304,
+"input_tokens": 7360,
+"ms": 26383
+}

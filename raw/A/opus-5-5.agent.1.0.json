@@ -1,0 +1,48 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls self._extract_desktop, which is not defined; raises AttributeError for boosty embeds"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "All-missing feature leaves empty col_data; distinct_mask[0] raises IndexError"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel threshold is None"
+},
+{
+"file": "f44___init__.py",
+"line": 364,
+"why": "--set callback option lacks type=\"string\"; value is None and _store_dict crashes"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 126,
+"why": "Clockwise hue can go negative; not wrapped modulo 1 before hsv_to_rgb"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Processed images use data_format, but sizes are read with input_data_format"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on raw array_like input; lists raise AttributeError"
+}
+],
+"list_price_usd": 3.8790163999999994,
+"output_tokens": 41420,
+"input_tokens": 1306534,
+"ms": 311437
+}

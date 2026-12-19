@@ -1,0 +1,28 @@
+{
+"findings": [
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Labels are keyed by coord_name; self.dim raises KeyError when names differ"
+},
+{
+"file": "f14_range_index.py",
+"line": 469,
+"why": "Parent sel expects labels keyed by coord_name, not dimension name"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords returns dict keyed by coord_name; self.dim raises KeyError when different"
+},
+{
+"file": "f14_range_index.py",
+"line": 421,
+"why": "Negative or boolean array indexers not normalized, producing wrong coordinate values"
+}
+],
+"list_price_usd": 0.11510000000000001,
+"output_tokens": 2663,
+"input_tokens": 7731,
+"ms": 20416
+}

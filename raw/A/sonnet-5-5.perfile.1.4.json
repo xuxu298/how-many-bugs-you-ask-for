@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "samefile on a file target (possibly nonexistent) is the wrong condition; the keys-dir join is skipped or raises."
+}
+],
+"list_price_usd": 0.032446,
+"output_tokens": 1277,
+"input_tokens": 4920,
+"ms": 10469
+}

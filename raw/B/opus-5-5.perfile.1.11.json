@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f11_reboot.py",
+"line": 422,
+"why": "Missing self._supports_async = True; async reboot tasks fail in base run()"
+}
+],
+"list_price_usd": 0.133308,
+"output_tokens": 2803,
+"input_tokens": 9657,
+"ms": 19993
+}

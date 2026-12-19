@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Bytes indexing yields int, never equals \"#\"; comments treated as paths"
+}
+],
+"list_price_usd": 0.061203999999999995,
+"output_tokens": 1611,
+"input_tokens": 3624,
+"ms": 12507
+}

@@ -1,0 +1,33 @@
+{
+"findings": [
+{
+"file": "f15_media_player.py",
+"line": 158,
+"why": "Heartbeat interval should be tied to timeout minus one; verify (2 min expected)"
+},
+{
+"file": "f15_media_player.py",
+"line": 182,
+"why": "Python 2 style except without parentheses; should be a tuple"
+},
+{
+"file": "f15_media_player.py",
+"line": 287,
+"why": "Truthiness check on idx drops valid input; should compare to None"
+},
+{
+"file": "f15_media_player.py",
+"line": 315,
+"why": "Volume scaling: amp_vol conversion may be wrong; also float(volume) at 274 lacks /100 scaling"
+},
+{
+"file": "f15_media_player.py",
+"line": 274,
+"why": "Amp volume 0-100 returned unscaled; HA expects 0..1"
+}
+],
+"list_price_usd": 0.028126,
+"output_tokens": 265,
+"input_tokens": 6370,
+"ms": 3527
+}

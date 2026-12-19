@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f20_functional.py",
+"line": 203,
+"why": "Stores iterable, not iter(it); partially consumed non-iterators (range, set) restart, duplicating elements"
+}
+],
+"list_price_usd": 0.11590400000000001,
+"output_tokens": 2604,
+"input_tokens": 7979,
+"ms": 21888
+}

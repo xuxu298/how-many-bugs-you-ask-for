@@ -1,0 +1,138 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 56,
+"why": "Regex has no group for port separately; groups() returns hostname, port correctly but ipv6 fine; trusted check ignores port"
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "Scheme discarded; uscheme never set from URL"
+},
+{
+"file": "f10_redirect.py",
+"line": 162,
+"why": "Cookie kept when redirect scheme is https even on host downgrade logic wrong"
+},
+{
+"file": "f22_chordal.py",
+"line": 241,
+"why": "Clique yield condition inverted; should be not new >= wanna_be check on subset"
+},
+{
+"file": "f25_pytree.py",
+"line": 344,
+"why": "next_map[id(before)] with before None corrupts map when inserting first child"
+},
+{
+"file": "f25_pytree.py",
+"line": 410,
+"why": "_next[id(current)] fails on empty children; also stale"
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f mapped to EllipticE instead of EllipticF"
+},
+{
+"file": "f36_structuralholes.py",
+"line": 203,
+"why": "Borgatti formula uses len(E) correct; but ego_graph undirected ok"
+},
+{
+"file": "f43_capacityscaling.py",
+"line": 390,
+"why": "Potential update sign: should be d_u - d_t applied only when d_u<d_t"
+},
+{
+"file": "f44_random_sequence.py",
+"line": 58,
+"why": "Tree condition should be 2n - sum == 2 ok; zeta check wrong for single node"
+},
+{
+"file": "f53_hits_alg.py",
+"line": 139,
+"why": "Unnormalized branch should also scale h; h already max-normalized ok"
+},
+{
+"file": "f40_refine.py",
+"line": 188,
+"why": "Odd terms parity logic: terms -= odd_terms in both branches fine; coeff mod wrong"
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "line is bytes; comparing to str '#' never true"
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "Slot GC compares lastseen+delay to mintime; inverted age check"
+},
+{
+"file": "f58_http_writer.py",
+"line": 214,
+"why": "Length clipping condition off; should discard when chunk exceeds remaining length"
+},
+{
+"file": "f59_files.py",
+"line": 93,
+"why": "max by parts picks deepest common parent; ok but tie ordering"
+},
+{
+"file": "f20_text.py",
+"line": 135,
+"why": "Truncation check should be remaining <= data_len boundary"
+},
+{
+"file": "f54_time.py",
+"line": 108,
+"why": "sleep_end update should pass duration (end minus start), not end UTC minutes"
+},
+{
+"file": "f16_multi.py",
+"line": 201,
+"why": "EPERM treated as dead process"
+},
+{
+"file": "f12_exceptions.py",
+"line": 531,
+"why": "for-else try-except-raise reported even after break resets"
+},
+{
+"file": "f31_info.py",
+"line": 138,
+"why": "List joined then overwritten by raw list value"
+},
+{
+"file": "f05_TgaImagePlugin.py",
+"line": 158,
+"why": "Footer seek relative; fine but orientation args swapped in raw tile"
+},
+{
+"file": "f30_resolver.py",
+"line": 191,
+"why": "INNER branch only set when kind INNER; columns unbound otherwise"
+},
+{
+"file": "f07___init__.py",
+"line": 183,
+"why": "find returns -1 gives +1 ok; header kept; skip first line misses empty"
+},
+{
+"file": "f27_switch.py",
+"line": 45,
+"why": "Guest detection wifi_index==wifi_count wrong for single network"
+},
+{
+"file": "f21_diadefslib.py",
+"line": 125,
+"why": "Depth comparison should be relative to base depth correctly"
+}
+],
+"list_price_usd": 1.338502,
+"output_tokens": 1229,
+"input_tokens": 331554,
+"ms": 19263
+}

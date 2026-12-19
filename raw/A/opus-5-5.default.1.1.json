@@ -1,0 +1,48 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold skipped when channel threshold is None (wrongly nested)"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity, not cumulative_quantity, ignoring existing lines when not replacing"
+},
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "Callback option lacks type=\"string\", so value is None and split crashes"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls undefined method _extract_desktop; should re-run _real_extract"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites outer required_fields, corrupting checks for later sibling properties"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad never stored on self; self.do_pad lookup later raises AttributeError"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on array_like input; lists crash, should use c.shape"
+}
+],
+"list_price_usd": 0.6513042,
+"output_tokens": 29285,
+"input_tokens": 327983,
+"ms": 220730
+}

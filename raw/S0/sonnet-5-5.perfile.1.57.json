@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f57_entity.py",
+"line": 96,
+"why": "Tool result serialized from nonexistent content.result.data/error instead of content.tool_result."
+}
+],
+"list_price_usd": 0.035676,
+"output_tokens": 764,
+"input_tokens": 7010,
+"ms": 6924
+}

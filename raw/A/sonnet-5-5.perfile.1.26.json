@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "type(value)(generator) breaks for namedtuples, which need unpacked positional args"
+}
+],
+"list_price_usd": 0.028825999999999997,
+"output_tokens": 663,
+"input_tokens": 5550,
+"ms": 5910
+}

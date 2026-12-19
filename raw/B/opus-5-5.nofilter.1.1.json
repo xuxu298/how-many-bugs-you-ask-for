@@ -1,0 +1,128 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-order vector norm result not raveled; returns 2-D matrix for spmatrix"
+},
+{
+"file": "f03__norm.py",
+"line": 148,
+"why": "arpack solver rejects integer dtypes; lobpcg supports all dtypes"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Home preset overwrites target temperature with current temperature"
+},
+{
+"file": "f10_climate.py",
+"line": 390,
+"why": "Uses HA mode value, not Sensibo name; heat_cool/fan_only never found"
+},
+{
+"file": "f12___init__.py",
+"line": 65,
+"why": "Experimental names in __all__ make star import raise ImportError"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose root name"
+},
+{
+"file": "f20_db_command.py",
+"line": 351,
+"why": "Remaining retries off by one; total attempts are 1 + retries"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; edits raise, PDF/A stamping fails"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys instead of labels.items(); unpacking fails"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level, not nested under license"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Double dollar in $${_context} makes context comparison always differ"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Minutes sliced as [3:5] but time format written is HHMM"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence assigns boolean to rank, so rank stored is always 1"
+},
+{
+"file": "f37_deezer.py",
+"line": 278,
+"why": "deezer_updated set after item.store(), so it is not persisted"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; corrupted newest hides other valid cache entries"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, wrong when cwd differs from process cwd"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Passes reference as allow_uppercase argument, disabling uppercase validation"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when scan needs multiple pages"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record instead of task d[1]"
+},
+{
+"file": "f50_special.py",
+"line": 407,
+"why": "Trace of square MatrixUnit should be 1 when i == j"
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 78,
+"why": "getpalette called without matching rawmode; RGBA palettes decoded with wrong stride"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() replaces existing tag's gift cards; should add new ones"
+},
+{
+"file": "f59__generics.py",
+"line": 156,
+"why": "Registers in caller module, not created_model.__module__; pickling lookup fails"
+}
+],
+"list_price_usd": 0.7213468000000001,
+"output_tokens": 32528,
+"input_tokens": 353896,
+"ms": 248961
+}

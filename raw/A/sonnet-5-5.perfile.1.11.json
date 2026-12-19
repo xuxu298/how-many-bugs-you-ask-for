@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Nested loop overwrites required_fields, corrupting null-typing checks for later sibling properties"
+}
+],
+"list_price_usd": 0.02699,
+"output_tokens": 591,
+"input_tokens": 5271,
+"ms": 5123
+}

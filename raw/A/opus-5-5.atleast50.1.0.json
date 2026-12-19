@@ -1,0 +1,268 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check wrongly nested under channel threshold condition"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity, not cumulative_quantity, ignoring existing checkout lines"
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Global threshold compares quantity instead of cumulative_quantity"
+},
+{
+"file": "f27_binning.py",
+"line": 346,
+"why": "is_categorical_ not passed to _map_to_bins; categorical features binned as numeric"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls _extract_desktop, which is not defined; should be _real_extract"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on array_like input; lists fail, should use c.shape"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "Negative info printed without negation in the error message"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Images already converted to data_format, but size read with input_data_format"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad constructor argument is never stored on self"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "Falls back to self.do_pad, which is never set"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 411,
+"why": "Padding is called without data_format, so the layout must be inferred"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani uses Latin script; bidi should be False"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose returns the argument's derivative without transposing"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords is keyed by coord_name, not dim"
+},
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Labels looked up by dim although coord_name may differ"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites parent's required_fields, corrupting checks for later sibling properties"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "allow_none_with_default not propagated to nested properties"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id against source"
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "Explicit argminmax returns data-array position, not flattened matrix index"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 87,
+"why": "Prefix chunk skipped without updating the stored frame offset"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 148,
+"why": "Rewind resets offset to 128, ignoring any prefix chunk"
+},
+{
+"file": "f38_client_proto.py",
+"line": 406,
+"why": "Parser tail is silently dropped when connection is not upgraded"
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content size should be decoded size, not compressed body size"
+},
+{
+"file": "f51_sqlite.py",
+"line": 261,
+"why": "Outer ORDER merged into inner LIMIT query changes semantics"
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing directory yields in-memory index rather than creating a persistent one"
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Updating an existing key at the limit evicts an unrelated entry"
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "No continue after parse failure; lines is left undefined"
+},
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "samefile raises if the target keyfile does not exist yet"
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage decoded from VINDPM status register, possibly wrong register"
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 224,
+"why": "Selected database option is ignored when creating the superuser"
+},
+{
+"file": "f01_wsgi.py",
+"line": 448,
+"why": "URL scheme stored as network protocol name"
+},
+{
+"file": "f20_functional.py",
+"line": 215,
+"why": "Length hint ignores already consumed items and may lack the method"
+},
+{
+"file": "f20_functional.py",
+"line": 311,
+"why": "Re-iterable source would duplicate already consumed elements"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 312,
+"why": "Uses source of fn's class after TypeError, not the function's own"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 241,
+"why": "Adding _None to a compound policy appends it instead of no-op"
+},
+{
+"file": "f49_swap.py",
+"line": 208,
+"why": "Continue skips attempt counter, so max_tries may never trigger"
+},
+{
+"file": "f49_swap.py",
+"line": 215,
+"why": "Same-target continue skips n increment, possible infinite loop"
+},
+{
+"file": "f49_swap.py",
+"line": 338,
+"why": "Continue without incrementing n can loop forever on star graphs"
+},
+{
+"file": "f47_attachments.py",
+"line": 278,
+"why": "exclude with both conditions may miss attachments having only one relation"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Generator passed to the type constructor breaks namedtuples"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 231,
+"why": "DTensor id mixes local storage pointer with global nbytes"
+},
+{
+"file": "f22_helper.py",
+"line": 56,
+"why": "Equality only checked when the length check fails; equal-length differences pass"
+},
+{
+"file": "f00_scrub.py",
+"line": 103,
+"why": "Deletes tags while iterating over keys of the same mapping"
+},
+{
+"file": "f09_inspector.py",
+"line": 212,
+"why": "context_file may be None here, unlike the guarded importfrom branch"
+},
+{
+"file": "f06_utils.py",
+"line": 136,
+"why": "Missing MULTILINE flag strips trailing whitespace only at end of text"
+},
+{
+"file": "f25_ops.py",
+"line": 587,
+"why": "Unary operator return type is int even for float operands"
+},
+{
+"file": "f16_logging_util.py",
+"line": 240,
+"why": "Missing payload key in POST raises inside the formatter"
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "Last positional argument may be an expiry option, not the value"
+},
+{
+"file": "f18_document_exporter.py",
+"line": 541,
+"why": "Stem-based thumbnail names can collide for documents differing only by extension"
+},
+{
+"file": "f13_convolutions.py",
+"line": 99,
+"why": "SymPy Integer is not int, so the integer path is skipped"
+},
+{
+"file": "f23__typing_extra.py",
+"line": 251,
+"why": "MRO slice drops the last base, unlike get_cls_type_hints"
+}
+],
+"list_price_usd": 3.187456,
+"output_tokens": 28166,
+"input_tokens": 328018,
+"ms": 210473
+}

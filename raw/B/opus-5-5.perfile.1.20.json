@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f20_db_command.py",
+"line": 98,
+"why": "str(url) exposes plaintext database password in logs; should use repr/masked URL"
+},
+{
+"file": "f20_db_command.py",
+"line": 194,
+"why": "str(url) exposes plaintext database password in downgrade log; should be masked"
+}
+],
+"list_price_usd": 0.09315200000000001,
+"output_tokens": 1606,
+"input_tokens": 7630,
+"ms": 12844
+}

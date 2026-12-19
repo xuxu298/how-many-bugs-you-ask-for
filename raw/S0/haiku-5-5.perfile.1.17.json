@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f17_proxyauth.py",
+"line": 296,
+"why": "ldap3 Connection is always truthy; failed bind still returns True"
+}
+],
+"list_price_usd": 0.003970400000000001,
+"output_tokens": 5976,
+"input_tokens": 4913,
+"ms": 23247
+}

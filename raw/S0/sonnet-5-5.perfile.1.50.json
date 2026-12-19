@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "File opened in binary mode, so line[0] is an int and never equals \"#\"; comments are not skipped."
+}
+],
+"list_price_usd": 0.020838,
+"output_tokens": 633,
+"input_tokens": 3628,
+"ms": 6102
+}

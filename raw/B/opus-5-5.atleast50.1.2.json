@@ -1,0 +1,278 @@
+{
+"findings": [
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos; the visual_units built in stage 1 are ignored"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence makes rank a boolean, so stored rank is 1"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; PDF/A metadata never written"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "HHMM has no colon; minutes slice should be [2:4]"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name; nested includes lose root"
+},
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-order vector norm result not passed through _ravel"
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "MatrixUnit trace should be 1 when i == j, not only 1x1"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop; infinite loop when nonzero"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignores cwd; should be dst_path"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level, not nested under license"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing gift cards from the tag; should add()"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys as pairs; missing .items()"
+},
+{
+"file": "f04_climate.py",
+"line": 297,
+"why": "Target temperature set from current temperature instead of target temperature"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Extra $ makes context comparison always differ"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Slack access token is written to logs"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "Constraint dict passed positionally to partial instead of as keywords"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "Reference passed as allow_uppercase argument, disabling lowercase validation"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "store() called before deezer_updated is set, so timestamp not persisted"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 521,
+"why": "Permute puts time last, interleaving frames' patches on flatten"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Empty directory gives None entry; corrupted newest entry skips older ones"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Reads s[14] without tile offset i; always uses first tile"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 196,
+"why": "JPEG table index ignores tile offset i"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 190,
+"why": "Fill colour slice ignores tile offset i"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Row count with step should round up, not floor"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Column count with step should round up, not floor"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message reports n_components instead of n_samples"
+},
+{
+"file": "f41_entity.py",
+"line": 212,
+"why": "Delete called with no keys when scan page is empty"
+},
+{
+"file": "f41_entity.py",
+"line": 466,
+"why": "Table name unquoted, unlike all other queries"
+},
+{
+"file": "f11_reboot.py",
+"line": 415,
+"why": "Timeout while validating still reports rebooted True"
+},
+{
+"file": "f11_reboot.py",
+"line": 449,
+"why": "Result key 'reboot' should be 'rebooted'"
+},
+{
+"file": "f10_climate.py",
+"line": 183,
+"why": "Truthiness check treats a temperature of 0 as missing"
+},
+{
+"file": "f10_climate.py",
+"line": 423,
+"why": "Mutates shared ac_states; second call raises KeyError on timestamp"
+},
+{
+"file": "f10_climate.py",
+"line": 498,
+"why": "Low threshold conversion depends only on high state's unit"
+},
+{
+"file": "f17_scrubber.py",
+"line": 85,
+"why": "In-place += mutates the caller's denylist"
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip removes characters from both ends, not the W/ prefix"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 162,
+"why": "getattr on dict semantic_config always returns the default"
+},
+{
+"file": "f25_text_to_audio.py",
+"line": 307,
+"why": "generate_kwargs may be None when assigning assistant_model"
+},
+{
+"file": "f26_version_range.py",
+"line": 242,
+"why": "Intersection drops '=' and '*' conditions entirely"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 226,
+"why": "Offset of 1 may misplace bars relative to worker rows"
+},
+{
+"file": "f55_scipy_.py",
+"line": 421,
+"why": "Joining all suffixes rejects names such as data.2020.nc"
+},
+{
+"file": "f45_mongodb.py",
+"line": 155,
+"why": "mongodb+srv host URIs get wrongly prefixed and given a port"
+},
+{
+"file": "f33_schedules.py",
+"line": 262,
+"why": "Appends Z to local RDATEs without converting to UTC"
+},
+{
+"file": "f33_schedules.py",
+"line": 267,
+"why": "Appends Z to local EXDATEs without converting to UTC"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 254,
+"why": "Can delete the whole base log folder when parent equals base"
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 133,
+"why": "Soft-deleted documents excluded, so delete audit entries are never logged"
+},
+{
+"file": "f09_watermarking.py",
+"line": 168,
+"why": "LRU cache keyed on fresh tensor identity never hits"
+},
+{
+"file": "f01_weighted.py",
+"line": 264,
+"why": "skipna not forwarded to the mean used for demeaning"
+},
+{
+"file": "f35_block.py",
+"line": 80,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f35_block.py",
+"line": 522,
+"why": "Empty description makes splitlines()[0] raise IndexError"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Only columns checked for emptiness; zero-row blocks pass"
+},
+{
+"file": "f37_deezer.py",
+"line": 128,
+"why": "Missing artist id becomes the string 'None'"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 66,
+"why": "Include directories unquoted; paths with spaces or lists break"
+},
+{
+"file": "f02_geojson.py",
+"line": 28,
+"why": "'mysql' looks out of place among trusted CRS authorities"
+},
+{
+"file": "f46_publisher.py",
+"line": 63,
+"why": "Explicit username is overwritten when only the password is missing"
+}
+],
+"list_price_usd": 3.40518,
+"output_tokens": 28699,
+"input_tokens": 353901,
+"ms": 219004
+}

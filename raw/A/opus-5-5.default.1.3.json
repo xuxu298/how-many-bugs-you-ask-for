@@ -1,0 +1,63 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls self._extract_desktop, which is not defined; should re-run _real_extract"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites required_fields, so later sibling properties use the nested required list"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Scalar derivative of a transpose is returned without being transposed"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "IndexError when column is entirely missing and col_data is empty"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold is skipped when channel threshold is None"
+},
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "--set callback lacks type=\"string\", so value is None and crashes"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 126,
+"why": "Negative clockwise hue is not wrapped modulo 1 before hsv_to_rgb"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 372,
+"why": "self.do_pad is never set in __init__; constructor do_pad is ignored"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Processed images use data_format, but sizes are read with input_data_format"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on array_like input; lists fail, should use c.shape"
+}
+],
+"list_price_usd": 0.6073642,
+"output_tokens": 27088,
+"input_tokens": 327983,
+"ms": 206782
+}

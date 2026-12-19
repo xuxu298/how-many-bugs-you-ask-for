@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation.none is falsy (0), so choices are hidden when no recommendation exists"
+}
+],
+"list_price_usd": 0.029084,
+"output_tokens": 571,
+"input_tokens": 2209,
+"ms": 9465
+}

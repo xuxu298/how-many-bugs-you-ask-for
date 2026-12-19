@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Compares bytes element (int) to str, so comment lines are never skipped"
+}
+],
+"list_price_usd": 0.0018206,
+"output_tokens": 2182,
+"input_tokens": 3649,
+"ms": 11126
+}

@@ -1,0 +1,108 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General ord path skips _ravel, so spmatrix input returns a 2-D matrix"
+},
+{
+"file": "f03__norm.py",
+"line": 148,
+"why": "arpack svds fails for integer dtypes or min dimension of 1"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name, not root_profile_name; nested includes lose the real root"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; PDF/A metadata never gets written"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates dict keys instead of labels.items(); unpacking key/value fails"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression must be top-level {'expression': ...}, not nested under 'license'"
+},
+{
+"file": "f31_target_configuration.py",
+"line": 209,
+"why": "Extra '$' makes context comparison always unequal, so configurations are always reset"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Times are written as HHMM without colon; minutes should be state[2:4]"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence assigns boolean to rank, so stored rank is always 1"
+},
+{
+"file": "f37_deezer.py",
+"line": 277,
+"why": "item.store() runs before deezer_updated is set, so timestamp is not persisted"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; corrupted newest entry hides other valid run-cache entries"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder set to relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f40_workspace.py",
+"line": 140,
+"why": "validate_ref receives reference as allow_uppercase argument, which disables the uppercase check"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor never updated in loop, causing an infinite loop"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are ignored"
+},
+{
+"file": "f47_slice.py",
+"line": 74,
+"why": "Stepped slice row count should use ceiling, not floor"
+},
+{
+"file": "f47_slice.py",
+"line": 76,
+"why": "Stepped slice column count should use ceiling, not floor"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record including times, not by task"
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace ignores i == j; square diagonal matrix units should have trace 1"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() replaces existing cards on the tag; should use add(*instances)"
+}
+],
+"list_price_usd": 3.46046,
+"output_tokens": 31465,
+"input_tokens": 353896,
+"ms": 237533
+}

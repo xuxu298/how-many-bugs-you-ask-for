@@ -1,0 +1,73 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 257,
+"why": "Inline metadata JSON string never parsed; metadata['movie'] fails on str"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls nonexistent _extract_desktop; should be _real_extract, raises AttributeError"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Rebinds required_fields in loop, corrupting later siblings; allow_none_with_default not propagated"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "All-missing column leaves empty array; indexing element 0 raises IndexError"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global preorder threshold check skipped when channel threshold is None"
+},
+{
+"file": "f44___init__.py",
+"line": 368,
+"why": "Callback option lacks type=\"string\"; value is None and --set crashes"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id consistency with source"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani uses Latin script, left-to-right; bidi should be False"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 126,
+"why": "Clockwise hue can go negative; not wrapped before hsv_to_rgb"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Processed images use data_format, but size is read with input_data_format"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "do_pad never stored on self; constructor value ignored, self.do_pad missing"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses a.shape on raw array_like; list input raises AttributeError"
+}
+],
+"list_price_usd": 3.287636,
+"output_tokens": 33189,
+"input_tokens": 327983,
+"ms": 244327
+}

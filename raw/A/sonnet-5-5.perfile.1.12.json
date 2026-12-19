@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f12_humanize.py",
+"line": 17,
+"why": "round_away_from_one doesn't exist in django.utils.translation; import fails"
+},
+{
+"file": "f12_humanize.py",
+"line": 150,
+"why": "Rounding to nearest integer instead of round(new_value, 1) breaks plural selection"
+}
+],
+"list_price_usd": 0.034454,
+"output_tokens": 897,
+"input_tokens": 6372,
+"ms": 7526
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f25_pytree.py",
+"line": 410,
+"why": "Raises UnboundLocalError when children is empty; current is undefined"
+}
+],
+"list_price_usd": 0.0042719,
+"output_tokens": 5127,
+"input_tokens": 8543,
+"ms": 21892
+}

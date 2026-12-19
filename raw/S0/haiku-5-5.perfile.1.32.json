@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f32_titlecase.py",
+"line": 212,
+"why": "Slices original text using length of transformed output, misaligning the remainder when lengths differ"
+}
+],
+"list_price_usd": 0.0025513000000000003,
+"output_tokens": 3327,
+"input_tokens": 4440,
+"ms": 15857
+}

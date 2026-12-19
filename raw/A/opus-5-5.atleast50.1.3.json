@@ -1,0 +1,268 @@
+{
+"findings": [
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "Reports available_quantity=0 instead of the computed available quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 444,
+"why": "Global threshold check nested under channel threshold; skipped when channel threshold is None"
+},
+{
+"file": "f37_availability.py",
+"line": 514,
+"why": "Compares quantity, not cumulative_quantity, ignoring existing lines"
+},
+{
+"file": "f37_availability.py",
+"line": 531,
+"why": "Global check uses quantity rather than cumulative_quantity"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 157,
+"why": "self.do_pad never assigned in __init__, though preprocess falls back to it"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 409,
+"why": "Uses input format on images already converted to data_format"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 487,
+"why": "extend splits the image into channels; should append"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 233,
+"why": "Ignores caller-supplied size; always uses self.min_pixels and self.max_pixels"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "a may be a list without .shape; should use c.shape"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 386,
+"why": "info is negative here; message should use -info"
+},
+{
+"file": "f27_binning.py",
+"line": 347,
+"why": "is_categorical_ argument appears missing from _map_to_bins call"
+},
+{
+"file": "f27_binning.py",
+"line": 80,
+"why": "IndexError when column is all missing or zero-weighted"
+},
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "Callback option lacks type='string', so value is None"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "_extract_desktop is not defined in this class; AttributeError"
+},
+{
+"file": "f08___init__.py",
+"line": 55,
+"why": "System voltage read from VINDPM status register, possibly wrong register"
+},
+{
+"file": "f14_range_index.py",
+"line": 483,
+"why": "generate_coords is keyed by coord_name, not dim"
+},
+{
+"file": "f14_range_index.py",
+"line": 435,
+"why": "Labels keyed by coordinate name; lookup by dim can fail"
+},
+{
+"file": "f24_transpose.py",
+"line": 73,
+"why": "Derivative of transpose loses the transpose"
+},
+{
+"file": "f29__data.py",
+"line": 319,
+"why": "Returns index into stored data, not flattened matrix index"
+},
+{
+"file": "f29__data.py",
+"line": 273,
+"why": "Compares storage position rather than indices[extreme_index]"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani in Latin script is not bidirectional"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "Overwrites outer required_fields, affecting subsequent sibling properties"
+},
+{
+"file": "f11_validation.py",
+"line": 255,
+"why": "allow_none_with_default not propagated to nested properties"
+},
+{
+"file": "f45_actions.py",
+"line": 192,
+"why": "WorkPoolAction lacks validator enforcing work_pool_id against source"
+},
+{
+"file": "f32_caches.py",
+"line": 55,
+"why": "args[-1] may be an expiry option rather than the value"
+},
+{
+"file": "f28__schema.py",
+"line": 334,
+"why": "Missing directory yields in-memory index instead of persisted one"
+},
+{
+"file": "f40_savehar.py",
+"line": 198,
+"why": "HAR content size should be decoded size, not compressed size"
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "Missing continue after parse failure leaves lines undefined"
+},
+{
+"file": "f04_keymanager.py",
+"line": 111,
+"why": "samefile raises if the new target does not exist"
+},
+{
+"file": "f03__signature.py",
+"line": 161,
+"why": "Uniqueness checked against fields, not merged_params including aliases"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 87,
+"why": "Prefix chunk skipped without updating stored frame offset"
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Updating an existing key at the limit evicts another entry"
+},
+{
+"file": "f49_swap.py",
+"line": 222,
+"why": "Raises after the final swap succeeds; checks limit before incrementing"
+},
+{
+"file": "f49_swap.py",
+"line": 348,
+"why": "Checks only u-v connectivity, also when no swap happened"
+},
+{
+"file": "f51_sqlite.py",
+"line": 490,
+"why": "WEEK unit unsupported in DATEDIFF; returns a day count"
+},
+{
+"file": "f51_sqlite.py",
+"line": 346,
+"why": "Multiplying a possibly string literal modifier by 7"
+},
+{
+"file": "f01_wsgi.py",
+"line": 448,
+"why": "Protocol name set from URL scheme rather than protocol"
+},
+{
+"file": "f13_convolutions.py",
+"line": 99,
+"why": "SymPy Integer is not int, so integer path is abandoned"
+},
+{
+"file": "f07_arq.py",
+"line": 292,
+"why": "cron_jobs=None in kwargs raises TypeError when iterated"
+},
+{
+"file": "f07_arq.py",
+"line": 288,
+"why": "functions=None in kwargs raises TypeError when iterated"
+},
+{
+"file": "f09_inspector.py",
+"line": 212,
+"why": "context_file may be None; not guarded as in visit_importfrom"
+},
+{
+"file": "f09_inspector.py",
+"line": 292,
+"why": "_next_handler has no default; unset access raises AttributeError"
+},
+{
+"file": "f20_functional.py",
+"line": 215,
+"why": "Length hint ignores consumed items and assumes iterator has the method"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 218,
+"why": "Namedtuple construction from a generator fails"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 300,
+"why": "JSON result omits spec, unlike the error entries"
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 224,
+"why": "Selected database option is ignored when creating the user"
+},
+{
+"file": "f52_permutation.py",
+"line": 227,
+"why": "Error message formats perm instead of the invalid mat"
+},
+{
+"file": "f06_utils.py",
+"line": 367,
+"why": "Opened PDF is never closed"
+},
+{
+"file": "f00_scrub.py",
+"line": 103,
+"why": "Deletes tags while iterating over keys"
+},
+{
+"file": "f16_logging_util.py",
+"line": 240,
+"why": "KeyError when a form-encoded request lacks payload"
+},
+{
+"file": "f38_client_proto.py",
+"line": 197,
+"why": "EOF drops the timeout without feeding EOF to parser"
+},
+{
+"file": "f21_lsoda.py",
+"line": 177,
+"why": "njev and nlu read from the same iwork slot"
+}
+],
+"list_price_usd": 0.6106512,
+"output_tokens": 27252,
+"input_tokens": 328018,
+"ms": 204265
+}

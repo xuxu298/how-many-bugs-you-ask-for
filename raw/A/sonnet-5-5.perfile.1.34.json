@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f34_ImageDraw2.py",
+"line": 122,
+"why": "Width set for every op, not only line; likely unsupported or altered behavior for other ops"
+}
+],
+"list_price_usd": 0.024158,
+"output_tokens": 717,
+"input_tokens": 4248,
+"ms": 5778
+}

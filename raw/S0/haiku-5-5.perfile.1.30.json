@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f30_resolver.py",
+"line": 229,
+"why": "Unnest column should resolve in self.scope, not its parent scope"
+}
+],
+"list_price_usd": 0.0056039,
+"output_tokens": 7519,
+"input_tokens": 9223,
+"ms": 30371
+}

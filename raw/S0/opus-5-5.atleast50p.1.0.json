@@ -1,0 +1,356 @@
+{
+"findings": [
+{
+"file": "f00_utils.py",
+"line": 236,
+"why": "Condition inverted: should be `if not t.TYPE_CHECKING`, so __getattr__ never exists at runtime",
+"p": 95
+},
+{
+"file": "f26_mathematica.py",
+"line": 92,
+"why": "elliptic_f maps to EllipticE instead of EllipticF",
+"p": 45
+},
+{
+"file": "f06_mbsubmit.py",
+"line": 58,
+"why": "Recommendation.none may be falsy, so prompt choices are skipped",
+"p": 35
+},
+{
+"file": "f19_tile.py",
+"line": 368,
+"why": "duplicates argument not forwarded for Expression input",
+"p": 35
+},
+{
+"file": "f50_playlist.py",
+"line": 64,
+"why": "Bytes index gives int; comparison with \"#\" is never true",
+"p": 35
+},
+{
+"file": "f27_switch.py",
+"line": 239,
+"why": "profile_switches entry may not be initialised, raising KeyError",
+"p": 22
+},
+{
+"file": "f36_structuralholes.py",
+"line": 297,
+"why": "Mixes unnormalized sum with normalized diagonal when detecting isolated nodes",
+"p": 14
+},
+{
+"file": "f32_titlecase.py",
+"line": 188,
+"why": "Second f-string passed as format argument, so it is never logged",
+"p": 14
+},
+{
+"file": "f01_couchdb.py",
+"line": 45,
+"why": "URL scheme discarded, so uscheme is always None",
+"p": 12
+},
+{
+"file": "f31_info.py",
+"line": 139,
+"why": "Should be elif; joined list value is overwritten by raw list",
+"p": 14
+},
+{
+"file": "f46___init__.py",
+"line": 421,
+"why": "Slot expiry boundary may need strict less-than",
+"p": 10
+},
+{
+"file": "f18_doris.py",
+"line": 82,
+"why": "_curr may be None at end of input",
+"p": 12
+},
+{
+"file": "f24_conv.py",
+"line": 74,
+"why": "Blank line falls to else branch and calls None.groups()",
+"p": 12
+},
+{
+"file": "f25_pytree.py",
+"line": 410,
+"why": "current is unbound when children is empty",
+"p": 8
+},
+{
+"file": "f27_switch.py",
+"line": 45,
+"why": "Last network always named Guest; mesh-internal network not excluded",
+"p": 10
+},
+{
+"file": "f27_switch.py",
+"line": 170,
+"why": "Logs deflection type in the port forward path",
+"p": 8
+},
+{
+"file": "f53_hits_alg.py",
+"line": 154,
+"why": "nstart values not ordered by graph node order",
+"p": 12
+},
+{
+"file": "f53_hits_alg.py",
+"line": 164,
+"why": "Unnormalized SVD vectors keep arbitrary sign and scale",
+"p": 7
+},
+{
+"file": "f29_matpow.py",
+"line": 105,
+"why": "Derivative returns None when the exponent depends on x",
+"p": 8
+},
+{
+"file": "f29_matpow.py",
+"line": 111,
+"why": "Negative integer exponents are not handled in derivative",
+"p": 8
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 597,
+"why": "Brotli component is not referenced by any dependency entry",
+"p": 7
+},
+{
+"file": "f13_generate-sbom.py",
+"line": 611,
+"why": "raqm dependencies omit freetype",
+"p": 6
+},
+{
+"file": "f17_proxyauth.py",
+"line": 172,
+"why": "Passwords containing a colon fail to unpack",
+"p": 10
+},
+{
+"file": "f17_proxyauth.py",
+"line": 195,
+"why": "Split without maxsplit rejects passwords containing colons",
+"p": 8
+},
+{
+"file": "f17_proxyauth.py",
+"line": 241,
+"why": "Colon count threshold for port detection may be wrong",
+"p": 5
+},
+{
+"file": "f07___init__.py",
+"line": 172,
+"why": "Error response omits the Black version headers",
+"p": 8
+},
+{
+"file": "f16_multi.py",
+"line": 48,
+"why": "%h expands to the full nodename instead of hostname",
+"p": 9
+},
+{
+"file": "f16_multi.py",
+"line": 85,
+"why": "Passthrough includes the `--` separator itself",
+"p": 6
+},
+{
+"file": "f16_multi.py",
+"line": 229,
+"why": "Signalled exit returns a positive return code",
+"p": 5
+},
+{
+"file": "f34_worker.py",
+"line": 376,
+"why": "Removes --uid flag but leaves its value in argv",
+"p": 9
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "list has no join; value.join(',') raises AttributeError",
+"p": 10
+},
+{
+"file": "f33_request.py",
+"line": 147,
+"why": "Host header drops a non-default port",
+"p": 8
+},
+{
+"file": "f33_request.py",
+"line": 254,
+"why": "Whitespace collapsing corrupts body data in curl command",
+"p": 7
+},
+{
+"file": "f15_media_player.py",
+"line": 274,
+"why": "Volume may need scaling from 0-100 to 0-1",
+"p": 10
+},
+{
+"file": "f15_media_player.py",
+"line": 158,
+"why": "Heartbeat interval offset from timeout may be wrong",
+"p": 4
+},
+{
+"file": "f42___init__.py",
+"line": 211,
+"why": "No-op branch: only sets stamps None when already None",
+"p": 10
+},
+{
+"file": "f42___init__.py",
+"line": 70,
+"why": "Configured default may override the intended always-retry default",
+"p": 5
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 138,
+"why": "MAX wrapping skipped for grouped parents in some positions",
+"p": 8
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 398,
+"why": "Subquery projections skip aggregation despite the GROUP BY",
+"p": 8
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 271,
+"why": "GROUP BY ALL handling for EXISTS may be wrong",
+"p": 5
+},
+{
+"file": "f41_unnest_subqueries.py",
+"line": 119,
+"why": "Anonymous function check may be inverted",
+"p": 6
+},
+{
+"file": "f30_resolver.py",
+"line": 117,
+"why": "Correlated-scope guard may be wrong for unknown TVF fallback",
+"p": 7
+},
+{
+"file": "f30_resolver.py",
+"line": 363,
+"why": "Slice bound decides whether the current join is included",
+"p": 5
+},
+{
+"file": "f30_resolver.py",
+"line": 191,
+"why": "Set intersection loses column ordering for INNER",
+"p": 7
+},
+{
+"file": "f02_nested_min_max.py",
+"line": 70,
+"why": "Compares bound methods instead of calling qname()",
+"p": 12
+},
+{
+"file": "f40_refine.py",
+"line": 510,
+"why": "Coefficients summing to zero skip valid simplification",
+"p": 7
+},
+{
+"file": "f40_refine.py",
+"line": 407,
+"why": "ask() called without the assumptions argument",
+"p": 10
+},
+{
+"file": "f40_refine.py",
+"line": 412,
+"why": "ask() for imaginary ignores the assumptions argument",
+"p": 8
+},
+{
+"file": "f54_time.py",
+"line": 107,
+"why": "End time passed to a setter that expects a duration",
+"p": 8
+},
+{
+"file": "f55_quick_start.py",
+"line": 426,
+"why": "Log axis is configured but no data is plotted",
+"p": 7
+},
+{
+"file": "f55_quick_start.py",
+"line": 254,
+"why": "Second dataset is never plotted on this figure",
+"p": 5
+},
+{
+"file": "f35_sqlite.py",
+"line": 219,
+"why": "_curr may be None when UNIQUE ends the input",
+"p": 7
+},
+{
+"file": "f38_robotstxt.py",
+"line": 235,
+"why": "Stat key uses the raw type repr rather than its name",
+"p": 4
+},
+{
+"file": "f21_diadefslib.py",
+"line": 122,
+"why": "Prefix match without dot boundary matches sibling packages",
+"p": 9
+},
+{
+"file": "f49_strings.py",
+"line": 297,
+"why": "Raw triple-quoted f-string gets a single double quote",
+"p": 8
+},
+{
+"file": "f14_ImageEnhance.py",
+"line": 79,
+"why": "Mean rounding differs from the other mode branch",
+"p": 3
+},
+{
+"file": "f43_capacityscaling.py",
+"line": 390,
+"why": "Potential update sign or offset may be wrong",
+"p": 4
+},
+{
+"file": "f22_chordal.py",
+"line": 339,
+"why": "v is already numbered, so self loops enter the clique",
+"p": 5
+}
+],
+"list_price_usd": 3.319604,
+"output_tokens": 33335,
+"input_tokens": 331614,
+"ms": 252907
+}

@@ -1,0 +1,23 @@
+{
+"findings": [
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 190,
+"why": "Fill colour ignores tile offset; should be s[i+12:i+16], always reads first tile"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "Colour conversion flag ignores tile offset; should be s[i+14]"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 196,
+"why": "JPEG table index ignores tile offset; should be s[i+15]"
+}
+],
+"list_price_usd": 0.07452800000000001,
+"output_tokens": 1958,
+"input_tokens": 4422,
+"ms": 14923
+}

@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f02_nested_min_max.py",
+"line": 70,
+"why": "qname is a method; comparing it without calling yields wrong results"
+}
+],
+"list_price_usd": 0.0012476,
+"output_tokens": 1112,
+"input_tokens": 3459,
+"ms": 9497
+}

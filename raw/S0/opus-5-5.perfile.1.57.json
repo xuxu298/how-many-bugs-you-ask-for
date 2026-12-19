@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f57_entity.py",
+"line": 417,
+"why": "Stream consumed outside try; mid-stream OpenAIError never converted to HomeAssistantError"
+}
+],
+"list_price_usd": 0.09861999999999999,
+"output_tokens": 2129,
+"input_tokens": 7006,
+"ms": 19512
+}

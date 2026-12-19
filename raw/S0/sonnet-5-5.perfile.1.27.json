@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f27_switch.py",
+"line": 45,
+"why": "A single Wi-Fi network (count 1) is named Guest; the guest check needs more than one network."
+}
+],
+"list_price_usd": 0.04933,
+"output_tokens": 883,
+"input_tokens": 10126,
+"ms": 7456
+}

@@ -1,0 +1,83 @@
+{
+"findings": [
+{
+"file": "f03__norm.py",
+"line": 190,
+"why": "General-ord vector norm skips _ravel, returning 2-D matrix for spmatrix input"
+},
+{
+"file": "f19_profile_loader.py",
+"line": 142,
+"why": "Passes profile_name instead of root_profile_name, losing root in nested includes"
+},
+{
+"file": "f24_tesseract.py",
+"line": 424,
+"why": "open_metadata not used as context manager; edits raise, PDF/A stamping lost"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterates labels dict without .items(), so key/value unpacking breaks"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 225,
+"why": "SPDX expression nested under 'license'; CycloneDX requires top-level 'expression' entry"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "Time is HHMM without separator; minutes should be state[2:4]"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence assigns boolean to rank, so rank always becomes 1"
+},
+{
+"file": "f37_deezer.py",
+"line": 278,
+"why": "deezer_updated set after item.store(), so timestamp is never persisted"
+},
+{
+"file": "f39_cache.py",
+"line": 110,
+"why": "Only newest entry tried; corrupted or missing entry prevents fallback to others"
+},
+{
+"file": "f40_workspace.py",
+"line": 218,
+"why": "git.folder is relative target, ignoring cwd; should be dst_path"
+},
+{
+"file": "f41_entity.py",
+"line": 217,
+"why": "Cursor not updated in loop, causing infinite loop when scan continues"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "Groups raw videos instead of visual_units; stacked composites are never used"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 421,
+"why": "Groups by repr of whole record instead of task d[1]"
+},
+{
+"file": "f50_special.py",
+"line": 405,
+"why": "Trace should be one when i == j, not only for 1x1"
+},
+{
+"file": "f58_gift_card_bulk_create.py",
+"line": 173,
+"why": "set() removes existing gift cards from pre-existing tags; should use add()"
+}
+],
+"list_price_usd": 0.7015808,
+"output_tokens": 31540,
+"input_tokens": 353866,
+"ms": 240392
+}

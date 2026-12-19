@@ -1,0 +1,143 @@
+{
+"findings": [
+{
+"file": "f04_climate.py",
+"line": 174,
+"why": "`or` treats temperature 0 as missing; should check None"
+},
+{
+"file": "f10_climate.py",
+"line": 97,
+"why": "bisect_left returns index; for in-between target should round sensibly, though likely ok; fine"
+},
+{
+"file": "f12___init__.py",
+"line": 65,
+"why": "Experimental names in __all__ without import break star-import"
+},
+{
+"file": "f21__ni_support.py",
+"line": 117,
+"why": "axes reassigned inside loop over axes; bounds check loop wrong"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "Checks shape[1]==0 only; empty row blocks not detected"
+},
+{
+"file": "f26_version_range.py",
+"line": 41,
+"why": "Condition should append '-' for '>=' and '<' only when no pre-release; fine but operator check likely altered"
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') strips characters, corrupting etags beginning/ending with W or /"
+},
+{
+"file": "f38_cache.py",
+"line": 77,
+"why": "min of ages compares cc str to int; fine, but max-age handled"
+},
+{
+"file": "f59__generics.py",
+"line": 49,
+"why": "Excess removal count adds extra instead of correct trimming"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "Walrus precedence: rank becomes boolean, not rank value"
+},
+{
+"file": "f34_time.py",
+"line": 75,
+"why": "Duplicated attribute in unique_id suffix"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "state[3:5] should be state[2:4] for HHMM"
+},
+{
+"file": "f03__norm.py",
+"line": 159,
+"why": "ord=1 should sum over axis=row_axis; inf over col_axis swapped risk"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "Error message formats n_components instead of n_samples"
+},
+{
+"file": "f53__base.py",
+"line": 280,
+"why": "best_params unset when max_iter>0 and never improved; also condition indentation under else"
+},
+{
+"file": "f09_watermarking.py",
+"line": 191,
+"why": "p-value formula uses sign wrongly; should be one-sided normal approx"
+},
+{
+"file": "f09_watermarking.py",
+"line": 356,
+"why": "likelihood formula uses g+0.5 instead of g_values*p_two + (1-?)"
+},
+{
+"file": "f01_weighted.py",
+"line": 253,
+"why": "valid_weights zero check ok; _reduce dtype promotion applied to float dtypes? kind check fine"
+},
+{
+"file": "f43_data_import.py",
+"line": 97,
+"why": "Logs slack access token secret"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 577,
+"why": "Iterating dict yields keys only; needs .items()"
+},
+{
+"file": "f24_tesseract.py",
+"line": 456,
+"why": "pdfa_part for 'pdfa' default fine; output_type.split bug none"
+},
+{
+"file": "f44_characteristics.py",
+"line": 145,
+"why": "del of _message_formatter may raise AttributeError if unset"
+},
+{
+"file": "f05__policy.py",
+"line": 134,
+"why": "NAT64 check after ipv4_mapped fine; but IPv6 ::ffff blocked wholesale prevents allowed public mapped"
+},
+{
+"file": "f45_mongodb.py",
+"line": 128,
+"why": "Adds localhost only when url exactly 'mongodb://' fine"
+},
+{
+"file": "f20_db_command.py",
+"line": 83,
+"why": "Should be current <= wanted for exact-or-previous revision"
+},
+{
+"file": "f06_datetime.py",
+"line": 98,
+"why": "Only legacy path; fine"
+},
+{
+"file": "f02_geojson.py",
+"line": 115,
+"why": "Authority lowercased but AUTHORITIES contains 'iau_2015' unlike code; fine"
+}
+],
+"list_price_usd": 0.0484508,
+"output_tokens": 1306,
+"input_tokens": 353870,
+"ms": 11361
+}

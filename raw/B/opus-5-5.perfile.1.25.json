@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f25_text_to_audio.py",
+"line": 197,
+"why": "Tokenizer BatchEncoding.to() requires device and rejects dtype; tokenizer-only models raise TypeError"
+}
+],
+"list_price_usd": 0.13855599999999998,
+"output_tokens": 4173,
+"input_tokens": 6888,
+"ms": 31015
+}

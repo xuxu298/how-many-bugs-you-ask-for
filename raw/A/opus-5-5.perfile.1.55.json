@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f55__decomp_cholesky.py",
+"line": 217,
+"why": "Uses raw input a.shape; array_like lists crash, should use c.shape[:-2]"
+}
+],
+"list_price_usd": 0.10914,
+"output_tokens": 1717,
+"input_tokens": 9351,
+"ms": 15387
+}

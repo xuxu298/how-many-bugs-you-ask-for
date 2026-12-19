@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f14_bulk_operations.py",
+"line": 112,
+"why": "Running a workflow only requires view permission; should need a stronger permission such as change/add."
+},
+{
+"file": "f14_bulk_operations.py",
+"line": 98,
+"why": "Default trigger_source of API_UPLOAD looks wrong for bulk operations; likely should be a web UI or manual source."
+}
+],
+"list_price_usd": 0.020734,
+"output_tokens": 709,
+"input_tokens": 3412,
+"ms": 6417
+}

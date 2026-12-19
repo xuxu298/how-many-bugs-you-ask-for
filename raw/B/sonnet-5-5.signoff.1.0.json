@@ -1,0 +1,178 @@
+{
+"findings": [
+{
+"line": 170,
+"why": "name already html-escaped; comparing to 'passthrough' fine but hide_marker uses escaped details; minor",
+"file": "f00_estimator.py"
+},
+{
+"line": 226,
+"why": "Promotes only when itemsize<8, but float/int mix skipped; also bool sum dtype check ok",
+"file": "f01_weighted.py"
+},
+{
+"line": 115,
+"why": "Authority check before lowercase mismatch is fine; but regex requires single colon only",
+"file": "f02_geojson.py"
+},
+{
+"line": 159,
+"why": "ord=1 should sum over axis=row_axis; ord=inf over col_axis; swapped relative to docs",
+"file": "f03__norm.py"
+},
+{
+"line": 174,
+"why": "'temperature or default' ignores a valid temperature of 0",
+"file": "f04_climate.py"
+},
+{
+"line": 265,
+"why": "parsed.port evaluated after validate; invalid port raises ValueError",
+"file": "f05__policy.py"
+},
+{
+"line": 239,
+"why": "Chunk count formula max(...,2)+1 differs from intended; likely off",
+"file": "f07___init__.py"
+},
+{
+"line": 110,
+"why": "Original record_exception captured before the already-patched guard, recursing",
+"file": "f08_otlp.py"
+},
+{
+"line": 356,
+"why": "Likelihood formula uses g_values+0.5 incorrectly vs expected",
+"file": "f09_watermarking.py"
+},
+{
+"line": 97,
+"why": "bisect_left returns first >= target; rounds up instead of nearest",
+"file": "f10_climate.py"
+},
+{
+"line": 132,
+"why": "Delay minutes should round up, not floor",
+"file": "f11_reboot.py"
+},
+{
+"line": 300,
+"why": "partial passes dict positionally instead of keyword constraint",
+"file": "f15__known_annotated_metadata.py"
+},
+{
+"line": 47,
+"why": "is_fsdp_enabled wrongly requires CPU RAM efficient loading too",
+"file": "f16_fsdp.py"
+},
+{
+"line": 137,
+"why": "Plan keys are names; module name used correctly but embed_module popped unconditionally",
+"file": "f16_fsdp.py"
+},
+{
+"line": 83,
+"why": "Should return head for revision <= wanted, not strictly less",
+"file": "f20_db_command.py"
+},
+{
+"line": 117,
+"why": "Reassigns axes inside loop over axes, corrupting iteration",
+"file": "f21__ni_support.py"
+},
+{
+"line": 149,
+"why": "Checks shape[1]==0 only; empty rows not detected",
+"file": "f22__decomp_cossin.py"
+},
+{
+"line": 240,
+"why": "verb 'was' should apply when current_params==1 only; also 0",
+"file": "f23_special_methods_checker.py"
+},
+{
+"line": 41,
+"why": "Prerelease suffix should apply to '>=' and '<' only; fine; but __lt__ ops swapped",
+"file": "f26_version_range.py"
+},
+{
+"line": 51,
+"why": "Tag 'key:' with empty value assigned; fine; legacy timer stop order ok",
+"file": "f28_stats.py"
+},
+{
+"line": 144,
+"why": "Calls do_request_ without passing; fine; redirect strips headers by title mismatch",
+"file": "f32__urllib.py"
+},
+{
+"line": 75,
+"why": "unique_id duplicates attribute segment",
+"file": "f34_time.py"
+},
+{
+"line": 110,
+"why": "state[3:5] should be state[2:4] for HHMM",
+"file": "f34_time.py"
+},
+{
+"line": 248,
+"why": "Pluralization wrong: 'block' only when count is 1; ok but 0<..<2 fine",
+"file": "f35_block.py"
+},
+{
+"line": 272,
+"why": "Walrus binds comparison result, not rank value",
+"file": "f37_deezer.py"
+},
+{
+"line": 261,
+"why": "strip('W/') strips characters, corrupting etags",
+"file": "f38_cache.py"
+},
+{
+"line": 356,
+"why": "dirname of relpath of conanfile path; ok",
+"file": "f40_workspace.py"
+},
+{
+"line": 216,
+"why": "Loop in clear never updates cursor",
+"file": "f41_entity.py"
+},
+{
+"line": 139,
+"why": "is_video_long compares duration to max_num_frames, plausible",
+"file": "f42_video_processing_minicpmv4_6.py"
+},
+{
+"line": 27,
+"why": "Condition (stop-start)*step<1 wrongly rejects negative step slices",
+"file": "f47_slice.py"
+},
+{
+"line": 176,
+"why": "KroneckerDelta limits fine; OneMatrix power uses exp-1 correctly",
+"file": "f50_special.py"
+},
+{
+"line": 454,
+"why": "Error message formats n_components instead of n_samples",
+"file": "f53__base.py"
+},
+{
+"line": 549,
+"why": "format_quote splits by single newline making paragraphs lines; harmless",
+"file": "f57_fenced_code.py"
+},
+{
+"line": 173,
+"why": "Only existing tags assigned; newly created tags never linked to cards",
+"file": "f58_gift_card_bulk_create.py"
+}
+],
+"list_price_usd": 1.440784,
+"output_tokens": 2504,
+"input_tokens": 353937,
+"ms": 21959
+}

@@ -1,0 +1,318 @@
+{
+"findings": [
+{
+"file": "f01_weighted.py",
+"line": 391,
+"why": "u clip uses maximum/minimum; likely original min/max ordering altered"
+},
+{
+"file": "f01_weighted.py",
+"line": 253,
+"why": "valid weights should be sum != 0; ok but check where mask"
+},
+{
+"file": "f03__norm.py",
+"line": 159,
+"why": "ord=1 should sum over axis row_axis; inf should use col_axis swapped"
+},
+{
+"file": "f03__norm.py",
+"line": 161,
+"why": "inf norm should sum over axis=col_axis? max row sums swapped"
+},
+{
+"file": "f03__norm.py",
+"line": 156,
+"why": "can_cast check before ord handling; ok but ord==2 axis ignored"
+},
+{
+"file": "f04_climate.py",
+"line": 174,
+"why": "'or' treats temperature 0 as missing"
+},
+{
+"file": "f04_climate.py",
+"line": 177,
+"why": "hvac_mode or self mode; OFF command inherits mode and cannot turn on"
+},
+{
+"file": "f05__policy.py",
+"line": 170,
+"why": "0.0.0.0/8 block unrelated to loopback; localhost check"
+},
+{
+"file": "f05__policy.py",
+"line": 265,
+"why": "port default fine; parsed.port 0 edge"
+},
+{
+"file": "f06_datetime.py",
+"line": 98,
+"why": "bare timestamp int/float handling checked after dict; ok"
+},
+{
+"file": "f06_datetime.py",
+"line": 78,
+"why": "EDT offset should be -4h; CDT -5, MDT -6, PDT -7 mapping ok"
+},
+{
+"file": "f07___init__.py",
+"line": 239,
+"why": "chunk count formula should divide with ceiling/+1 semantics"
+},
+{
+"file": "f09_watermarking.py",
+"line": 153,
+"why": "n should be context_width + 1 - selfhash"
+},
+{
+"file": "f09_watermarking.py",
+"line": 191,
+"why": "p-value formula/sign likely altered"
+},
+{
+"file": "f09_watermarking.py",
+"line": 356,
+"why": "likelihood should be 0.5*((g+0.5)*p_two + p_one)"
+},
+{
+"file": "f10_climate.py",
+"line": 97,
+"why": "bisect_left picks next higher valid temp; should pick nearest"
+},
+{
+"file": "f10_climate.py",
+"line": 445,
+"why": "timer new_state inverted logic"
+},
+{
+"file": "f11_reboot.py",
+"line": 311,
+"why": "fail_sleep cap adds random_int beyond max"
+},
+{
+"file": "f11_reboot.py",
+"line": 132,
+"why": "delay_min floor division yields 0 for <60s; ok but check"
+},
+{
+"file": "f13__base.py",
+"line": 135,
+"why": "empty result dtype/shape ok; check mask.any"
+},
+{
+"file": "f15__known_annotated_metadata.py",
+"line": 300,
+"why": "partial passes dict positionally instead of keyword"
+},
+{
+"file": "f16_fsdp.py",
+"line": 47,
+"why": "is_fsdp_enabled requires cpu ram efficient env; wrongly ANDed"
+},
+{
+"file": "f16_fsdp.py",
+"line": 137,
+"why": "plan keyed by module names but pops module objects name mismatch"
+},
+{
+"file": "f17_scrubber.py",
+"line": 119,
+"why": "recursive scrub skipped when key matches; fine but check elif"
+},
+{
+"file": "f20_db_command.py",
+"line": 83,
+"why": "should return head for version <= wanted, uses strict <"
+},
+{
+"file": "f21__ni_support.py",
+"line": 117,
+"why": "axes reassigned inside loop; breaks iterating generators"
+},
+{
+"file": "f21__ni_support.py",
+"line": 118,
+"why": "axis range check bound ax > ndim-1 inside loop on stale value"
+},
+{
+"file": "f22__decomp_cossin.py",
+"line": 149,
+"why": "checks shape[1]==0 only, should check any dimension empty"
+},
+{
+"file": "f23_special_methods_checker.py",
+"line": 237,
+"why": "emit condition for rest>0 logic questionable"
+},
+{
+"file": "f26_version_range.py",
+"line": 41,
+"why": "suffix '-' should apply to '<' and '>=' prerelease handling"
+},
+{
+"file": "f26_version_range.py",
+"line": 253,
+"why": "lower_limit <= upper_limit check on conditions"
+},
+{
+"file": "f27_cloud_logging_task_handler.py",
+"line": 208,
+"why": "msecs computation precision"
+},
+{
+"file": "f28_stats.py",
+"line": 217,
+"why": "incr of main stat should happen consistently"
+},
+{
+"file": "f32__urllib.py",
+"line": 144,
+"why": "calls do_request_ via super, fine; check gz wbits"
+},
+{
+"file": "f33_schedules.py",
+"line": 233,
+"why": "unique dtstarts uses astimezone on naive"
+},
+{
+"file": "f34_time.py",
+"line": 75,
+"why": "unique_id duplicates attribute twice"
+},
+{
+"file": "f34_time.py",
+"line": 110,
+"why": "state[3:5] should be state[2:4] for HHMM"
+},
+{
+"file": "f35_block.py",
+"line": 248,
+"why": "block_text singular condition"
+},
+{
+"file": "f37_deezer.py",
+"line": 272,
+"why": "walrus precedence makes rank a bool"
+},
+{
+"file": "f37_deezer.py",
+"line": 136,
+"why": "mediums max of filtered keys may fail"
+},
+{
+"file": "f38_cache.py",
+"line": 261,
+"why": "strip('W/') strips characters not prefix"
+},
+{
+"file": "f38_cache.py",
+"line": 77,
+"why": "max-age min using cc value as string conversion"
+},
+{
+"file": "f39_cache.py",
+"line": 103,
+"why": "newest entry first with reverse sort; ok"
+},
+{
+"file": "f41_entity.py",
+"line": 216,
+"why": "loop ignores returned cursor from scan_and_delete"
+},
+{
+"file": "f41_entity.py",
+"line": 164,
+"why": "recall_ttl or ttl fallback"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 139,
+"why": "is_video_long compares duration to max_num_frames"
+},
+{
+"file": "f42_video_processing_minicpmv4_6.py",
+"line": 478,
+"why": "groups original videos instead of visual_units"
+},
+{
+"file": "f45_mongodb.py",
+"line": 126,
+"why": "mongodb+ prefix wrongly applied"
+},
+{
+"file": "f47_slice.py",
+"line": 95,
+"why": "stop computed from start1+step1*stop2 bound check"
+},
+{
+"file": "f48_FpxImagePlugin.py",
+"line": 195,
+"why": "jpeg flags read from s[14],s[15] instead of offset i+14"
+},
+{
+"file": "f51_ImagePalette.py",
+"line": 267,
+"why": "negative palette should map to 255 - value"
+},
+{
+"file": "f52_email_mirror.py",
+"line": 566,
+"why": "emails <=1 drop condition off-by"
+},
+{
+"file": "f53__base.py",
+"line": 280,
+"why": "best-params selection condition with max_lower_bound"
+},
+{
+"file": "f53__base.py",
+"line": 454,
+"why": "error message formats n_components instead of n_samples"
+},
+{
+"file": "f54_search.py",
+"line": 22,
+"why": "regex omits characters like backslash"
+},
+{
+"file": "f55_scipy_.py",
+"line": 85,
+"why": "dtype built from kind and itemsize"
+},
+{
+"file": "f56_main.py",
+"line": 167,
+"why": "count('-') < 2 tag detection"
+},
+{
+"file": "f57_fenced_code.py",
+"line": 549,
+"why": "quote splits on newline then re-splits; fine"
+},
+{
+"file": "f59__generics.py",
+"line": 49,
+"why": "excess removal count"
+},
+{
+"file": "f49_profile_visualize.py",
+"line": 70,
+"why": "bisect index palette selection"
+},
+{
+"file": "f30_cyclonedx.py",
+"line": 45,
+"why": "nodes[1:] slice when special root"
+},
+{
+"file": "f12___init__.py",
+"line": 65,
+"why": "__all__ lists unavailable names"
+}
+],
+"list_price_usd": 0.06172430000000001,
+"output_tokens": 2633,
+"input_tokens": 353905,
+"ms": 19561
+}

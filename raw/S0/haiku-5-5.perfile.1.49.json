@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f49_strings.py",
+"line": 297,
+"why": "Raw f-string returns '\"' instead of new_quote, wrongly changing quote style"
+}
+],
+"list_price_usd": 0.0037093000000000004,
+"output_tokens": 4047,
+"input_tokens": 8430,
+"ms": 17547
+}

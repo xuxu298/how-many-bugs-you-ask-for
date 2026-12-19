@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f51_ImagePalette.py",
+"line": 241,
+"why": "raw() skips setting rawmode when it is \"RGB\", so raw RGB data is treated as non-raw."
+}
+],
+"list_price_usd": 0.03487,
+"output_tokens": 1419,
+"input_tokens": 5171,
+"ms": 9126
+}

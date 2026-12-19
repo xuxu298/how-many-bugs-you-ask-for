@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f45_actions.py",
+"line": 195,
+"why": "WorkPoolAction lacks the validator requiring work_pool_id when source is 'selected' and forbidding it when 'inferred'."
+}
+],
+"list_price_usd": 0.02777,
+"output_tokens": 413,
+"input_tokens": 5911,
+"ms": 3723
+}

@@ -1,0 +1,18 @@
+{
+"findings": [
+{
+"file": "f02_odnoklassniki.py",
+"line": 257,
+"why": "Embedded metadata is a JSON string but never parsed via _parse_json"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 238,
+"why": "Calls undefined method _extract_desktop; raises AttributeError for boosty embeds"
+}
+],
+"list_price_usd": 0.09964,
+"output_tokens": 2026,
+"input_tokens": 7391,
+"ms": 14892
+}

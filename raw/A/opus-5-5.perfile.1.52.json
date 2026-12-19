@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f52_permutation.py",
+"line": 227,
+"why": "Error message formats perm instead of the invalid mat argument"
+}
+],
+"list_price_usd": 0.071364,
+"output_tokens": 1715,
+"input_tokens": 4634,
+"ms": 13695
+}

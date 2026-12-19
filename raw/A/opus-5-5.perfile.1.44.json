@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f44___init__.py",
+"line": 367,
+"why": "Callback option lacks type=\"string\"; value is None, so _store_dict crashes"
+}
+],
+"list_price_usd": 0.091644,
+"output_tokens": 2407,
+"input_tokens": 5439,
+"ms": 18924
+}

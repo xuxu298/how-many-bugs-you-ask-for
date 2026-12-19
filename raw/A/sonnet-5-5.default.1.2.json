@@ -1,0 +1,443 @@
+{
+"findings": [
+{
+"file": "f12_humanize.py",
+"line": 17,
+"why": "Imports nonexistent round_away_from_one; likely wrong helper name"
+},
+{
+"file": "f12_humanize.py",
+"line": 35,
+"why": "Ordinal for value 1 special-cased; 1 should use generic last-digit rule only for 11-13 exceptions"
+},
+{
+"file": "f13_convolutions.py",
+"line": 372,
+"why": "Extra addition after loop adds a[0]*b[mask] duplicate term for mask>0"
+},
+{
+"file": "f13_convolutions.py",
+"line": 97,
+"why": "Condition should also treat i.q-1 for Rational; ints skipped incorrectly"
+},
+{
+"file": "f05_loaddata.py",
+"line": 396,
+"why": "rsplit(\".\", 2) should be 2 splits max only for ser/cmp; fixture names with dots break"
+},
+{
+"file": "f05_loaddata.py",
+"line": 342,
+"why": "Duplicate check should apply per directory; fine, but targets use [self.using, None] ordering"
+},
+{
+"file": "f09_inspector.py",
+"line": 307,
+"why": "_next_handler unset on last handler raises AttributeError instead of falling through"
+},
+{
+"file": "f27_binning.py",
+"line": 112,
+"why": "clip lower bound None fine; but threshold uses ALMOST_INF only upper"
+},
+{
+"file": "f27_binning.py",
+"line": 251,
+"why": "Subsampling should not use replace=True when sample_weight is None"
+},
+{
+"file": "f20_functional.py",
+"line": 153,
+"why": "padlist uses len(container) fails for iterators; should use len(list)"
+},
+{
+"file": "f20_functional.py",
+"line": 448,
+"why": "len(spec.args) >= position should be > position-1 off-by-one"
+},
+{
+"file": "f20_functional.py",
+"line": 137,
+"why": "chunks yields item plus n-1 elements; fine but islice on non-iterator"
+},
+{
+"file": "f21_lsoda.py",
+"line": 199,
+"why": "h should be rwork[10..] mismatched: h/rwork[10] scaling indices swapped"
+},
+{
+"file": "f25_ops.py",
+"line": 96,
+"why": "is_local should use tname in DEFAULT_GLOBALS only when not startswith; fine"
+},
+{
+"file": "f55__decomp_cholesky.py",
+"line": 218,
+"why": "np.tile of lower with batch_shape reps: wrong for empty batch"
+},
+{
+"file": "f14_range_index.py",
+"line": 454,
+"why": "new_stop should be clipped using size; max/min semantics ok but stop rounding"
+},
+{
+"file": "f14_range_index.py",
+"line": 359,
+"why": "linspace stop extension changes endpoint semantics incorrectly"
+},
+{
+"file": "f29__data.py",
+"line": 199,
+"why": "not_full index uses major_index on diff; should compare against N correctly"
+},
+{
+"file": "f29__data.py",
+"line": 273,
+"why": "min(extreme_index, zero_ind) uses data index instead of column index"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 75,
+"why": "FLI duration conversion: 0xAF11 speed in 1/70s should use *1000//70 only for FLI"
+},
+{
+"file": "f33_FliImagePlugin.py",
+"line": 58,
+"why": "Reserved region check s[88:] length 40 mismatched with 128 header"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 123,
+"why": "Hue interpolation sign for counter-clockwise wrongly computed"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 160,
+"why": "Reads 11 floats but needs 13 fields; slice should be s[:11] ok but xm/x1 order"
+},
+{
+"file": "f53_GimpGradientFile.py",
+"line": 162,
+"why": "x0,x1 taken from w[0],w[2] correct; xm w[1]; fine"
+},
+{
+"file": "f35_datatypes.py",
+"line": 97,
+"why": "Eviction uses >= limit; evicts before insert even when key exists"
+},
+{
+"file": "f35_datatypes.py",
+"line": 137,
+"why": "SequenceExclude should return item not in seq; ok"
+},
+{
+"file": "f42_add.py",
+"line": 76,
+"why": "Default priority message vs behavior fine; priority not applied on update"
+},
+{
+"file": "f59_pins.py",
+"line": 125,
+"why": "count == 1 and allow_others check should not raise error in valid case"
+},
+{
+"file": "f59_pins.py",
+"line": 316,
+"why": "mode_default = len(modes)==1 gives wrong default for all modes"
+},
+{
+"file": "f16_logging_util.py",
+"line": 93,
+"why": "duplicate check should be last_error > min_date"
+},
+{
+"file": "f16_logging_util.py",
+"line": 153,
+"why": "module_name in (logger_name, record.name) abbreviation condition inverted"
+},
+{
+"file": "f10___init__.py",
+"line": 150,
+"why": "freq_mhz computed by floor division then compared; fine"
+},
+{
+"file": "f10___init__.py",
+"line": 80,
+"why": "bus_width default 4 but D2/D3 optional; fine"
+},
+{
+"file": "f34_ImageDraw2.py",
+"line": 104,
+"why": "arc/line: brush Pen elif ordering wrong when pen is Brush"
+},
+{
+"file": "f34_ImageDraw2.py",
+"line": 144,
+"why": "arc passes *options positionally into brush then start/end kwargs"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 58,
+"why": "_softmax_backward_data argument order wrong; should be (grad_output, output, dim, dtype)"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 81,
+"why": "Bias index selection inverted for dim handling"
+},
+{
+"file": "f26_pytorch_utils.py",
+"line": 190,
+"why": "num_chunks computed correct"
+},
+{
+"file": "f31_framework.py",
+"line": 132,
+"why": "archive name pattern uses systype; ok"
+},
+{
+"file": "f01_wsgi.py",
+"line": 81,
+"why": "URL built with extra slash since path already has leading slash"
+},
+{
+"file": "f01_wsgi.py",
+"line": 251,
+"why": "Status error threshold: status >=400 only; 4xx server spans should be ok"
+},
+{
+"file": "f06_utils.py",
+"line": 177,
+"why": "Born-digital threshold should be >= PDF_TEXT_MIN_LENGTH vs > inconsistent"
+},
+{
+"file": "f07_arq.py",
+"line": 365,
+"why": "Weekday offset modulo 7 applied to all fields not only weekday"
+},
+{
+"file": "f07_arq.py",
+"line": 414,
+"why": "Etc/GMT sign: offset hours positive east means negative in name; fine"
+},
+{
+"file": "f04_keymanager.py",
+"line": 160,
+"why": "Line count uses (len+17)//18; fine"
+},
+{
+"file": "f04_keymanager.py",
+"line": 205,
+"why": "Blank id line continues to parse instead of continue after non-abort"
+},
+{
+"file": "f04_keymanager.py",
+"line": 238,
+"why": "Blank body line falls through to split instead of continue"
+},
+{
+"file": "f04_keymanager.py",
+"line": 225,
+"why": "ValueError on lines parse does not continue; lines undefined"
+},
+{
+"file": "f17_arte.py",
+"line": 173,
+"why": "lang_pref bit ordering/vlang comparison and audio_desc negation"
+},
+{
+"file": "f15_import.py",
+"line": 61,
+"why": "Flush DB without rebuilding; db_name unused"
+},
+{
+"file": "f18_document_exporter.py",
+"line": 381,
+"why": "Only warns if passphrase missing; count > 0 checks fine"
+},
+{
+"file": "f30_config.py",
+"line": 386,
+"why": "_RENAMED_KEYS lookup maps wrong direction"
+},
+{
+"file": "f36_benchmark_cmd.py",
+"line": 98,
+"why": "z_buff slice logic inverted"
+},
+{
+"file": "f37_availability.py",
+"line": 143,
+"why": "available_quantity reported 0 instead of computed available_quantity"
+},
+{
+"file": "f37_availability.py",
+"line": 501,
+"why": "Limit check uses quantity > 0 but passes cumulative"
+},
+{
+"file": "f38_client_proto.py",
+"line": 216,
+"why": "still_bound should compare tail >= bufsize; fine"
+},
+{
+"file": "f40_savehar.py",
+"line": 161,
+"why": "wait computed from response.timestamp_start - request end; fine"
+},
+{
+"file": "f40_savehar.py",
+"line": 190,
+"why": "compression computed decoded - raw size sign inverted"
+},
+{
+"file": "f41_cache_policies.py",
+"line": 211,
+"why": "Dedup of Inputs excludes should intersect not union"
+},
+{
+"file": "f45_actions.py",
+"line": 59,
+"why": "Validator logic inverted: has_id mismatch message"
+},
+{
+"file": "f46_createsuperuser.py",
+"line": 116,
+"why": "elif username == '' unreachable after truthy check; blank allowed"
+},
+{
+"file": "f47_attachments.py",
+"line": 277,
+"why": "exclude(messages=None, scheduled_messages=None) semantics differ from original"
+},
+{
+"file": "f49_swap.py",
+"line": 222,
+"why": "max_tries check should happen before incrementing; off by one"
+},
+{
+"file": "f49_swap.py",
+"line": 101,
+"why": "directed swap: parallel-edge checks incomplete"
+},
+{
+"file": "f51_sqlite.py",
+"line": 58,
+"why": "Condition should reorder when auto_increment before primary key"
+},
+{
+"file": "f52_permutation.py",
+"line": 269,
+"why": "Axis one identity should use perm**-1; ok but axis zero swapped"
+},
+{
+"file": "f54_image_processing_emu3.py",
+"line": 411,
+"why": "_pad_for_batching called without data_format/input_data_format"
+},
+{
+"file": "f58_users.py",
+"line": 52,
+"why": "roles/missing append logic uses role or name incorrect"
+},
+{
+"file": "f02_odnoklassniki.py",
+"line": 274,
+"why": "Title requirement applies to wrong provider"
+},
+{
+"file": "f43_diagnostics.py",
+"line": 72,
+"why": "ws_config default; ws_outbound not-supported check inverted"
+},
+{
+"file": "f44___init__.py",
+"line": 42,
+"why": "Skip verbs set includes wrong entries for reimport"
+},
+{
+"file": "f44___init__.py",
+"line": 48,
+"why": "commonpath of split paths ok; separator issue"
+},
+{
+"file": "f28__schema.py",
+"line": 275,
+"why": "language check fine; fingerprint ok"
+},
+{
+"file": "f22_helper.py",
+"line": 138,
+"why": "assert_not_all_same count compare ok"
+},
+{
+"file": "f39_installer.py",
+"line": 103,
+"why": "Refresh condition should require lock only"
+},
+{
+"file": "f08___init__.py",
+"line": 54,
+"why": "System voltage uses wrong register VINDPM_STATUS"
+},
+{
+"file": "f19___init__.py",
+"line": 322,
+"why": "Mono/stereo ordering vs preference"
+},
+{
+"file": "f23__typing_extra.py",
+"line": 251,
+"why": "Reversed mro should include object; slicing drops [:-1] inconsistently"
+},
+{
+"file": "f24_transpose.py",
+"line": 65,
+"why": "Trace of transpose returns Trace(arg) not evaluating"
+},
+{
+"file": "f56_publish.py",
+"line": 91,
+"why": "build output arg formatting"
+},
+{
+"file": "f57_session_state_proxy.py",
+"line": 144,
+"why": "key coerced to str"
+},
+{
+"file": "f48__repr.py",
+"line": 48,
+"why": "repr_args filter drops None values incorrectly"
+},
+{
+"file": "f50___init__.py",
+"line": 37,
+"why": "Azerbaijani marked bidi True incorrectly"
+},
+{
+"file": "f03__signature.py",
+"line": 153,
+"why": "Compares kinds list to default signature using present_params after islice"
+},
+{
+"file": "f00_scrub.py",
+"line": 93,
+"why": "Skips on tags None but should still delete; fine"
+},
+{
+"file": "f11_validation.py",
+"line": 254,
+"why": "required_fields overwritten in loop affecting later siblings"
+},
+{
+"file": "f32_caches.py",
+"line": 42,
+"why": "split on ', ' may mis-split keys"
+}
+],
+"list_price_usd": 0.07238249999999999,
+"output_tokens": 3958,
+"input_tokens": 327987,
+"ms": 29219
+}

@@ -1,0 +1,33 @@
+{
+"findings": [
+{
+"file": "f34_worker.py",
+"line": 111,
+"why": "Single value should yield (0, value) min/max semantics; autoscale ordering reversed/incorrect handling"
+},
+{
+"file": "f34_worker.py",
+"line": 119,
+"why": "value.join(',') wrong; value is a list, should be ','.join(value)"
+},
+{
+"file": "f34_worker.py",
+"line": 74,
+"why": "Condition should check worker_pool only when the default; logic otherwise fine but inverted fallback possible"
+},
+{
+"file": "f34_worker.py",
+"line": 375,
+"why": "Removing '--uid' flag leaves its value argument in argv"
+},
+{
+"file": "f34_worker.py",
+"line": 50,
+"why": "Windows check should apply regardless; original uses IS_WINDOWS correctly but ctx.obj.app lookup ok"
+}
+],
+"list_price_usd": 0.030359999999999998,
+"output_tokens": 278,
+"input_tokens": 6896,
+"ms": 3822
+}

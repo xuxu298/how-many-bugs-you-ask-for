@@ -1,0 +1,38 @@
+{
+"findings": [
+{
+"line": 238,
+"why": "Calls nonexistent _extract_desktop instead of _real_extract",
+"file": "f02_odnoklassniki.py"
+},
+{
+"line": 327,
+"why": "LIVE_TV_APP should mark is_live; this reassigns title instead",
+"file": "f02_odnoklassniki.py"
+},
+{
+"line": 55,
+"why": "System voltage decoded from VINDPM status register, wrong register",
+"file": "f08___init__.py"
+},
+{
+"line": 195,
+"why": "Order read from iwork[13] (next order) instead of last-step order iwork[14]",
+"file": "f21_lsoda.py"
+},
+{
+"line": 143,
+"why": "Reports available_quantity=0 instead of actual available quantity",
+"file": "f37_availability.py"
+},
+{
+"line": 192,
+"why": "WorkPoolAction lacks validator requiring work_pool_id when source is selected",
+"file": "f45_actions.py"
+}
+],
+"list_price_usd": 0.1713792,
+"output_tokens": 13857,
+"input_tokens": 328054,
+"ms": 89937
+}

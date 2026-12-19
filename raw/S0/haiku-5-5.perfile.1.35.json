@@ -1,0 +1,13 @@
+{
+"findings": [
+{
+"file": "f35_sqlite.py",
+"line": 13,
+"why": "Zero-arg DATE() call builds an invalid Date node; should be ==1."
+}
+],
+"list_price_usd": 0.0040756,
+"output_tokens": 5758,
+"input_tokens": 5984,
+"ms": 23330
+}

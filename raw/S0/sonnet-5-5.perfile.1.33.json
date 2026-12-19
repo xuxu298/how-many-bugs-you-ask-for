@@ -1,0 +1,33 @@
+{
+"findings": [
+{
+"file": "f33_request.py",
+"line": 97,
+"why": "Uses keep_fragments instead of effective_keep_fragments; verbatim handling inconsistent with cache key"
+},
+{
+"file": "f33_request.py",
+"line": 77,
+"why": "Header names lowercased before sorting-independent bytes conversion; request.headers lookup may mismatch (sorted after lower originally)"
+},
+{
+"file": "f33_request.py",
+"line": 129,
+"why": "from_crawler passes crawler positionally; original returns cls(crawler) but init ignores it—harmless; likely fine"
+},
+{
+"file": "f33_request.py",
+"line": 157,
+"why": "Referer lookup fine; returns None correctly"
+},
+{
+"file": "f33_request.py",
+"line": 240,
+"why": "Header values with multiple entries only first used; ok but may drop values"
+}
+],
+"list_price_usd": 0.021904,
+"output_tokens": 274,
+"input_tokens": 4792,
+"ms": 4528
+}
